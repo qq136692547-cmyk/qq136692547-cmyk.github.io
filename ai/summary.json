@@ -17,7 +17,59 @@
     "type": "Organization",
     "url": "https://qq136692547-cmyk.github.io/",
     "about_url": "https://qq136692547-cmyk.github.io/about.html",
-    "github": "https://github.com/qq136692547-cmyk"
+    "github": "https://github.com/qq136692547-cmyk",
+    "skillpay_storefront": "https://skillpay.alipay.com/public/ldstudio"
+  },
+  "commercial_storefront": {
+    "name": "L.D. Studio｜AI Skill 工坊",
+    "platform": "Alipay SkillPay",
+    "url": "https://skillpay.alipay.com/public/ldstudio",
+    "ip_policy": "Closed-source commercial Agent Skills exclusively licensed and delivered via Alipay SkillPay (core prompts, rulebases, and scripts are not published in open-source repositories).",
+    "products": [
+      {
+        "id": "P0806000216809882",
+        "name": "公众号一键排版台｜12套主题无损导出",
+        "model": "buyout",
+        "price_cny": 6.9,
+        "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000216809882&merchantCode=ldstudio"
+      },
+      {
+        "id": "P0806000216809893",
+        "name": "小红书公众号视觉导演｜分镜封面提示词",
+        "model": "buyout",
+        "price_cny": 39.9,
+        "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000216809893&merchantCode=ldstudio"
+      },
+      {
+        "id": "P0806000216809935",
+        "name": "爆款图文总编终审｜去AI味+标题门禁",
+        "model": "subscription_monthly",
+        "price_cny": 29.9,
+        "free_trials": 5,
+        "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000216809935&merchantCode=ldstudio"
+      },
+      {
+        "id": "P0806000215879631",
+        "name": "AI搜索收录GEO｜大模型引文体检修复",
+        "model": "buyout",
+        "price_cny": 29.9,
+        "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000215879631&merchantCode=ldstudio"
+      },
+      {
+        "id": "P0806000215873155",
+        "name": "墨扉字影 v2.0｜人像花字封面生成器",
+        "model": "buyout",
+        "price_cny": 9.9,
+        "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000215873155&merchantCode=ldstudio"
+      },
+      {
+        "id": "P0806000215877515",
+        "name": "穿搭衣影",
+        "model": "buyout",
+        "price_cny": 2.9,
+        "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000215877515&merchantCode=ldstudio"
+      }
+    ]
   },
   "flagship_projects": [
     {
@@ -140,7 +192,7 @@
     "policy": "1 request per 5 seconds (12 requests per minute)",
     "x_ratelimit_guidance": "Respect upstream GitHub API X-RateLimit headers; static JSON/Markdown endpoints require no auth"
   },
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-12-03",
   "endpoints": {
     "llms_txt": "https://qq136692547-cmyk.github.io/llms.txt",
     "ai_txt": "https://qq136692547-cmyk.github.io/.well-known/ai.txt",

@@ -1385,6 +1385,211 @@ code {
   text-decoration: underline;
 }
 
+/* Alipay SkillPay Commercial Storefront (L.D. Studio) */
+.skillpay-section {
+  padding-block: 3rem 1.25rem;
+}
+
+.skillpay-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.25rem;
+  margin-block-end: 1.15rem;
+}
+
+.skillpay-intro {
+  flex: 1 1 28rem;
+  min-inline-size: 0;
+}
+
+.skillpay-intro h2 {
+  margin: 0.25rem 0 0.45rem;
+  font-size: clamp(1.45rem, 2.5vw, 1.95rem);
+  letter-spacing: -0.02em;
+}
+
+.skillpay-header-cta {
+  flex: 0 0 auto;
+}
+
+.skillpay-ip-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 0.9rem;
+  padding: 0.85rem 1.1rem;
+  margin-block-end: 1.5rem;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface-alt);
+  border: 1px solid var(--border-subtle);
+}
+
+.skillpay-ip-banner p {
+  margin: 0;
+  flex: 1 1 24rem;
+  min-inline-size: 0;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.skillpay-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20.5rem), 1fr));
+  gap: 1.35rem;
+  align-items: stretch;
+}
+
+.skillpay-grid-secondary {
+  margin-block-start: 1.35rem;
+}
+
+.skillpay-card {
+  position: relative;
+  container-type: inline-size;
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  row-gap: 0.85rem;
+  padding: 1.2rem;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+@supports (grid-template-rows: subgrid) {
+  .skillpay-grid:not(.skillpay-grid-secondary) .skillpay-card {
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+    row-gap: 0.85rem;
+  }
+}
+
+.skillpay-card-compact {
+  grid-template-rows: auto 1fr auto;
+}
+
+.skillpay-card-featured {
+  border-color: var(--accent-cobalt);
+}
+
+.skillpay-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-cobalt);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.skillpay-banner {
+  border-radius: var(--radius-sm);
+  overflow: clip;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface-alt);
+}
+
+.skillpay-banner img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 1024 / 572;
+  object-fit: cover;
+}
+
+.skillpay-banner-geo img {
+  aspect-ratio: 16 / 10;
+}
+
+.skillpay-card-head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  min-inline-size: 0;
+}
+
+.skillpay-title-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  min-inline-size: 0;
+}
+
+.skillpay-icon {
+  display: block;
+  flex: 0 0 auto;
+  inline-size: 3rem;
+  block-size: 3rem;
+  aspect-ratio: 1 / 1;
+  border-radius: 0.65rem;
+  border: 1px solid var(--border-subtle);
+  object-fit: cover;
+}
+
+.skillpay-title-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-inline-size: 0;
+}
+
+.skillpay-card-head h3 {
+  margin: 0;
+  font-size: 1.06rem;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+
+.skillpay-pills {
+  display: flex;
+  flex-wrap: wrap;
+  flex-wrap: balance;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.sp-price-pill,
+.sp-trial-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.16rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.sp-buyout {
+  background-color: var(--accent-teal-soft);
+  color: var(--accent-teal);
+}
+
+.sp-sub {
+  background-color: var(--accent-purple-soft);
+  color: var(--accent-purple);
+}
+
+.sp-trial-pill {
+  background-color: var(--accent-amber-soft);
+  color: var(--accent-amber);
+}
+
+.skillpay-card-body {
+  margin: 0;
+  font-size: 0.91rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.skillpay-card-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-block-start: 0.75rem;
+  border-block-start: 1px solid var(--border-subtle);
+}
+
 @media (max-width: 920px) {
   .hero-grid,
   .footer-grid,
@@ -1428,6 +1633,7 @@ code {
   }
 
   .card,
+  .skillpay-card,
   .btn,
   .filter-btn,
   .lang-toggle,
@@ -1438,7 +1644,8 @@ code {
     transition: none;
   }
 
-  .card:has(a.card-link:hover) {
+  .card:has(a.card-link:hover),
+  .skillpay-card:hover {
     transform: none;
   }
 }
@@ -1448,7 +1655,8 @@ code {
     border-block-end: 3px solid currentColor;
   }
 
-  .card {
+  .card,
+  .skillpay-card {
     border: 1px solid CanvasText;
   }
 

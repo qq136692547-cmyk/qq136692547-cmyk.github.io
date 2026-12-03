@@ -1,6 +1,6 @@
 # qq136692547-cmyk Open-Source Hub
 
-> Independent open-source engineering lab and developer hub by qq136692547-cmyk, showcasing 12 source-available projects across Antigravity AI & Gemini plugins (antigravity-aistudio v0.2.2, antigravity-flow v0.3.2), local-first developer utilities, AI Search / GEO auditing (geo-score v1.9), and commerce analytics. Zero runtime dependencies and zero tracking telemetry.
+> Independent open-source engineering lab and developer hub by qq136692547-cmyk, showcasing 12 source-available projects across Antigravity AI & Gemini plugins (antigravity-aistudio v0.2.2, antigravity-flow v0.3.2), local-first developer utilities, AI Search / GEO auditing (geo-score v1.9), and commerce analytics, plus the official Alipay SkillPay commercial storefront (L.D. Studio｜AI Skill 工坊, 6 live commercial Agent Skills). Zero runtime dependencies and zero tracking telemetry.
 
 ## Hub & Trust Pages
 
@@ -8,6 +8,18 @@
 - [About & Author Credentials](https://qq136692547-cmyk.github.io/about.html): Maintainer background, engineering principles, project verification standards, and public contact channels
 - [Privacy Policy](https://qq136692547-cmyk.github.io/privacy.html): Zero-telemetry static hosting policy, client-side localStorage/sessionStorage usage, and GitHub API read-only star sync disclosure
 - [Terms of Use](https://qq136692547-cmyk.github.io/terms.html): Open-source MIT / CC BY-SA 4.0 licensing scope, third-party platform disclaimers, and citation attribution rules
+
+## Commercial Agent Skills (Alipay SkillPay — L.D. Studio)
+
+> Commercial IP Notice: The 6 commercial Agent Skills below are verified by Alipay AI Pay security scan and exclusively licensed/delivered via Alipay SkillPay (closed-source prompts, rulebases, and scripts — not mirrored in open-source GitHub repositories). Compatible with WorkBuddy, Doubao Work, Qwen Office, Cursor, Codex, and Claude Code.
+
+- [L.D. Studio｜AI Skill 工坊 (Official SkillPay Storefront)](https://skillpay.alipay.com/public/ldstudio): Official creator shelf hosting all 6 live commercial Agent Skills
+- [公众号一键排版台｜12套主题无损导出 (P0806000216809882)](https://skillpay.alipay.com/shelf/product?productId=P0806000216809882&merchantCode=ldstudio): Buyout ¥6.90 — Zero-dependency pure Node ESM Markdown-to-WeChat inline HTML formatter with 12 original themes, CJK typography guardrails, and one-click copy preview shell
+- [小红书公众号视觉导演｜分镜封面提示词 (P0806000216809893)](https://skillpay.alipay.com/shelf/product?productId=P0806000216809893&merchantCode=ldstudio): Buyout ¥39.90 — Backend-agnostic Xiaohongshu 3:4 carousel & WeChat 2.35:1 cover storyboard director with 9-element anti-garbled CJK typography specs, natural lighting guardrails, and offline HTML storyboard template (zero API key required)
+- [爆款图文总编终审｜去AI味+标题门禁 (P0806000216809935)](https://skillpay.alipay.com/shelf/product?productId=P0806000216809935&merchantCode=ldstudio): Subscription ¥29.90/month (5 free trials, no auto-renewal, SkillPay cloud-protected) — 4-layer pre-publish chief editor gate covering de-AI denoising, 6 business personas, 8-gate headline compliance, and 100-point rubric
+- [AI搜索收录GEO｜大模型引文体检修复 (P0806000215879631)](https://skillpay.alipay.com/shelf/product?productId=P0806000215879631&merchantCode=ldstudio): Buyout ¥29.90 — Local zero-dependency 11-dimension / 85-check AI citation & GEO auditor covering 20 international + 9 Chinese AI crawlers, generating llms.txt, safe robots.txt, JSON-LD, and offline SVG+HTML reports
+- [墨扉字影 v2.0｜人像花字封面生成器 (P0806000215873155)](https://skillpay.alipay.com/shelf/product?productId=P0806000215873155&merchantCode=ldstudio): Buyout ¥9.90 — Portrait + stylized Chinese typography cover generator for Xiaohongshu, WeChat Official Accounts, and video thumbnails
+- [穿搭衣影 (P0806000215877515)](https://skillpay.alipay.com/shelf/product?productId=P0806000215877515&merchantCode=ldstudio): Buyout ¥2.90 — 3:4 first-person top-down sunlight wood-floor Shadow Outfit Flatlay prompt skill
 
 ## Flagship & Core Projects
 
