@@ -134,7 +134,8 @@
       "name": "bookmark-health-master",
       "category": "Local-First Tools",
       "url": "https://github.com/qq136692547-cmyk/bookmark-health-master",
-      "live_url": "https://bhm-pro-ern.pages.dev/"
+      "live_url": "https://bhm.geoscore.help/",
+      "chrome_web_store": "https://chromewebstore.google.com/detail/nomieaphhhhhikklfhmhhjcdgicaikgn"
     },
     {
       "name": "anan-devtools",

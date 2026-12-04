@@ -30,7 +30,7 @@
 - [magpie-google-aistudio](https://github.com/qq136692547-cmyk/magpie-google-aistudio): Official API-key Google AI Studio model provider plugin for Magpie and OpenCode
 - [magpie-gemini-search](https://github.com/qq136692547-cmyk/magpie-gemini-search): Real-time web search plugin powered by Google Gemini Search Grounding
 - [QuickNote](https://github.com/qq136692547-cmyk/QuickNote): Offline-first Rust + Tauri developer scratchpad with 100% local SQLite vault ([quicknote-official.pages.dev](https://quicknote-official.pages.dev))
-- [bookmark-health-master](https://github.com/qq136692547-cmyk/bookmark-health-master): Local-first Chrome MV3 bookmark auditor with Dual-Stage DoH diagnostics and atomic undo ([bhm-pro-ern.pages.dev](https://bhm-pro-ern.pages.dev/))
+- [bookmark-health-master v2.2.0](https://github.com/qq136692547-cmyk/bookmark-health-master): Local-first Chrome MV3 bookmark auditor with anti-WAF Range-GET + Cloudflare DoH diagnostics, folder protection, and atomic rollback ([bhm.geoscore.help](https://bhm.geoscore.help/))
 - [anan-devtools](https://github.com/qq136692547-cmyk/anan-devtools): Zero-tracking client-side suite of 21 developer utilities ([anan.zh.kg](https://anan.zh.kg))
 - [deng-tts-tools](https://github.com/qq136692547-cmyk/deng-tts-tools): TikTok Shop seller fee & profit suite ([ttcalc.shop](https://ttcalc.shop/))
 - [fbatools-site](https://github.com/qq136692547-cmyk/fbatools-site): Amazon FBA fee breakdown, margin, and ROI calculator

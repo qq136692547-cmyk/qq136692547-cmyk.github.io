@@ -153,7 +153,7 @@
       card_05_note: "Desktop Vault",
       card_06_sub: "Local-First Chrome Bookmark Auditor",
       card_06_desc:
-        "100% local-first Chrome MV3 extension eliminating dead bookmarks with Dual-Stage DoH diagnostics, 16 Tech Titans clustering, and atomic undo.",
+        "100% local-first Chrome MV3 extension with anti-WAF dead link detection (Range-GET + Cloudflare DoH), 16 Cloud & Dev Ecosystems clustering, folder protection, and atomic rollback.",
       card_06_note: "Chrome MV3",
       card_07_sub: "Zero-Tracking Client-Side Dev Utilities",
       card_07_desc:
@@ -478,7 +478,7 @@
       card_05_note: "本地桌面保险库",
       card_06_sub: "Chrome MV3 本地书签体检扩展",
       card_06_desc:
-        "100% 本地优先的 Chrome MV3 书签体检扩展，支持双阶段 DoH 死链诊断、16 大科技站群聚类与原子级一键撤销。",
+        "100% 本地优先的 Chrome MV3 书签体检扩展（v2.2.0），支持 Range-GET 防 403 护盾与 Cloudflare DoH 死链诊断、16 大云与开发生态聚类、受保护文件夹及原子级一键回滚。",
       card_06_note: "Chrome MV3 扩展",
       card_07_sub: "纯前端零追踪开发者工具箱",
       card_07_desc:
