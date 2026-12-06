@@ -65,4 +65,29 @@ Allow: /
 User-agent: PetalBot
 Allow: /
 
+# Tier 4: Chinese AI & Search Crawlers (explicitly allowed)
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Baiduspider-render
+Allow: /
+
+User-agent: Tencentbot
+Allow: /
+
+User-agent: YisouSpider
+Allow: /
+
+User-agent: Sogou
+Allow: /
+
+User-agent: DeepSeekBot
+Allow: /
+
+User-agent: QwenBot
+Allow: /
+
+User-agent: KimiBot
+Allow: /
+
 Sitemap: https://qq136692547-cmyk.github.io/sitemap.xml

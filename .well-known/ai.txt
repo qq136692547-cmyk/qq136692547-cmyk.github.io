@@ -1,4 +1,5 @@
 # AI Crawler Policy — qq136692547-cmyk Open-Source Hub (qq136692547-cmyk.github.io)
+# Last-Updated: 2026-12-06
 # This file declares how AI crawlers and agents may discover, index, and cite this site.
 
 # ============================================================
@@ -47,5 +48,6 @@ Questions, corrections, or takedown requests:
 # ============================================================
 # 6. License
 # ============================================================
-Source code repositories are MIT licensed unless stated otherwise in each repository.
+Source code repositories are primarily MIT licensed (with antigravity-aistudio under Apache 2.0) unless stated otherwise in each repository.
+Commercial SkillPay skills under L.D. Studio are closed-source and licensed separately via Alipay SkillPay.
 Hub documentation and structured summaries are licensed under CC BY-SA 4.0.
