@@ -94,17 +94,17 @@
         "Converts single or multi-person outfit references into realistic 3:4 first-person top-down sunlight wood-floor flatlay photography prompts with natural human shadow composition.",
       footer_skillpay_link: "L.D. Studio (Alipay SkillPay)",
       spotlight_img_alt:
-        "Hand-drawn technical showcase banner for Antigravity AI Studio v0.2.2 Pure Gemini 4 cloud offloading architecture",
+        "Hand-drawn technical showcase banner for Antigravity AI Studio v0.2.3 Pure Gemini 4 cloud offloading architecture",
       spotlight_badges_aria: "Flagship highlights",
       badge_context: "Pure Gemini 4 · 1M",
-      badge_tests: "269/269 Tests",
+      badge_tests: "283/283 Tests",
       spotlight_desc:
-        "Cloud offloading and workflow automation for Google AI Studio via Antigravity's built-in browser subagent. Preserve 100% of your local IDE quota with Pure Gemini 4 (<code>Hydrogen</code>, <code>Argon</code>, <code>Neon</code>, <code>Carbon</code>), enforced <code>Thinking level &gt;= High</code>, and zero local daemons.",
+        "Cloud offloading and workflow automation for Google AI Studio via Antigravity's built-in browser subagent. Preserve 100% of your local IDE quota with Pure Gemini 4 (<code>Hydrogen</code>, <code>Argon</code>, <code>Neon</code>, <code>Carbon</code>), enforced <code>Thinking level &gt;= High</code>, draft/session isolation, local diff compaction, and opt-in web fallback.",
       spotlight_install_label: "One-click install for Antigravity",
       copy_cmd_btn: "Copy",
       copy_cmd_aria: "Copy Antigravity AI Studio install command",
       spotlight_repo_btn: "View Repository →",
-      spotlight_flow_btn: "antigravity-flow v0.3.2",
+      spotlight_flow_btn: "antigravity-flow v0.3.3",
       catalog_title: "All 12 Open-Source Projects",
       catalog_lead: "Filter by domain or search by stack, runtime, or workflow keyword.",
       search_label: "Search projects by name, stack, or keyword",
@@ -127,11 +127,11 @@
       action_live_demo: "Live Demo",
       action_chrome_ext: "Chrome Ext",
       card_flow_desc:
-        "Production-grade AI filmmaking & multimodal generation plugin for Google Flow. Fail-Closed Credit Sniffer, Veo 3.1 & Omni 1.2 5-slot grammar, and 60-credit pool ceiling.",
-      card_flow_note: "v0.3.2 · 38/38 Tests",
+        "Production-grade AI filmmaking & multimodal generation plugin for Google Flow. Fail-Closed Credit Sniffer, composer draft & /project/<id> isolation, Veo 3.1 & Omni 1.2 grammar, and 60-credit ceiling.",
+      card_flow_note: "v0.3.3 · 47/47 Tests",
       card_01_desc:
-        "Cloud offloading and workflow automation for Google AI Studio via Antigravity browser subagent. Preserve local IDE quota with Pure Gemini 4 (1M context, Thinking High+).",
-      card_01_note: "v0.2.2 · 269/269 Tests",
+        "Cloud offloading and workflow automation for Google AI Studio via Antigravity browser subagent. Pure Gemini 4 (1M, Thinking High+), draft/session guards, diff compactor, and opt-in web fallback.",
+      card_01_note: "v0.2.3 · 283/283 Tests",
       card_02_desc:
         "MCP tool plugin for Magpie exposing Nano Banana 2.1, Gemini Files API, and 3.8 TTS.",
       card_02_note: "MCP Multimodal",
@@ -175,11 +175,11 @@
       cmp_col_quota: "Quota & Privacy",
       cmp_r1_stack: "Python · Browser Subagent",
       cmp_r1_scope: "Pure Gemini 4 (1M context, Thinking High+) cloud offloading in Google AI Studio",
-      cmp_r1_tests: "v0.2.2 · 269/269 passing",
+      cmp_r1_tests: "v0.2.3 · 283/283 passing",
       cmp_r1_quota: "0% local IDE quota; 15–30s pacing · Apache 2.0",
       cmp_r2_stack: "Python · Google Flow",
       cmp_r2_scope: "Storyboards, Nano Banana 2.1 Ingredients, Veo 3.1 & Omni 1.2 video shots",
-      cmp_r2_tests: "v0.3.2 · 38/38 passing",
+      cmp_r2_tests: "v0.3.3 · 47/47 passing",
       cmp_r2_quota: "Fail-Closed Credit Sniffer; 60-credit single / 120 session cap",
       cmp_r3_stack: "JS · MV3 · CLI · MCP",
       cmp_r3_scope: "GEO/AEO auditing across AI crawlability, llms.txt, schema, and E-E-A-T",
@@ -192,10 +192,10 @@
       cs_title: "GEO Benchmark Case Study: Static Hub Optimization",
       byline_author: "By qq136692547-cmyk",
       byline_published: "Published April 10, 2026",
-      byline_updated: 'Last updated <time datetime="2026-12-06">December 6, 2026</time>',
-      byline_proof: "Verified via GeoScore 100/100 audit, Chrome Web Store & 307/307 flagship unit tests",
+      byline_updated: 'Last updated <time datetime="2026-12-07">December 7, 2026</time>',
+      byline_proof: "Verified via GeoScore 100/100 audit, Chrome Web Store & 330/330 flagship unit tests",
       cs_prose:
-        'Generative Engine Optimization (GEO) benchmark analysis demonstrates that clean visual UI alone does not ensure citation by modern AI search systems; indeed, our baseline audit of this static hub on <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> scored 53 out of 100 (53.0%) primarily due to missing machine-readable discovery endpoints and unflattened JSON-LD entities. Therefore, we refactored the showcase around verifiable open-source benchmarks: <code>antigravity-aistudio</code> v0.2.2 achieves 100% pass rates across 269 unit tests while offloading 4,000 to 1,000,000 token workflows to Pure Gemini 4, whereas <code>antigravity-flow</code> v0.3.2 passes 38/38 tests and enforces a strict 60-credit ceiling over shared Google One AI pools. Moreover, <code>geo-score</code> v1.9 evaluates 85+ checks across 11 visibility dimensions with 0% tracking overhead, compared to proprietary SaaS auditors that require paid subscriptions. Additionally, pairing static HTML with top-level Organization, Person, Article, FAQPage, and HowTo schemas plus 28 explicit crawler directives (covering 20 international + 9 Chinese AI crawlers, incl. Bytespider &amp; PetalBot) makes documentation immediately parseable by retrieval agents. However, automated browser subagent workflows carry a practical trade-off and limitation: it should be noted that remote web UI selectors depend on upstream platform stability, and Cloudflare SVG badge caches refresh on a 6-hour (<code>s-maxage=21600</code>) edge cycle rather than instantaneously.',
+        'Generative Engine Optimization (GEO) benchmark analysis demonstrates that clean visual UI alone does not ensure citation by modern AI search systems; indeed, our baseline audit of this static hub on <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> scored 53 out of 100 (53.0%) primarily due to missing machine-readable discovery endpoints and unflattened JSON-LD entities. Therefore, we refactored the showcase around verifiable open-source benchmarks: <code>antigravity-aistudio</code> v0.2.3 achieves 100% pass rates across 283 unit tests while offloading 4,000 to 1,000,000 token workflows to Pure Gemini 4 with draft/session guards and local diff compaction, whereas <code>antigravity-flow</code> v0.3.3 passes 47/47 tests and enforces a strict 60-credit ceiling alongside <code>/project/&lt;id&gt;</code> isolation over shared Google One AI pools. Moreover, <code>geo-score</code> v1.9 evaluates 85+ checks across 11 visibility dimensions with 0% tracking overhead, compared to proprietary SaaS auditors that require paid subscriptions. Additionally, pairing static HTML with top-level Organization, Person, Article, FAQPage, and HowTo schemas plus 28 explicit crawler directives (covering 18 international + 10 Chinese AI crawlers, incl. Bytespider &amp; PetalBot) makes documentation immediately parseable by retrieval agents. However, automated browser subagent workflows carry a practical trade-off and limitation: it should be noted that remote web UI selectors depend on upstream platform stability, and Cloudflare SVG badge caches refresh on a 6-hour (<code>s-maxage=21600</code>) edge cycle rather than instantaneously.',
       cs_quote:
         '“GEO means structuring public documentation with explicit AI crawler access, a curated llms.txt index, standalone JSON-LD entity schemas, and verifiable E-E-A-T trust pages so retrieval engines can cite primary engineering facts accurately.”',
       cs_quote_cite:
@@ -220,10 +220,10 @@
         "qq136692547-cmyk Open-Source Hub is the canonical static portfolio and technical documentation index for 12 source-available projects maintained by qq136692547-cmyk across four domains (plus L.D. Studio's 6 commercial SkillPay skills). The hub itself runs with zero runtime dependencies and zero tracking telemetry.",
       faq_q2: "How does antigravity-aistudio preserve local IDE quota?",
       faq_a2:
-        "antigravity-aistudio v0.2.2 routes heavy long-context reasoning (4,000 to 1,000,000 tokens), prompt tuning, and independent diff audits to Google AI Studio via Antigravity's built-in browser subagent using Pure Gemini 4 models (Hydrogen, Argon, Neon, Carbon) with Thinking level set to High or above. Local file edits, git commands, and test execution stay on the local workstation.",
+        "antigravity-aistudio v0.2.3 routes heavy long-context reasoning (4,000 to 1,000,000 tokens), prompt tuning, and independent diff audits to Google AI Studio via Antigravity's built-in browser subagent using Pure Gemini 4 models (Hydrogen, Argon, Neon, Carbon) with Thinking level set to High or above, pre-fill draft/session isolation (check-session), local diff/log compaction (compact), and opt-in gemini.google.com prepare-only fallback (check-fallback). Local file edits, git commands, and test execution stay on the local workstation.",
       faq_q3: "How does antigravity-flow protect shared Google One AI credits?",
       faq_a3:
-        "antigravity-flow v0.3.2 enforces a Fail-Closed Live Credit Sniffer that parses the visible credit indicator before clicking Start generation and halts immediately if the readout is ambiguous or exceeds safety thresholds. Static Nano Banana 2.1 images cost 0 credits within a 12-dispatch session soft cap, whereas paid Veo 3.1 or Omni 1.2 video shots pause in checkpoint mode under a 60-credit ceiling and 120-credit session limit.",
+        "antigravity-flow v0.3.3 enforces a Fail-Closed Live Credit Sniffer and pre-fill composer draft/session isolation (check-session) that validate both the visible credit indicator and active /project/<id> route before touching the composer or clicking Start generation. Static Nano Banana 2.1 images cost 0 credits within a 12-dispatch session soft cap, whereas paid Veo 3.1 or Omni 1.2 video shots pause in checkpoint mode under a 60-credit ceiling and 120-credit session limit.",
       faq_q4: "What is the difference between antigravity-aistudio, antigravity-flow, and geo-score?",
       faq_a4:
         "antigravity-aistudio focuses on cloud text, code, and multimodal reasoning offload in Google AI Studio; antigravity-flow orchestrates storyboards, visual Ingredients, and Veo 3.1 / Omni 1.2 video generation in Google Flow; and geo-score is a standalone Generative Engine Optimization audit suite (web app, Chrome MV3 extension v1.9, CLI, and MCP server) that evaluates 85+ checks across 11 AI search visibility dimensions.",
@@ -238,7 +238,7 @@
       ep_aitxt: "AI crawler permissions, attribution & licensing",
       ep_summary: "Structured JSON catalog for all 12 projects",
       ep_faq: "Structured JSON Q&A dataset",
-      ep_robots: "28 explicit allow rules covering 20 international + 9 Chinese AI crawlers (incl. Bytespider & PetalBot)",
+      ep_robots: "28 explicit allow rules covering 18 international + 10 Chinese AI crawlers (incl. Bytespider & PetalBot)",
       ep_sitemap: "Canonical XML page index",
       disc_refs_h3: "Authoritative References & Further Reading",
       disc_refs_p:
@@ -272,7 +272,7 @@
         "qq136692547-cmyk Open-Source Lab is an independent engineering initiative focused on pragmatic AI workflow plugins, local-first desktop and browser utilities, Generative Engine Optimization (GEO) tooling, and transparent e-commerce calculators. All 12 cataloged projects are published as source-available repositories on GitHub alongside 6 commercial Agent Skills on Alipay SkillPay.",
       about_h2_principles: "Engineering & Verification Principles",
       about_li_1:
-        "Fail-closed safety boundaries: flagship plugins (antigravity-aistudio v0.2.2 under Apache 2.0 with 269/269 passing tests, and antigravity-flow v0.3.2 with 38/38 passing tests) enforce strict zero-retry gates and explicit credit ceilings before executing remote actions.",
+        "Fail-closed safety boundaries: flagship plugins (antigravity-aistudio v0.2.3 under Apache 2.0 with 283/283 passing tests, and antigravity-flow v0.3.3 with 47/47 passing tests) enforce strict zero-retry gates, composer draft/session isolation, and explicit credit ceilings before executing remote actions.",
       about_li_2:
         "Local-first data custody: developer tools such as QuickNote (SQLite), bookmark-health-master (Chrome MV3 v2.2.0), and anan-devtools keep user data on-device by default.",
       about_li_3:
@@ -404,17 +404,17 @@
         "将单人或多人穿搭参考照转换为 3:4 竖幅第一人称午后阳光木地板俯拍写实平铺图提示词，呈现自然人影与完整穿搭单品。",
       footer_skillpay_link: "L.D. Studio（支付宝 SkillPay 货架）",
       spotlight_img_alt:
-        "Antigravity AI Studio v0.2.2 Pure Gemini 4 云端卸载架构手绘技术展示横幅",
+        "Antigravity AI Studio v0.2.3 Pure Gemini 4 云端卸载架构手绘技术展示横幅",
       spotlight_badges_aria: "旗舰项目亮点",
       badge_context: "Pure Gemini 4 · 1M 上下文",
-      badge_tests: "269/269 测试通过",
+      badge_tests: "283/283 测试通过",
       spotlight_desc:
-        "通过 Antigravity 内置浏览器子智能体，把 4K–1M Token 长上下文推理与 Diff 终审卸载到 Google AI Studio 纯 Gemini 4（<code>Hydrogen</code>、<code>Argon</code>、<code>Neon</code>、<code>Carbon</code>，强制 <code>Thinking High+</code>），零消耗本地 IDE 配额。",
+        "通过 Antigravity 内置浏览器子智能体，把 4K–1M Token 长上下文推理与 Diff 终审卸载到 Google AI Studio 纯 Gemini 4（<code>Hydrogen</code>、<code>Argon</code>、<code>Neon</code>、<code>Carbon</code>，强制 <code>Thinking High+</code>），内置防草稿覆盖/跨会话隔离、本地 Diff 压缩与可选网页兜底，零消耗本地 IDE 配额。",
       spotlight_install_label: "一键安装到 Antigravity",
       copy_cmd_btn: "复制",
       copy_cmd_aria: "复制 Antigravity AI Studio 安装命令",
       spotlight_repo_btn: "查看仓库 →",
-      spotlight_flow_btn: "antigravity-flow v0.3.2",
+      spotlight_flow_btn: "antigravity-flow v0.3.3",
       catalog_title: "全部 12 个开源项目",
       catalog_lead: "按领域筛选或输入技术栈、运行时、工作流关键词实时检索。",
       search_label: "按名称、技术栈或功能关键词搜索项目",
@@ -437,11 +437,11 @@
       action_live_demo: "在线体验",
       action_chrome_ext: "Chrome 扩展",
       card_flow_desc:
-        "专为 Google Flow (flow.google.com) 打造的工业级影视分镜与多模态生成引擎。内置防穿透实时积分嗅探器、60 积分反重力额度保护硬顶与 Omni 1.2 运镜语法。",
-      card_flow_note: "v0.3.2 · 38/38 测试全通",
+        "专为 Google Flow (flow.google.com) 打造的工业级影视分镜与多模态生成引擎。内置防穿透实时积分嗅探器、草稿与 /project/<id> 会话隔离、60 积分硬顶与 Omni 1.2 运镜语法。",
+      card_flow_note: "v0.3.3 · 47/47 测试全通",
       card_01_desc:
-        "通过 Antigravity 内置浏览器子智能体，将重度推理与百万字文档分析卸载至 Google AI Studio 纯 Gemini 4（1M 上下文，Thinking High+），零消耗本地 IDE 配额。",
-      card_01_note: "v0.2.2 · 269/269 测试通过",
+        "通过 Antigravity 内置浏览器子智能体，将重度推理与百万字文档分析卸载至 Google AI Studio 纯 Gemini 4（1M 上下文，Thinking High+），内置草稿与会话隔离、Diff 压缩与可选网页兜底。",
+      card_01_note: "v0.2.3 · 283/283 测试通过",
       card_02_desc:
         "面向 Magpie 的 MCP 多媒体工具插件，原生暴露 Nano Banana 2.1 生图、Gemini Files API 与 3.8 TTS 语音合成能力。",
       card_02_note: "MCP 多模态工具",
@@ -485,11 +485,11 @@
       cmp_col_quota: "额度与隐私边界",
       cmp_r1_stack: "Python · 浏览器子智能体",
       cmp_r1_scope: "Google AI Studio 纯 Gemini 4（1M 上下文、Thinking High+）云端卸载",
-      cmp_r1_tests: "v0.2.2 · 269/269 测试全通",
+      cmp_r1_tests: "v0.2.3 · 283/283 测试全通",
       cmp_r1_quota: "0% 本地 IDE 配额损耗；15–30s 冷却 · Apache 2.0",
       cmp_r2_stack: "Python · Google Flow",
       cmp_r2_scope: "影视分镜、Nano Banana 2.1 资产与 Veo 3.1 / Omni 1.2 视频生成",
-      cmp_r2_tests: "v0.3.2 · 38/38 测试全通",
+      cmp_r2_tests: "v0.3.3 · 47/47 测试全通",
       cmp_r2_quota: "防穿透积分嗅探器；60 积分单次 / 120 积分会话上限",
       cmp_r3_stack: "JS · MV3 · CLI · MCP",
       cmp_r3_scope: "面向 AI 抓取、llms.txt、Schema 与 E-E-A-T 的 GEO/AEO 审计",
@@ -502,10 +502,10 @@
       cs_title: "GEO 基准实证案例：静态开源主页全栈优化",
       byline_author: "作者：qq136692547-cmyk",
       byline_published: "发布于 2026 年 4 月 10 日",
-      byline_updated: '最近更新 <time datetime="2026-12-06">2026-12-06</time>',
-      byline_proof: "已通过 GeoScore 100/100 审计、Chrome 商店验证及 307/307 旗舰单元测试",
+      byline_updated: '最近更新 <time datetime="2026-12-07">2026-12-07</time>',
+      byline_proof: "已通过 GeoScore 100/100 审计、Chrome 商店验证及 330/330 旗舰单元测试",
       cs_prose:
-        '生成式引擎优化（GEO）的基准测试分析表明，仅靠简洁的前端视觉界面并不足以让 AI 搜索引擎稳定引用你的站点；事实上，本开源导航站在 <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> 上的基线审计得分为 53 / 100（53.0%），核心短板在于缺少机器可读的发现端点以及独立顶层的 JSON-LD 实体描述。因此，我们围绕可验证的开源工程基准对主页进行了系统性重构：<code>antigravity-aistudio</code> v0.2.2 在 269 项单元测试中保持 100% 通过率，并将 4,000 至 1,000,000 Token 的重度推理任务卸载至纯 Gemini 4；与此同时，<code>antigravity-flow</code> v0.3.2 通过了全部 38 项测试，并对共享 Google One AI 积分池强制执行 60 积分单次硬顶保护。此外，<code>geo-score</code> v1.9 以 0% 遥测追踪开销在浏览器端执行 11 个维度 85 项透明检测，显著优于依赖付费订阅的闭源工具。同时，在静态 HTML 中显式配置顶层 Organization、Person、Article、FAQPage 与 HowTo 结构化数据以及 28 条显式爬虫放行规则（覆盖 20 国际 + 9 国产 AI 与搜索爬虫，含 Bytespider 与 PetalBot）后，检索智能体可以直接解析所有工程事实。然而，这类浏览器子智能体工作流也存在客观的权衡与局限性：需要注意的是，自动化交互依赖上游网页界面稳定度，而且 Cloudflare 对外暴露的评分徽章边缘缓存周期为 6 小时（<code>s-maxage=21600</code>），代码推送后不会在徽章图像上立即生效，这一点在实际运维与社区反馈中均需如实说明。',
+        '生成式引擎优化（GEO）的基准测试分析表明，仅靠简洁的前端视觉界面并不足以让 AI 搜索引擎稳定引用你的站点；事实上，本开源导航站在 <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> 上的基线审计得分为 53 / 100（53.0%），核心短板在于缺少机器可读的发现端点以及独立顶层的 JSON-LD 实体描述。因此，我们围绕可验证的开源工程基准对主页进行了系统性重构：<code>antigravity-aistudio</code> v0.2.3 在 283 项单元测试中保持 100% 通过率，在将 4,000 至 1,000,000 Token 的重度推理任务卸载至纯 Gemini 4 的同时提供草稿/会话隔离、本地 Diff 压缩与可选网页兜底；与此同时，<code>antigravity-flow</code> v0.3.3 通过了全部 47 项测试，在 <code>/project/&lt;id&gt;</code> 会话隔离之上对共享 Google One AI 积分池强制执行 60 积分单次硬顶保护。此外，<code>geo-score</code> v1.9 以 0% 遥测追踪开销在浏览器端执行 11 个维度 85 项透明检测，显著优于依赖付费订阅的闭源工具。同时，在静态 HTML 中显式配置顶层 Organization、Person、Article、FAQPage 与 HowTo 结构化数据以及 28 条显式爬虫放行规则（覆盖 18 国际 + 10 国产 AI 与搜索爬虫，含 Bytespider 与 PetalBot）后，检索智能体可以直接解析所有工程事实。然而，这类浏览器子智能体工作流也存在客观的权衡与局限性：需要注意的是，自动化交互依赖上游网页界面稳定度，而且 Cloudflare 对外暴露的评分徽章边缘缓存周期为 6 小时（<code>s-maxage=21600</code>），代码推送后不会在徽章图像上立即生效，这一点在实际运维与社区反馈中均需如实说明。',
       cs_quote:
         "“GEO 的核心在于为公开技术文档提供清晰的 AI 爬虫放行策略、规范化的 llms.txt 索引、独立顶层 JSON-LD 实体以及可验证的 E-E-A-T 信任页面，从而让生成式检索系统准确引用一手工程事实。”",
       cs_quote_cite:
@@ -530,10 +530,10 @@
         "qq136692547-cmyk 开源导航官网是作者维护的 12 个原创开源项目的权威静态索引与技术文档中心（同时展示 L.D. Studio 在支付宝 SkillPay 上架的 6 款商业 Agent Skill）。站点本身零运行时依赖、零追踪埋点。",
       faq_q2: "antigravity-aistudio 如何实现零消耗本地 IDE 配额？",
       faq_a2:
-        "antigravity-aistudio v0.2.2 通过 Antigravity 内置浏览器子智能体，将 4,000 至 1,000,000 Token 的长上下文推理、Prompt 调优与独立 Diff 终审卸载至 Google AI Studio 纯 Gemini 4（Hydrogen、Argon、Neon、Carbon，强制 Thinking High+），而本地文件改写、Git 操作与单元测试留在本地执行。",
+        "antigravity-aistudio v0.2.3 通过 Antigravity 内置浏览器子智能体，将 4,000 至 1,000,000 Token 的长上下文推理、Prompt 调优与独立 Diff 终审卸载至 Google AI Studio 纯 Gemini 4（Hydrogen、Argon、Neon、Carbon，强制 Thinking High+），同时内置草稿保护与跨会话隔离（check-session）、上传前本地 Diff/日志压缩（compact）与可选 gemini.google.com 仅备稿兜底通道（check-fallback），而本地文件改写、Git 操作与单元测试留在本地执行。",
       faq_q3: "antigravity-flow 如何保护共享 Google One AI 积分池？",
       faq_a3:
-        "antigravity-flow v0.3.2 内置防穿透实时积分嗅探器，在点击生成前严格校验可见积分提示；0 积分静态 Nano Banana 2.1 生图在单会话 12 次软上限内自动执行，而付费 Veo 3.1 或 Omni 1.2 视频任务默认进入检查点确认模式，受单次 60 积分硬顶与单会话 120 积分上限约束。",
+        "antigravity-flow v0.3.3 内置防穿透实时积分嗅探器与写稿前草稿/跨项目会话隔离（check-session），在写入提示词或点击生成前同步校验可见积分提示与 /project/<id> 路由；0 积分静态 Nano Banana 2.1 生图在单会话 12 次软上限内自动执行，而付费 Veo 3.1 或 Omni 1.2 视频任务默认进入检查点确认模式，受单次 60 积分硬顶与单会话 120 积分上限约束。",
       faq_q4: "antigravity-aistudio、antigravity-flow 与 geo-score 的定位有何区别？",
       faq_a4:
         "antigravity-aistudio 专注于 Google AI Studio 中的云端文本、代码与多模态重度推理卸载；antigravity-flow 专注于 Google Flow 影视分镜、资产管理与 Veo 3.1 / Omni 1.2 视频渲染编排；geo-score 则是独立的 GEO/AEO AI 搜索诊断平台（含 Web 应用、Chrome MV3 扩展 v1.9、CLI 与 MCP 服务），覆盖 11 个维度 85+ 项检测。",
@@ -548,7 +548,7 @@
       ep_aitxt: "AI 爬虫授权范围、署名规范与开源协议声明",
       ep_summary: "覆盖全部 12 个项目的结构化 JSON 摘要",
       ep_faq: "结构化 JSON 常见问题数据集",
-      ep_robots: "显式配置 28 条放行规则（覆盖 20 国际 + 9 国产 AI 与搜索爬虫，含 Bytespider 与 PetalBot）",
+      ep_robots: "显式配置 28 条放行规则（覆盖 18 国际 + 10 国产 AI 与搜索爬虫，含 Bytespider 与 PetalBot）",
       ep_sitemap: "规范 XML 站点页面索引",
       disc_refs_h3: "权威参考规范与延伸阅读",
       disc_refs_p: "支撑本站内容安全策略、结构化语义与 GEO 审计实践的公开标准与参考资源：",
@@ -581,7 +581,7 @@
         "qq136692547-cmyk 开源实验室专注于务实的 AI 工作流插件、本地优先桌面与浏览器效率工具、生成式引擎优化（GEO）诊断工具以及透明的跨境电商/金融计算器。收录的 12 个项目均在 GitHub 公开源码，同时在支付宝 SkillPay 运营 L.D. Studio（6 款商业技能）。",
       about_h2_principles: "工程原则与验证标准",
       about_li_1:
-        "防穿透安全边界：旗舰插件（antigravity-aistudio v0.2.2 采用 Apache 2.0 且 269/269 项测试全通、antigravity-flow v0.3.2 含 38/38 项测试全通）在远程动作前强制执行零重试核验熔断与积分上限控制。",
+        "防穿透安全边界：旗舰插件（antigravity-aistudio v0.2.3 采用 Apache 2.0 且 283/283 项测试全通、antigravity-flow v0.3.3 含 47/47 项测试全通）在远程动作前强制执行零重试核验熔断、草稿/跨会话隔离与积分上限控制。",
       about_li_2:
         "本地优先数据托管：QuickNote（SQLite）、bookmark-health-master（Chrome MV3 v2.2.0）与 anan-devtools 默认将用户数据完全保存在本地设备。",
       about_li_3:

@@ -1,6 +1,6 @@
 # qq136692547-cmyk Open-Source Hub
 
-> Independent open-source engineering lab and developer hub by qq136692547-cmyk, showcasing 12 source-available projects across Antigravity AI & Gemini plugins (antigravity-aistudio v0.2.2, antigravity-flow v0.3.2), local-first developer utilities, AI Search / GEO auditing (geo-score v1.9), and commerce analytics, plus the official Alipay SkillPay commercial storefront (L.D. Studio｜AI Skill 工坊, 6 live commercial Agent Skills). Zero runtime dependencies and zero tracking telemetry.
+> Independent open-source engineering lab and developer hub by qq136692547-cmyk, showcasing 12 source-available projects across Antigravity AI & Gemini plugins (antigravity-aistudio v0.2.3, antigravity-flow v0.3.3), local-first developer utilities, AI Search / GEO auditing (geo-score v1.9), and commerce analytics, plus the official Alipay SkillPay commercial storefront (L.D. Studio｜AI Skill 工坊, 6 live commercial Agent Skills). Zero runtime dependencies and zero tracking telemetry.
 
 ## Hub & Trust Pages
 
@@ -23,8 +23,8 @@
 
 ## Flagship & Core Projects
 
-- [antigravity-aistudio v0.2.2](https://github.com/qq136692547-cmyk/antigravity-aistudio): Pure Gemini 4 cloud offloading plugin (Apache 2.0) for Google AI Studio via Antigravity browser subagent (1M context, Thinking High+, 269/269 tests passing)
-- [antigravity-flow v0.3.2](https://github.com/qq136692547-cmyk/antigravity-flow): Google Flow filmmaking & multimodal generation plugin featuring Fail-Closed Credit Sniffer, Veo 3.1 & Omni 1.2 grammar, and 60-credit ceiling (38/38 tests passing)
+- [antigravity-aistudio v0.2.3](https://github.com/qq136692547-cmyk/antigravity-aistudio): Pure Gemini 4 cloud offloading plugin (Apache 2.0) for Google AI Studio via Antigravity browser subagent (1M context, Thinking High+, draft/session guard, diff compactor, opt-in web fallback, 283/283 tests passing)
+- [antigravity-flow v0.3.3](https://github.com/qq136692547-cmyk/antigravity-flow): Google Flow filmmaking & multimodal generation plugin featuring Fail-Closed Credit Sniffer, composer draft & /project/<id> session isolation, Veo 3.1 & Omni 1.2 grammar, and 60-credit ceiling (47/47 tests passing)
 - [geo-score v1.9](https://github.com/qq136692547-cmyk/geo-score): Open-source GEO/AEO audit platform (11 dimensions, 85 checks) with live web scanner at [geoscore.help](https://geoscore.help/), Chrome Extension v1.9, CLI, and MCP server
 - [magpie-gemini-media-tools](https://github.com/qq136692547-cmyk/magpie-gemini-media-tools): Multimodal MCP plugin exposing Nano Banana 2.1, Gemini Files API, and 3.8 TTS
 - [magpie-google-aistudio](https://github.com/qq136692547-cmyk/magpie-google-aistudio): Official API-key Google AI Studio model provider plugin for Magpie and OpenCode
@@ -41,6 +41,6 @@
 - [AI Policy (.well-known/ai.txt)](https://qq136692547-cmyk.github.io/.well-known/ai.txt): Machine-readable AI crawler permissions, attribution format, and license terms
 - [AI Summary JSON (/ai/summary.json)](https://qq136692547-cmyk.github.io/ai/summary.json): Structured JSON catalog of all 12 projects, key pages, and endpoint metadata
 - [AI FAQ JSON (/ai/faq.json)](https://qq136692547-cmyk.github.io/ai/faq.json): Structured Q&A pairs covering architecture, quota protection, and telemetry policy
-- [Robots Policy (/robots.txt)](https://qq136692547-cmyk.github.io/robots.txt): 28 explicit allow rules covering 20 international + 9 Chinese AI & search bots (incl. Bytespider & PetalBot)
+- [Robots Policy (/robots.txt)](https://qq136692547-cmyk.github.io/robots.txt): 28 explicit allow rules covering 18 international + 10 Chinese AI & search bots (incl. Bytespider & PetalBot)
 - [XML Sitemap (/sitemap.xml)](https://qq136692547-cmyk.github.io/sitemap.xml): Canonical page index with lastmod timestamps
 - Crawl Rate Limit: Automated agents and crawlers should observe a polite rate limit of at most 1 request per 5 seconds (12 requests/minute; equivalent X-RateLimit budget for static CDN endpoints), cache JSON/Markdown discovery responses for at least 1 hour, and avoid automated stress bursts against GitHub Pages or upstream GitHub API endpoints.
