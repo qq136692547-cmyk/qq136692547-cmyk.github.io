@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>qq136692547-cmyk Engineering Blog</title>
+    <link>https://qq136692547-cmyk.github.io/blog/</link>
+    <description>Technical benchmarks, AI workflow engineering notes, Nano Banana 3 guides, and GeoScore 100/100 static web architecture case studies by qq136692547-cmyk.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 09 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <atom:link href="https://qq136692547-cmyk.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Nano Banana 3 Developer &amp; Flow Engineering Guide: Layered SVGs, 3-6 Layer Split &amp; Token Pricing</title>
+      <link>https://qq136692547-cmyk.github.io/blog/nano-banana-3-developer-guide.html</link>
+      <guid isPermaLink="true">https://qq136692547-cmyk.github.io/blog/nano-banana-3-developer-guide.html</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Hands-on engineering breakdown of gemini-nano-banana-3 layered SVGs, 3-6 PNG layer decomposition, 1K-8K Standard vs Batch pricing, and antigravity-flow v0.3.4 credit guards.</description>
+    </item>
+    <item>
+      <title>Nano Banana 3 Interactive Workbench (Zero-Backend Layered SVG &amp; Token Calculator)</title>
+      <link>https://qq136692547-cmyk.github.io/nano-banana-3.html</link>
+      <guid isPermaLink="true">https://qq136692547-cmyk.github.io/nano-banana-3.html</guid>
+      <pubDate>Wed, 09 Dec 2026 11:30:00 +0000</pubDate>
+      <description>Client-side gemini-nano-banana-3 prompt and API code generator, 1K-8K token and Google Flow credit calculator, and sanitized live SVG layer inspector.</description>
+    </item>
+    <item>
+      <title>From 53 to 100 on GeoScore: Engineering a Zero-Dependency Static Hub for 28 AI Crawlers</title>
+      <link>https://qq136692547-cmyk.github.io/blog/geoscore-53-to-100-static-hub-case-study.html</link>
+      <guid isPermaLink="true">https://qq136692547-cmyk.github.io/blog/geoscore-53-to-100-static-hub-case-study.html</guid>
+      <pubDate>Sun, 06 Dec 2026 15:30:00 +0000</pubDate>
+      <description>Empirical case study detailing the 11-dimension GEO refactor of qq136692547-cmyk.github.io from 53/100 to 100/100 with 28 AI crawler directives, SHA-256 CSP, and 86 KB self-hosted fonts.</description>
+    </item>
+  </channel>
+</rss>

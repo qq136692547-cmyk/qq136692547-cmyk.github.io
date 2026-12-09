@@ -1,5 +1,5 @@
 # AI Crawler Policy — qq136692547-cmyk Open-Source Hub (qq136692547-cmyk.github.io)
-# Last-Updated: 2026-12-07
+# Last-Updated: 2026-12-09
 # This file declares how AI crawlers and agents may discover, index, and cite this site.
 
 # ============================================================
@@ -36,6 +36,7 @@ Structured machine-readable endpoints available without authentication:
   - /ai/summary.json   — Structured JSON project & endpoint catalog
   - /ai/faq.json       — Structured JSON FAQ dataset
   - /sitemap.xml       — Canonical XML sitemap
+  - /feed.xml          — RSS 2.0 engineering blog & workbench feed
   - /robots.txt        — Explicit AI crawler permissions
 
 # ============================================================

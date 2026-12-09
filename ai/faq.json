@@ -2,7 +2,7 @@
   "$schema": "https://geoscore.help/ai/schema/faq.v1.json",
   "site": "qq136692547-cmyk Open-Source Hub",
   "url": "https://qq136692547-cmyk.github.io/",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-09",
   "faqs": [
     {
       "id": "what-is-hub",
@@ -19,7 +19,7 @@
     {
       "id": "how-does-flow-protect-credits",
       "question": "How does antigravity-flow protect shared Google One AI credits?",
-      "answer": "antigravity-flow v0.3.3 enforces a Fail-Closed Live Credit Sniffer and pre-fill composer draft/session isolation (check-session) that validate both the visible credit indicator and active /project/<id> route before touching the composer or clicking Start generation. Static Nano Banana 2.1 images cost 0 credits within a 12-dispatch session soft cap, whereas paid Veo 3.1 or Omni 1.2 video shots pause in checkpoint mode under a 60-credit ceiling and 120-credit session limit.",
+      "answer": "antigravity-flow v0.3.4 enforces a Fail-Closed Live Credit Sniffer and pre-fill composer draft/session isolation (check-session) that validate both the visible credit indicator and active /project/<id> route before touching the composer or clicking Start generation. Static Nano Banana 3 images cost 0 credits within a 12-dispatch session soft cap, whereas paid Veo 3.1 or Omni 1.2 video shots pause in checkpoint mode under a 60-credit ceiling and 120-credit session limit.",
       "category": "safety"
     },
     {
