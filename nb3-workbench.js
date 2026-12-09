@@ -203,7 +203,10 @@ Flow Guard Checklist:
     if (calcSaveEl) calcSaveEl.textContent = `$${savings.toFixed(2)}`;
   }
 
+  let lastStatusPair = null;
+
   function setSvgStatus(enMsg, zhMsg) {
+    lastStatusPair = [enMsg, zhMsg];
     if (!svgStatusEl) return;
     svgStatusEl.textContent = isZh() ? zhMsg : enMsg;
   }
@@ -228,7 +231,9 @@ Flow Guard Checklist:
     groups.forEach((g, idx) => {
       const layerId = g.getAttribute("data-layer") || g.getAttribute("id") || `layer-${idx + 1}`;
       g.setAttribute("data-layer", layerId);
-      const labelText = g.getAttribute("data-label") || g.getAttribute("id") || `Layer ${idx + 1}`;
+      const labelText = isZh()
+        ? g.getAttribute("data-label-zh") || g.getAttribute("data-label") || g.getAttribute("id") || `图层 ${idx + 1}`
+        : g.getAttribute("data-label") || g.getAttribute("id") || `Layer ${idx + 1}`;
 
       const row = document.createElement("div");
       row.className = "wb-layer-row";
@@ -537,6 +542,18 @@ Flow Guard Checklist:
       } finally {
         byokRunBtn.disabled = false;
       }
+    });
+  }
+
+  if (typeof MutationObserver === "function") {
+    new MutationObserver(() => {
+      rebuildLayerControls();
+      if (lastStatusPair && svgStatusEl) {
+        svgStatusEl.textContent = isZh() ? lastStatusPair[1] : lastStatusPair[0];
+      }
+    }).observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ["data-lang"],
     });
   }
 

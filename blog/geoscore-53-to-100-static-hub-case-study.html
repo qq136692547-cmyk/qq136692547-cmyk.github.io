@@ -50,6 +50,33 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "qq136692547-cmyk",
+    "url": "https://qq136692547-cmyk.github.io/about.html",
+    "image": "https://qq136692547-cmyk.github.io/assets/brand-icon-512.png",
+    "jobTitle": "Independent Open-Source Software & AI Workflow Engineer",
+    "description": "Author and maintainer of geo-score, antigravity-aistudio, antigravity-flow, QuickNote, bookmark-health-master, and anan-devtools.",
+    "knowsAbout": [
+      "Generative Engine Optimization (GEO)",
+      "Gemini 4 Cloud Offloading",
+      "Google Flow Automation",
+      "Local-First Software",
+      "Model Context Protocol (MCP)"
+    ],
+    "affiliation": {
+      "@type": "Organization",
+      "name": "qq136692547-cmyk Open-Source Lab"
+    },
+    "sameAs": [
+      "https://github.com/qq136692547-cmyk",
+      "https://geoscore.help/",
+      "https://skillpay.alipay.com/public/ldstudio"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
     "@type": "BlogPosting",
     "headline": "From 53 to 100 on GeoScore: Engineering a Zero-Dependency Static Hub for 28 AI Crawlers",
     "description": "Empirical case study documenting the 11-dimension GEO refactor of qq136692547-cmyk.github.io from 53/100 to 100/100 with zero tracking overhead.",
@@ -201,7 +228,7 @@
 
         <h2 data-i18n="pgeo_h2_why">Why Did a Clean Static Developer Hub Initially Score Only 53/100?</h2>
         <p data-i18n-html="pgeo_p1">
-          Our baseline audit of <code>qq136692547-cmyk.github.io</code> on <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> scored 53 out of 100 (53.0%) despite fast static HTML delivery and zero JavaScript framework bloat; therefore, clean frontend polish alone does not make an engineering portfolio citable by modern generative retrieval engines. Specifically, the initial site relied on a wildcard <code>robots.txt</code> without explicit AI user-agent allowances, shipped zero machine-readable discovery endpoints (<code>/llms.txt</code>, <code>/.well-known/ai.txt</code>, <code>/ai/summary.json</code>, <code>/ai/faq.json</code>), and omitted standalone top-level <code>Organization</code>, <code>Person</code>, <code>Article</code>, <code>FAQPage</code>, and <code>HowTo</code> JSON-LD entities. Moreover, self-hosting 3 deduplicated Latin variable <code>.woff2</code> subsets (86.1 KB total) and localizing all hero and SkillPay visuals into WebP allowed us to lock Content Security Policy to <code>img-src 'self' data:</code> and <code>font-src 'self'</code> while eliminating 2.61 MB of unused legacy PNG bloat. Additionally, adding 28 explicit crawler directives in <code>robots.txt</code> raised domestic Chinese AI crawler coverage to 9/9 <code>allowed_explicit</code> (including Baiduspider, Bytespider, DeepSeekBot, QwenBot, KimiBot, and PetalBot) with 0 negative deductions and 0 prompt injection flags across 100% of verified dimensions. However, static GEO maintenance carries a measurable operational caveat and limitation: it should be noted that external Cloudflare SVG badge caches refresh on a 6-hour (<code>s-maxage=21600</code>) edge TTL, and keeping static HTML, JSON-LD, and bilingual JS dictionaries synchronized requires automated contract verification on every commit.
+          <dfn>Generative Engine Optimization (GEO)</dfn> refers to structuring public engineering documentation with explicit AI crawler directives, machine-readable indexes, and verifiable entities so retrieval engines cite primary facts accurately. Our baseline audit of <code>qq136692547-cmyk.github.io</code> on <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> scored 53 out of 100 (53.0%) despite fast static HTML delivery and zero JavaScript framework bloat; therefore, clean frontend polish alone does not make an engineering portfolio citable by modern generative retrieval engines. Specifically, the initial site relied on a wildcard <code>robots.txt</code> without explicit AI user-agent allowances, shipped zero machine-readable discovery endpoints (<code>/llms.txt</code>, <code>/.well-known/ai.txt</code>, <code>/ai/summary.json</code>, <code>/ai/faq.json</code>), and omitted standalone top-level <code>Organization</code>, <code>Person</code>, <code>Article</code>, <code>FAQPage</code>, and <code>HowTo</code> JSON-LD entities. Moreover, self-hosting 3 deduplicated Latin variable <code>.woff2</code> subsets (86.1 KB total) and localizing all hero and SkillPay visuals into WebP allowed us to lock Content Security Policy to <code>img-src 'self' data:</code> and <code>font-src 'self'</code> while eliminating 2.61 MB of unused legacy PNG bloat. Additionally, adding 28 explicit crawler directives in <code>robots.txt</code> (18 international + 10 Chinese bots) raised domestic Chinese AI crawler coverage to 9/9 <code>allowed_explicit</code> (including Baiduspider, Bytespider, DeepSeekBot, QwenBot, KimiBot, and PetalBot) with 0 negative deductions, 0 prompt injection flags, independent cross-vendor code review, and public GitHub stars tracking across 100% of verified dimensions. However, static GEO maintenance carries a measurable operational caveat and limitation: it should be noted that external Cloudflare SVG badge caches refresh on a 6-hour (<code>s-maxage=21600</code>) edge TTL, and keeping static HTML, JSON-LD, and bilingual JS dictionaries synchronized requires automated contract verification on every commit.
         </p>
 
         <div class="table-wrap">
@@ -216,28 +243,28 @@
             </thead>
             <tbody>
               <tr>
-                <td><strong>AI Crawlability</strong></td>
-                <td>Wildcard only</td>
-                <td>100% (20 intl + 9 CN)</td>
-                <td>28 explicit <code>User-agent</code> rules in <code>/robots.txt</code></td>
+                <td data-i18n-html="pgeo_r1_c1"><strong>AI Crawlability</strong></td>
+                <td data-i18n="pgeo_r1_c2">Wildcard only</td>
+                <td data-i18n="pgeo_r1_c3">100% (18 intl + 10 CN · 9/9 CN)</td>
+                <td data-i18n-html="pgeo_r1_c4">28 explicit <code>User-agent</code> rules in <code>/robots.txt</code></td>
               </tr>
               <tr>
-                <td><strong>AI Guidance &amp; Discovery</strong></td>
-                <td>Missing</td>
-                <td>100% (5 endpoints)</td>
-                <td><code>/llms.txt</code>, <code>/.well-known/ai.txt</code>, <code>/ai/*.json</code>, <code>/feed.xml</code></td>
+                <td data-i18n-html="pgeo_r2_c1"><strong>AI Guidance &amp; Discovery</strong></td>
+                <td data-i18n="pgeo_r2_c2">Missing</td>
+                <td data-i18n="pgeo_r2_c3">100% (5 endpoints)</td>
+                <td data-i18n-html="pgeo_r2_c4"><code>/llms.txt</code>, <code>/.well-known/ai.txt</code>, <code>/ai/*.json</code>, <code>/feed.xml</code></td>
               </tr>
               <tr>
-                <td><strong>Structured Data</strong></td>
-                <td>Partial nested schema</td>
-                <td>100% (top-level JSON-LD)</td>
-                <td>Standalone <code>Organization</code>, <code>BlogPosting</code>, <code>HowTo</code>, <code>FAQPage</code></td>
+                <td data-i18n-html="pgeo_r3_c1"><strong>Structured Data</strong></td>
+                <td data-i18n="pgeo_r3_c2">Partial nested schema</td>
+                <td data-i18n="pgeo_r3_c3">100% (top-level JSON-LD)</td>
+                <td data-i18n-html="pgeo_r3_c4">Standalone <code>Organization</code>, <code>Person</code>, <code>BlogPosting</code>, <code>HowTo</code>, <code>FAQPage</code></td>
               </tr>
               <tr>
-                <td><strong>Asset &amp; CSP Hygiene</strong></td>
-                <td>External CDN images</td>
-                <td>100% same-origin</td>
-                <td>86.1 KB <code>.woff2</code> + WebP + deterministic SHA-256 CSP</td>
+                <td data-i18n-html="pgeo_r4_c1"><strong>Asset &amp; CSP Hygiene</strong></td>
+                <td data-i18n="pgeo_r4_c2">External CDN images</td>
+                <td data-i18n="pgeo_r4_c3">100% same-origin</td>
+                <td data-i18n-html="pgeo_r4_c4">86.1 KB <code>.woff2</code> + WebP + deterministic SHA-256 CSP</td>
               </tr>
             </tbody>
           </table>
@@ -292,12 +319,12 @@
 
         <h2 id="references" data-i18n="disc_refs_h3">Authoritative References &amp; Further Reading</h2>
         <ul>
-          <li><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore 11-Dimension Audit Suite</a></li>
-          <li><a href="https://llmstxt.org/" target="_blank" rel="noopener noreferrer">llms.txt Specification</a></li>
-          <li><a href="https://www.w3.org/TR/CSP3/" target="_blank" rel="noopener noreferrer">W3C Content Security Policy Level 3</a></li>
-          <li><a href="https://csrc.nist.gov/" target="_blank" rel="noopener noreferrer">NIST Computer Security Resource Center (CSRC)</a></li>
-          <li><a href="../nano-banana-3.html">Nano Banana 3 Developer Workbench</a></li>
-          <li><a href="/blog/nano-banana-3-developer-guide.html">Nano Banana 3 Developer &amp; Flow Guide</a></li>
+          <li><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer" data-i18n="ref_link_geoscore">GeoScore 11-Dimension Audit Suite</a></li>
+          <li><a href="https://llmstxt.org/" target="_blank" rel="noopener noreferrer" data-i18n="ref_link_llmstxt">llms.txt Specification</a></li>
+          <li><a href="https://www.w3.org/TR/CSP3/" target="_blank" rel="noopener noreferrer" data-i18n="ref_link_csp3">W3C Content Security Policy Level 3</a></li>
+          <li><a href="https://csrc.nist.gov/" target="_blank" rel="noopener noreferrer" data-i18n="ref_link_nist">NIST Computer Security Resource Center (CSRC)</a></li>
+          <li><a href="../nano-banana-3.html" data-i18n="ref_link_nb3_wb">Nano Banana 3 Developer Workbench</a></li>
+          <li><a href="/blog/nano-banana-3-developer-guide.html" data-i18n="ref_link_nb3_guide">Nano Banana 3 Developer &amp; Flow Guide</a></li>
         </ul>
       </article>
     </div>

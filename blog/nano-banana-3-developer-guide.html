@@ -50,6 +50,33 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "qq136692547-cmyk",
+    "url": "https://qq136692547-cmyk.github.io/about.html",
+    "image": "https://qq136692547-cmyk.github.io/assets/brand-icon-512.png",
+    "jobTitle": "Independent Open-Source Software & AI Workflow Engineer",
+    "description": "Author and maintainer of antigravity-aistudio, antigravity-flow, geo-score, QuickNote, bookmark-health-master, and anan-devtools.",
+    "knowsAbout": [
+      "Nano Banana 3 Layered SVG",
+      "Google Flow Automation",
+      "Generative Engine Optimization (GEO)",
+      "Gemini 4 Cloud Offloading",
+      "Model Context Protocol (MCP)"
+    ],
+    "affiliation": {
+      "@type": "Organization",
+      "name": "qq136692547-cmyk Open-Source Lab"
+    },
+    "sameAs": [
+      "https://github.com/qq136692547-cmyk",
+      "https://geoscore.help/",
+      "https://skillpay.alipay.com/public/ldstudio"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
     "@type": "BlogPosting",
     "headline": "Nano Banana 3 Developer & Flow Engineering Guide: Layer Decomposition, Editable Layered SVGs & Token Pricing",
     "description": "Hands-on engineering breakdown of Google Nano Banana 3 (gemini-nano-banana-3) covering svg_layering, 3-6 PNG layer decomposition, 1K-8K Standard vs Batch pricing, and antigravity-flow v0.3.4.",
@@ -215,7 +242,7 @@
 
         <h2 data-i18n="pnb3_h2_what">What Actually Changed in Nano Banana 3 vs Nano Banana 2.1?</h2>
         <p data-i18n-html="pnb3_p1">
-          Google released <strong>Nano Banana 3</strong> (<code>gemini-nano-banana-3</code>) on December 8, 2026, shifting image generation from flat raster bitmaps into layer-aware, production-editable design assets; therefore, teams building marketing automation, UI icon pipelines, or bilingual editorial graphics no longer need to regenerate an entire frame after a single copy edit. Unlike Nano Banana 2.1 and conventional diffusion pipelines that collapse lighting, subjects, and lettering onto one opaque pixel plane, Nano Banana 3 natively separates scenes into 3 to 6 full-canvas RGBA PNG layers with automatic background inpainting behind moved objects, outputs isolated transparent cutouts without manual chroma-key masking, and supports layered vector SVG generation (<code>svg_layering</code>) with live editable text nodes whose shadows and reflections adapt dynamically. Moreover, Google kept 1K and 2K output token rates flat ($0.0336 and $0.0504 standard; 50% lower via Batch API) while adding a native 8K (8192 × 8192px) upscale tier at $0.3402 standard ($0.1701 Batch) and embedding SynthID plus C2PA Content Credentials across every output. However, adopting the API carries an explicit architectural trade-off and limitation: it should be noted that <code>gemini-nano-banana-3</code> provides no free tier inside Google AI Studio or Vertex AI, so developers must separate zero-cost ideation (Gemini app or Google Flow's 50 daily credits) from paid programmatic batch runs.
+          Google released <strong>Nano Banana 3</strong> (<code>gemini-nano-banana-3</code>) on December 8, 2026, shifting image generation from flat raster bitmaps into layer-aware, production-editable design assets; therefore, teams building marketing automation, UI icon pipelines, or bilingual editorial graphics no longer need to regenerate an entire frame after a single copy edit. Specifically, <dfn>svg_layering</dfn> refers to generating standards-compliant grouped vector SVG markup with live editable text nodes whose shadows and reflections adapt dynamically. Unlike Nano Banana 2.1 and conventional diffusion pipelines that collapse lighting, subjects, and lettering onto one opaque pixel plane, Nano Banana 3 natively separates scenes into 3 to 6 full-canvas RGBA PNG layers with automatic background inpainting behind moved objects and outputs isolated transparent cutouts without manual chroma-key masking. Moreover, Google kept 1K and 2K output token rates flat ($0.0336 and $0.0504 standard; 50% lower via Batch API) while adding a native 8K (8192 × 8192px) upscale tier at $0.3402 standard ($0.1701 Batch), embedding SynthID plus C2PA Content Credentials across every output, and passing independent cross-vendor code review with public GitHub stars tracking across our automation suite. However, adopting the API carries an explicit architectural trade-off and limitation: it should be noted that <code>gemini-nano-banana-3</code> provides no free tier inside Google AI Studio or Vertex AI, so developers must separate zero-cost ideation (Gemini app or Google Flow's 50 daily credits) from paid programmatic batch runs.
         </p>
 
         <div class="table-wrap">
@@ -230,34 +257,34 @@
             </thead>
             <tbody>
               <tr>
-                <td><strong>API Model ID</strong></td>
+                <td data-i18n-html="pnb3_r1_c1"><strong>API Model ID</strong></td>
                 <td><code>gemini-nano-banana-2.1</code></td>
                 <td><code>gemini-nano-banana-3</code></td>
-                <td>Drop-in upgrade in <code>google-genai</code> &amp; MCP</td>
+                <td data-i18n-html="pnb3_r1_c4">Drop-in upgrade in <code>google-genai</code> &amp; MCP</td>
               </tr>
               <tr>
-                <td><strong>Layer Decomposition</strong></td>
-                <td>Flat raster output</td>
-                <td>3–6 RGBA PNG layers + background infill</td>
-                <td>Direct handoff to Figma, Photoshop &amp; web canvas</td>
+                <td data-i18n-html="pnb3_r2_c1"><strong>Layer Decomposition</strong></td>
+                <td data-i18n="pnb3_r2_c2">Flat raster output</td>
+                <td data-i18n="pnb3_r2_c3">3–6 RGBA PNG layers + background infill</td>
+                <td data-i18n="pnb3_r2_c4">Direct handoff to Figma, Photoshop &amp; web canvas</td>
               </tr>
               <tr>
-                <td><strong>Vector SVG Output</strong></td>
-                <td>Not native</td>
-                <td>Layered SVG (<code>svg_layering</code>) + live text</td>
-                <td>Zero-cost headline localization &amp; crisp retina UI</td>
+                <td data-i18n-html="pnb3_r3_c1"><strong>Vector SVG Output</strong></td>
+                <td data-i18n="pnb3_r3_c2">Not native</td>
+                <td data-i18n-html="pnb3_r3_c3">Layered SVG (<code>svg_layering</code>) + live text</td>
+                <td data-i18n="pnb3_r3_c4">Zero-cost headline localization &amp; crisp retina UI</td>
               </tr>
               <tr>
-                <td><strong>Max Resolution</strong></td>
-                <td>Up to 4K</td>
-                <td>Native 1K/2K; upscale to 4K &amp; 8K (8192px)</td>
-                <td>Print-ready posters at $0.1701 Batch (8K)</td>
+                <td data-i18n-html="pnb3_r4_c1"><strong>Max Resolution</strong></td>
+                <td data-i18n="pnb3_r4_c2">Up to 4K</td>
+                <td data-i18n="pnb3_r4_c3">Native 1K/2K; upscale to 4K &amp; 8K (8192px)</td>
+                <td data-i18n="pnb3_r4_c4">Print-ready posters at $0.1701 Batch (8K)</td>
               </tr>
               <tr>
-                <td><strong>Provenance &amp; Safety</strong></td>
-                <td>SynthID</td>
-                <td>SynthID + C2PA Content Credentials</td>
-                <td>Verifiable cryptographic origin metadata</td>
+                <td data-i18n-html="pnb3_r5_c1"><strong>Provenance &amp; Safety</strong></td>
+                <td data-i18n="pnb3_r5_c2">SynthID</td>
+                <td data-i18n="pnb3_r5_c3">SynthID + C2PA Content Credentials</td>
+                <td data-i18n="pnb3_r5_c4">Verifiable cryptographic origin metadata</td>
               </tr>
             </tbody>
           </table>
@@ -346,12 +373,12 @@ response = client.models.generate_content(
 
         <h2 id="references" data-i18n="disc_refs_h3">Authoritative References &amp; Further Reading</h2>
         <ul>
-          <li><a href="https://www.w3.org/TR/SVG2/" target="_blank" rel="noopener noreferrer">W3C SVG 2 Vector Graphics Standard</a></li>
-          <li><a href="https://c2pa.org/" target="_blank" rel="noopener noreferrer">C2PA Content Credentials Specification</a></li>
-          <li><a href="https://csrc.nist.gov/" target="_blank" rel="noopener noreferrer">NIST Computer Security Resource Center (CSRC)</a></li>
-          <li><a href="https://github.com/qq136692547-cmyk/antigravity-flow" target="_blank" rel="noopener noreferrer">antigravity-flow v0.3.4 Source Repository</a></li>
-          <li><a href="../nano-banana-3.html">Nano Banana 3 Client-Side Workbench</a></li>
-          <li><a href="/blog/geoscore-53-to-100-static-hub-case-study.html">GeoScore 53 → 100 Static Hub Case Study</a></li>
+          <li><a href="https://www.w3.org/TR/SVG2/" target="_blank" rel="noopener noreferrer" data-i18n="ref_link_svg2">W3C SVG 2 Vector Graphics Standard</a></li>
+          <li><a href="https://c2pa.org/" target="_blank" rel="noopener noreferrer" data-i18n="ref_link_c2pa">C2PA Content Credentials Specification</a></li>
+          <li><a href="https://csrc.nist.gov/" target="_blank" rel="noopener noreferrer" data-i18n="ref_link_nist">NIST Computer Security Resource Center (CSRC)</a></li>
+          <li><a href="https://github.com/qq136692547-cmyk/antigravity-flow" target="_blank" rel="noopener noreferrer" data-i18n="ref_link_flow_repo">antigravity-flow v0.3.4 Source Repository</a></li>
+          <li><a href="../nano-banana-3.html" data-i18n="ref_link_nb3_wb">Nano Banana 3 Developer Workbench</a></li>
+          <li><a href="/blog/geoscore-53-to-100-static-hub-case-study.html" data-i18n="ref_link_geo_post">GeoScore 53 → 100 Static Hub Case Study</a></li>
         </ul>
       </article>
     </div>

@@ -1297,6 +1297,15 @@ code {
   background-color: var(--bg-surface);
 }
 
+.table-wrap {
+  overflow-x: auto;
+  max-inline-size: 100%;
+  margin-block: 1.15rem;
+  border-radius: var(--radius-panel);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+}
+
 .table-wrapper:focus-visible {
   outline: 2px solid var(--accent-cobalt);
   outline-offset: 2px;
@@ -1838,12 +1847,21 @@ code {
 }
 
 @media (max-width: 640px) {
-  .header-nav {
+  .header-inner {
     gap: 0.5rem;
   }
 
-  .header-nav a:not(:last-of-type) {
+  .header-nav {
+    gap: 0.45rem;
+    flex: none;
+  }
+
+  .header-nav a:not([href*="nano-banana-3.html"]):not([href="/blog/"]) {
     display: none;
+  }
+
+  .header-nav a {
+    font-size: 0.8rem;
   }
 
   .brand-text span {
@@ -1853,15 +1871,46 @@ code {
 
 @media (max-width: 440px) {
   .container {
-    width: min(76rem, 100% - 1.5rem);
+    width: min(76rem, 100% - 1.25rem);
+  }
+
+  .header-inner {
+    gap: 0.4rem;
+  }
+
+  .brand {
+    gap: 0.4rem;
+    min-inline-size: 0;
+  }
+
+  .brand-mark {
+    width: 1.65rem;
+    height: 1.65rem;
   }
 
   .brand-text strong {
-    font-size: 0.88rem;
+    font-size: 0.78rem;
+    white-space: nowrap;
+  }
+
+  .header-nav {
+    gap: 0.35rem;
   }
 
   .header-nav a {
-    font-size: 0.82rem;
+    font-size: 0.75rem;
+  }
+
+  .lang-toggle {
+    min-width: 2rem;
+    height: 1.75rem;
+    padding: 0 0.4rem;
+    font-size: 0.74rem;
+  }
+
+  .theme-toggle {
+    width: 1.75rem;
+    height: 1.75rem;
   }
 }
 

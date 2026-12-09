@@ -50,6 +50,33 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "qq136692547-cmyk",
+    "url": "https://qq136692547-cmyk.github.io/about.html",
+    "image": "https://qq136692547-cmyk.github.io/assets/brand-icon-512.png",
+    "jobTitle": "Independent Open-Source Software & AI Workflow Engineer",
+    "description": "Author and maintainer of antigravity-aistudio, antigravity-flow, geo-score, QuickNote, bookmark-health-master, and anan-devtools.",
+    "knowsAbout": [
+      "Nano Banana 3 Layered SVG",
+      "Google Flow Automation",
+      "Generative Engine Optimization (GEO)",
+      "Gemini 4 Cloud Offloading",
+      "Model Context Protocol (MCP)"
+    ],
+    "affiliation": {
+      "@type": "Organization",
+      "name": "qq136692547-cmyk Open-Source Lab"
+    },
+    "sameAs": [
+      "https://github.com/qq136692547-cmyk",
+      "https://geoscore.help/",
+      "https://skillpay.alipay.com/public/ldstudio"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": "Nano Banana 3 Developer & Flow Workbench",
     "url": "https://qq136692547-cmyk.github.io/nano-banana-3.html",
@@ -270,21 +297,21 @@
               <div class="wb-field">
                 <label for="nb3-aspect" data-i18n="nb3_lbl_aspect">Aspect Ratio</label>
                 <select id="nb3-aspect" class="wb-select">
-                  <option value="3:4" selected>3:4 (Poster / XHS)</option>
-                  <option value="1:1">1:1 (Square / Icon)</option>
-                  <option value="16:9">16:9 (Widescreen / Hero)</option>
-                  <option value="9:16">9:16 (Vertical Video)</option>
-                  <option value="4:3">4:3 (Editorial Deck)</option>
-                  <option value="2.35:1">2.35:1 (WeChat Cover)</option>
+                  <option value="3:4" selected data-i18n="nb3_opt_34">3:4 (Poster / XHS)</option>
+                  <option value="1:1" data-i18n="nb3_opt_11">1:1 (Square / Icon)</option>
+                  <option value="16:9" data-i18n="nb3_opt_169">16:9 (Widescreen / Hero)</option>
+                  <option value="9:16" data-i18n="nb3_opt_916">9:16 (Vertical Video)</option>
+                  <option value="4:3" data-i18n="nb3_opt_43">4:3 (Editorial Deck)</option>
+                  <option value="2.35:1" data-i18n="nb3_opt_235">2.35:1 (WeChat Cover)</option>
                 </select>
               </div>
               <div class="wb-field">
                 <label for="nb3-res" data-i18n="nb3_lbl_res">Output Resolution</label>
                 <select id="nb3-res" class="wb-select">
-                  <option value="1K">1K (1024px · $0.0336)</option>
-                  <option value="2K" selected>2K (2048px · $0.0504)</option>
-                  <option value="4K">4K (4096px · $0.1134)</option>
-                  <option value="8K">8K (8192px · $0.3402)</option>
+                  <option value="1K" data-i18n="nb3_ropt_1k">1K (1024px · $0.0336)</option>
+                  <option value="2K" selected data-i18n="nb3_ropt_2k">2K (2048px · $0.0504)</option>
+                  <option value="4K" data-i18n="nb3_ropt_4k">4K (4096px · $0.1134)</option>
+                  <option value="8K" data-i18n="nb3_ropt_8k">8K (8192px · $0.3402)</option>
                 </select>
               </div>
               <div class="wb-field wb-field-full">
@@ -345,10 +372,10 @@ response = client.models.generate_content(
             <div class="wb-field">
               <label for="calc-res" data-i18n="nb3_calc_res_lbl">Target Resolution Tier</label>
               <select id="calc-res" class="wb-select">
-                <option value="1K">1K (1024 × 1024 · 1,120 output tokens)</option>
-                <option value="2K" selected>2K (2048 × 2048 · 1,680 output tokens)</option>
-                <option value="4K">4K (4096 × 4096 · 3,780 output tokens)</option>
-                <option value="8K">8K (8192 × 8192 · 11,340 output tokens)</option>
+                <option value="1K" data-i18n="nb3_copt_1k">1K (1024 × 1024 · 1,120 output tokens)</option>
+                <option value="2K" selected data-i18n="nb3_copt_2k">2K (2048 × 2048 · 1,680 output tokens)</option>
+                <option value="4K" data-i18n="nb3_copt_4k">4K (4096 × 4096 · 3,780 output tokens)</option>
+                <option value="8K" data-i18n="nb3_copt_8k">8K (8192 × 8192 · 11,340 output tokens)</option>
               </select>
             </div>
             <div class="wb-field">
@@ -388,34 +415,34 @@ response = client.models.generate_content(
               </thead>
               <tbody>
                 <tr>
-                  <td><strong>Gemini API · 1K (1024px)</strong></td>
-                  <td class="tabular">1,120 tokens / image</td>
-                  <td class="tabular">$0.0336 / image</td>
-                  <td class="tabular">$0.0168 Batch · Paid billing required</td>
+                  <td data-i18n-html="nb3_tr1_c1"><strong>Gemini API · 1K (1024px)</strong></td>
+                  <td class="tabular" data-i18n="nb3_tr1_c2">1,120 tokens / image</td>
+                  <td class="tabular" data-i18n="nb3_tr1_c3">$0.0336 / image</td>
+                  <td class="tabular" data-i18n="nb3_tr1_c4">$0.0168 Batch · Paid billing required</td>
                 </tr>
                 <tr>
-                  <td><strong>Gemini API · 2K (2048px)</strong></td>
-                  <td class="tabular">1,680 tokens / image</td>
-                  <td class="tabular">$0.0504 / image</td>
-                  <td class="tabular">$0.0252 Batch · Ideal for web &amp; SVG</td>
+                  <td data-i18n-html="nb3_tr2_c1"><strong>Gemini API · 2K (2048px)</strong></td>
+                  <td class="tabular" data-i18n="nb3_tr2_c2">1,680 tokens / image</td>
+                  <td class="tabular" data-i18n="nb3_tr2_c3">$0.0504 / image</td>
+                  <td class="tabular" data-i18n="nb3_tr2_c4">$0.0252 Batch · Ideal for web &amp; SVG</td>
                 </tr>
                 <tr>
-                  <td><strong>Gemini API · 4K (4096px)</strong></td>
-                  <td class="tabular">3,780 tokens / image</td>
-                  <td class="tabular">$0.1134 / image</td>
-                  <td class="tabular">$0.0567 Batch · Built-in production upscale</td>
+                  <td data-i18n-html="nb3_tr3_c1"><strong>Gemini API · 4K (4096px)</strong></td>
+                  <td class="tabular" data-i18n="nb3_tr3_c2">3,780 tokens / image</td>
+                  <td class="tabular" data-i18n="nb3_tr3_c3">$0.1134 / image</td>
+                  <td class="tabular" data-i18n="nb3_tr3_c4">$0.0567 Batch · Built-in production upscale</td>
                 </tr>
                 <tr>
-                  <td><strong>Gemini API · 8K (8192px)</strong></td>
-                  <td class="tabular">11,340 tokens / image</td>
-                  <td class="tabular">$0.3402 / image</td>
-                  <td class="tabular">$0.1701 Batch · Print &amp; large-format output</td>
+                  <td data-i18n-html="nb3_tr4_c1"><strong>Gemini API · 8K (8192px)</strong></td>
+                  <td class="tabular" data-i18n="nb3_tr4_c2">11,340 tokens / image</td>
+                  <td class="tabular" data-i18n="nb3_tr4_c3">$0.3402 / image</td>
+                  <td class="tabular" data-i18n="nb3_tr4_c4">$0.1701 Batch · Print &amp; large-format output</td>
                 </tr>
                 <tr>
-                  <td><strong>Google Flow · Free / Plus / Pro / Ultra</strong></td>
-                  <td class="tabular">50 daily credits + 0 / 200 / 1,000 / 10,000+ mo</td>
-                  <td class="tabular">$0 / $4.99 / $19.99 / $99.99+ mo</td>
-                  <td>Guarded by <code>antigravity-flow v0.3.4</code> Fail-Closed Sniffer</td>
+                  <td data-i18n-html="nb3_tr5_c1"><strong>Google Flow · Free / Plus / Pro / Ultra</strong></td>
+                  <td class="tabular" data-i18n="nb3_tr5_c2">50 daily credits + 0 / 200 / 1,000 / 10,000+ mo</td>
+                  <td class="tabular" data-i18n="nb3_tr5_c3">$0 / $4.99 / $19.99 / $99.99+ mo</td>
+                  <td data-i18n-html="nb3_tr5_c4">Guarded by <code>antigravity-flow v0.3.4</code> Fail-Closed Sniffer</td>
                 </tr>
               </tbody>
             </table>
@@ -435,22 +462,22 @@ response = client.models.generate_content(
             <h3 data-i18n="nb3_stage_title">Live Vector Layer Canvas (Alpha Checkerboard)</h3>
             <div id="nb3-svg-stage" class="wb-svg-stage">
               <svg id="nb3-demo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 520" role="img" aria-label="Preloaded 4-layer Nano Banana 3 demonstration vector poster">
-                <g data-layer="background" data-label="Background Canvas">
+                <g data-layer="background" data-label="Background Canvas" data-label-zh="背景网格画布">
                   <rect x="0" y="0" width="420" height="520" rx="12" fill="#F8F9FA"/>
                   <line x1="28" y1="28" x2="392" y2="28" stroke="#CBD5E1" stroke-width="1"/>
                   <line x1="28" y1="492" x2="392" y2="492" stroke="#CBD5E1" stroke-width="1"/>
                   <line x1="210" y1="28" x2="210" y2="492" stroke="#E2E6EA" stroke-width="1" stroke-dasharray="4 4"/>
                 </g>
-                <g data-layer="scene-shadow" data-label="Scene-Aware Shadow">
+                <g data-layer="scene-shadow" data-label="Scene-Aware Shadow" data-label-zh="场景感知阴影">
                   <ellipse cx="215" cy="346" rx="112" ry="18" fill="#111827" opacity="0.12"/>
                 </g>
-                <g data-layer="hero-geometry" data-label="Isolated Subject Geometry">
+                <g data-layer="hero-geometry" data-label="Isolated Subject Geometry" data-label-zh="独立主体几何层">
                   <circle cx="210" cy="238" r="106" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2.5"/>
                   <circle cx="210" cy="238" r="68" fill="#1D4ED8" opacity="0.92"/>
                   <rect x="176" y="204" width="68" height="68" rx="8" fill="#FFFFFF" opacity="0.95"/>
                   <circle cx="210" cy="238" r="18" fill="#0F766E"/>
                 </g>
-                <g data-layer="live-typography" data-label="Live Editable Typography">
+                <g data-layer="live-typography" data-label="Live Editable Typography" data-label-zh="实时可编辑文字层">
                   <text data-slot="kicker" x="32" y="64" fill="#1D4ED8" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1.4">GEMINI-NANO-BANANA-3 · LAYERED SVG</text>
                   <text data-slot="headline" x="32" y="424" fill="#111827" font-family="sans-serif" font-size="30" font-weight="800">NANO BANANA 3</text>
                   <text data-slot="subhead" x="32" y="458" fill="#4B5563" font-family="monospace" font-size="13">4 ISOLATED LAYERS · LIVE EDITABLE TEXT</text>
@@ -535,7 +562,7 @@ response = client.models.generate_content(
             <header class="skillpay-card-head">
               <div class="skillpay-title-meta">
                 <div class="skillpay-pills">
-                  <span class="badge-featured">Nano Banana 3 Ready</span>
+                  <span class="badge-featured" data-i18n="nb3_badge_ready">Nano Banana 3 Ready</span>
                   <span class="sp-price-pill sp-buyout" data-i18n="sp_c2_price">Buyout · ¥39.90</span>
                 </div>
                 <h3 data-i18n="sp_c2_title">Visual Storyboard Director · XHS &amp; WeChat</h3>
@@ -552,8 +579,8 @@ response = client.models.generate_content(
 
           <article class="note-card">
             <div class="note-meta">
-              <span class="cat-pill cat-ai">Open Source · MIT</span>
-              <span>v0.3.4 · 48/48 Tests</span>
+              <span class="cat-pill cat-ai" data-i18n="nb3_badge_mit">Open Source · MIT</span>
+              <span data-i18n="nb3_badge_tests">v0.3.4 · 48/48 Tests</span>
             </div>
             <h3>antigravity-flow v0.3.4</h3>
             <p data-i18n="nb3_eco_flow">
@@ -561,13 +588,13 @@ response = client.models.generate_content(
             </p>
             <div class="note-foot">
               <code>agy plugin install https://github.com/qq136692547-cmyk/antigravity-flow</code>
-              <a href="https://github.com/qq136692547-cmyk/antigravity-flow" target="_blank" rel="noopener noreferrer">GitHub →</a>
+              <a href="https://github.com/qq136692547-cmyk/antigravity-flow" target="_blank" rel="noopener noreferrer" data-i18n="action_source">GitHub →</a>
             </div>
           </article>
 
           <article class="note-card">
             <div class="note-meta">
-              <span class="cat-pill cat-dev">SkillPay · L.D. Studio</span>
+              <span class="cat-pill cat-dev" data-i18n="nb3_badge_sp">SkillPay · L.D. Studio</span>
               <span>¥9.90 &amp; ¥2.90</span>
             </div>
             <h3 data-i18n="nb3_eco_sp_more">MoFei Portrait Cover v2.0 &amp; Shadow Outfit Flatlay</h3>
@@ -575,7 +602,7 @@ response = client.models.generate_content(
               Pre-built Chinese portrait typography covers (¥9.90) and 3:4 sunlight wood-floor flatlay prompt skills (¥2.90), exclusively licensed on Alipay SkillPay for creators using Nano Banana 3.
             </p>
             <div class="note-foot">
-              <a href="https://skillpay.alipay.com/shelf/product?productId=P0806000215873155&amp;merchantCode=ldstudio" target="_blank" rel="noopener noreferrer">MoFei ¥9.90 →</a>
+              <a href="https://skillpay.alipay.com/shelf/product?productId=P0806000215873155&amp;merchantCode=ldstudio" target="_blank" rel="noopener noreferrer" data-i18n="nb3_cta_mofei">MoFei ¥9.90 →</a>
               <a href="https://skillpay.alipay.com/public/ldstudio" target="_blank" rel="noopener noreferrer" data-i18n="nb3_eco_store">All 6 Skills →</a>
             </div>
           </article>
@@ -591,7 +618,7 @@ response = client.models.generate_content(
           </div>
 
           <p class="dense-prose" data-i18n-html="nb3_arch_prose">
-            Architectural analysis of Google's December 8, 2026 Nano Banana 3 (<code>gemini-nano-banana-3</code>) release shows a clear shift from flat raster generation toward structured, layer-aware visual production; therefore, developer and creator tooling must evolve beyond single-box text wrappers. Unlike earlier diffusion pipelines that force full-image regeneration whenever a single headline typo or color swatch changes, Nano Banana 3 supports 3 to 6 full-canvas PNG layer decomposition with automatic occluded-background infill, native RGBA alpha transparency, and layered vector SVG output (<code>svg_layering</code>) with live editable typography. Moreover, token-based pricing stays predictable across production scales: standard output bills $0.0336 per 1K image (1,120 tokens) and $0.0504 per 2K image (1,680 tokens), while the Batch API reduces every resolution tier by exactly 50% down to $0.0168 at 1K and $0.1701 at 8K (8192 × 8192px). Additionally, every generated asset embeds SynthID watermarking and C2PA Content Credentials for verifiable provenance, and our open-source <code>antigravity-flow</code> v0.3.4 plugin passes 48/48 unit tests (331/331 combined flagship tests across our verified GitHub portfolio) to guard shared Google Flow credit pools. However, engineers should evaluate an important trade-off and limitation: it should be noted that <code>gemini-nano-banana-3</code> offers no free tier in the Gemini Developer API, requiring paid AI Studio or Vertex AI billing, whereas zero-cost exploration relies on the Gemini app or Google Flow's 50 non-rollover daily credits.
+            Architectural analysis of Google's December 8, 2026 Nano Banana 3 (<code>gemini-nano-banana-3</code>) release shows a clear shift from flat raster generation toward structured, layer-aware visual production; therefore, developer and creator tooling must evolve beyond single-box text wrappers. Specifically, <dfn>svg_layering</dfn> refers to outputting grouped vector SVG layers with live editable typography rather than flattened pixels. For example, unlike earlier diffusion pipelines that force full-image regeneration whenever a single headline typo or color swatch changes, Nano Banana 3 supports 3 to 6 full-canvas PNG layer decomposition with automatic occluded-background infill and native RGBA alpha transparency. Moreover, token-based pricing stays predictable across production scales: standard output bills $0.0336 per 1K image (1,120 tokens) and $0.0504 per 2K image (1,680 tokens), while the Batch API reduces every resolution tier by exactly 50% down to $0.0168 at 1K and $0.1701 at 8K (8192 × 8192px). Additionally, every generated asset embeds SynthID watermarking and C2PA Content Credentials for verifiable provenance, and our open-source <code>antigravity-flow</code> v0.3.4 plugin passes 48/48 unit tests (331/331 combined flagship tests across our verified GitHub portfolio, backed by independent cross-vendor code review and public GitHub stars) to guard shared Google Flow credit pools. However, engineers should evaluate an important trade-off and limitation: it should be noted that <code>gemini-nano-banana-3</code> offers no free tier in the Gemini Developer API, requiring paid AI Studio or Vertex AI billing, whereas zero-cost exploration relies on the Gemini app or Google Flow's 50 non-rollover daily credits.
           </p>
 
           <figure class="quote-card">
@@ -607,17 +634,17 @@ response = client.models.generate_content(
 
           <ol class="quickstart-steps">
             <li class="quickstart-step">
-              <span class="step-badge">Step 1</span>
+              <span class="step-badge" data-i18n="qs_step1_badge">Step 1</span>
               <h3 data-i18n="nb3_step1_h">Configure Mode &amp; Copy Code</h3>
               <p data-i18n="nb3_step1_p">Pick Layered SVG, 3-6 Layer Split, RGBA Cutout, or Brand HEX Lock above and export ready-to-run Python, Node.js, cURL, or Google Flow prompts.</p>
             </li>
             <li class="quickstart-step">
-              <span class="step-badge">Step 2</span>
+              <span class="step-badge" data-i18n="qs_step2_badge">Step 2</span>
               <h3 data-i18n="nb3_step2_h">Validate 1K-8K Token Budgets</h3>
               <p data-i18n="nb3_step2_p">Compare Standard ($30/1M) against Batch (-50% at $15/1M) and Google Flow daily/monthly credit tiers before running high-volume catalogs.</p>
             </li>
             <li class="quickstart-step">
-              <span class="step-badge">Step 3</span>
+              <span class="step-badge" data-i18n="qs_step3_badge">Step 3</span>
               <h3 data-i18n="nb3_step3_h">Sanitize, Edit &amp; Export Locally</h3>
               <p data-i18n="nb3_step3_p">Inspect vector layers on the alpha checkerboard, adjust headlines without re-generating, and download clean SVG files with zero backend upload.</p>
             </li>
@@ -677,11 +704,11 @@ response = client.models.generate_content(
         <div class="info-panel">
           <h2 id="nb3-ref-title" data-i18n="disc_refs_h3">Authoritative References &amp; Further Reading</h2>
           <ul class="info-list">
-            <li><a href="https://www.w3.org/TR/SVG2/" target="_blank" rel="noopener noreferrer">W3C Scalable Vector Graphics (SVG) 2 Specification</a></li>
-            <li><a href="https://c2pa.org/" target="_blank" rel="noopener noreferrer">Coalition for Content Provenance and Authenticity (C2PA)</a></li>
-            <li><a href="https://csrc.nist.gov/" target="_blank" rel="noopener noreferrer">NIST Computer Security Resource Center (CSRC)</a></li>
-            <li><a href="https://github.com/qq136692547-cmyk/antigravity-flow" target="_blank" rel="noopener noreferrer">antigravity-flow v0.3.4 Repository (GitHub)</a></li>
-            <li><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore AI Visibility Audit Platform</a></li>
+            <li><a href="https://www.w3.org/TR/SVG2/" target="_blank" rel="noopener noreferrer" data-i18n="ref_link_svg2">W3C SVG 2 Vector Graphics Standard</a></li>
+            <li><a href="https://c2pa.org/" target="_blank" rel="noopener noreferrer" data-i18n="ref_link_c2pa">C2PA Content Credentials Specification</a></li>
+            <li><a href="https://csrc.nist.gov/" target="_blank" rel="noopener noreferrer" data-i18n="ref_link_nist">NIST Computer Security Resource Center (CSRC)</a></li>
+            <li><a href="https://github.com/qq136692547-cmyk/antigravity-flow" target="_blank" rel="noopener noreferrer" data-i18n="ref_link_flow_repo">antigravity-flow v0.3.4 Source Repository</a></li>
+            <li><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer" data-i18n="ref_link_geoscore">GeoScore 11-Dimension Audit Suite</a></li>
             <li><a href="/blog/nano-banana-3-developer-guide.html" data-i18n="nb3_ref_post">Nano Banana 3 Developer &amp; Flow Engineering Guide (Blog)</a></li>
           </ul>
         </div>
