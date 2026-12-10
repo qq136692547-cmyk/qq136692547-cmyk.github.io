@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>try{document.querySelector('meta[name="color-scheme"]').content=localStorage.getItem("color-scheme")??"light dark"}catch{}try{var p=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("site-lang"),n=(navigator.language||"").toLowerCase(),l=p==="zh"||p==="en"?p:s==="zh"||s==="en"?s:n.startsWith("zh")?"zh":"en";document.documentElement.lang=l==="zh"?"zh-CN":"en";document.documentElement.dataset.lang=l}catch{}</script>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-R361j0I7HgIYn5H5MlvS3bzQ+ypXg27M39gyW3tumgU='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>Cloud-to-Local AI Coding Workflow Benchmarks | L.D. Studio</title>
+  <meta name="description" content="Empirical cloud-to-local AI coding workflow benchmarks: Gemini 4 1M offload, Google Flow credit guards, local SQLite vaults, and GeoScore 100/100 hubs.">
+  <meta name="author" content="qq136692547-cmyk">
+  <meta name="last-modified" content="2026-12-11">
+  <link rel="canonical" href="https://qq136692547-cmyk.github.io/blog/cloud-to-local-ai-coding-workflow-benchmarks.html">
+  <link rel="alternate" type="application/rss+xml" title="qq136692547-cmyk Engineering Blog RSS" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="qq136692547-cmyk">
+  <meta property="og:title" content="Cloud-to-Local AI Coding Workflow Benchmarks | L.D. Studio">
+  <meta property="og:description" content="Empirical benchmarks comparing 1M-token Gemini 4 cloud reasoning, Google Flow credit guards, local SQLite vaults, and GeoScore 100/100 static hubs.">
+  <meta property="og:url" content="https://qq136692547-cmyk.github.io/blog/cloud-to-local-ai-coding-workflow-benchmarks.html">
+  <meta property="og:image" content="https://qq136692547-cmyk.github.io/assets/hero-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cloud-to-Local AI Coding Workflow Benchmarks | L.D. Studio">
+  <meta name="twitter:description" content="2026 cloud-to-local AI coding workflow benchmarks across 331/331 flagship unit tests, local SQLite tools, and GeoScore 100/100 static sites.">
+  <meta name="twitter:image" content="https://qq136692547-cmyk.github.io/assets/hero-banner.png">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="512x512" href="../assets/brand-icon-512.png">
+  <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "qq136692547-cmyk Open-Source Lab",
+    "url": "https://qq136692547-cmyk.github.io/",
+    "logo": "https://qq136692547-cmyk.github.io/assets/brand-icon-512.png",
+    "description": "Independent open-source engineering lab maintaining Antigravity AI plugins, local-first tools, GeoScore, and L.D. Studio SkillPay skills.",
+    "foundingDate": "2025",
+    "founder": {
+      "@type": "Person",
+      "name": "qq136692547-cmyk"
+    },
+    "sameAs": [
+      "https://github.com/qq136692547-cmyk",
+      "https://github.com/qq136692547-cmyk/antigravity-aistudio",
+      "https://github.com/qq136692547-cmyk/antigravity-flow",
+      "https://geoscore.help/",
+      "https://skillpay.alipay.com/public/ldstudio"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "qq136692547-cmyk",
+    "url": "https://qq136692547-cmyk.github.io/about.html",
+    "image": "https://qq136692547-cmyk.github.io/assets/brand-icon-512.png",
+    "jobTitle": "Independent Open-Source Software & AI Workflow Engineer",
+    "description": "Author and maintainer of antigravity-aistudio, antigravity-flow, geo-score, QuickNote, bookmark-health-master, and anan-devtools.",
+    "knowsAbout": [
+      "Cloud-to-Local AI Coding Workflows",
+      "Gemini 4 Cloud Offloading",
+      "Google Flow Automation",
+      "Local-First Software",
+      "Generative Engine Optimization (GEO)"
+    ],
+    "affiliation": {
+      "@type": "Organization",
+      "name": "qq136692547-cmyk Open-Source Lab"
+    },
+    "sameAs": [
+      "https://github.com/qq136692547-cmyk",
+      "https://geoscore.help/",
+      "https://skillpay.alipay.com/public/ldstudio"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "AI Coding Workflows from Cloud to Local: 2026 Engineering Benchmarks",
+    "description": "Empirical benchmark matrix showing how independent engineers split heavy 1M-token cloud reasoning from local IDE execution, SQLite data custody, and static GEO publishing.",
+    "author": {
+      "@type": "Person",
+      "name": "qq136692547-cmyk",
+      "url": "https://qq136692547-cmyk.github.io/about.html"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "qq136692547-cmyk Open-Source Lab",
+      "url": "https://qq136692547-cmyk.github.io/"
+    },
+    "datePublished": "2026-12-11",
+    "dateModified": "2026-12-11",
+    "mainEntityOfPage": "https://qq136692547-cmyk.github.io/blog/cloud-to-local-ai-coding-workflow-benchmarks.html",
+    "image": "https://qq136692547-cmyk.github.io/assets/hero-banner.png",
+    "inLanguage": "en",
+    "citation": [
+      "https://csrc.nist.gov/",
+      "https://www.w3.org/TR/CSP3/",
+      "https://llmstxt.org/",
+      "https://geoscore.help/"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to Split AI Coding Workflows from Cloud Reasoning to Local Execution",
+    "description": "Three-stage engineering sequence for routing 4K-1M token audits to cloud browsers while preserving local file edits, tests, and SQLite data custody.",
+    "totalTime": "PT10M",
+    "tool": ["antigravity-aistudio v0.2.3", "antigravity-flow v0.3.4", "QuickNote", "geo-score v1.9"],
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "Step 1: Route long-context reasoning (4K-1M tokens) to Pure Gemini 4 cloud offload",
+        "text": "Keep repo-wide architecture reviews and multi-file diff audits on Google AI Studio via antigravity-aistudio v0.2.3 with draft/session isolation and local diff compaction."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "Step 2: Execute edits, builds, tests, and sensitive data locally",
+        "text": "Run all file writes, test suites, SQLite scratchpads (QuickNote), and Chrome MV3 bookmark audits (bookmark-health-master v2.2.0) directly on-device with zero telemetry."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "Step 3: Guard shared visual credits and verify GEO visibility before shipping",
+        "text": "Protect Google Flow media runs with antigravity-flow v0.3.4 (48/48 tests, 60-credit ceiling) and validate static HTML with geo-score v1.9 before deployment."
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "name": "Cloud-to-Local AI Coding Workflow Benchmarks FAQ",
+    "url": "https://qq136692547-cmyk.github.io/blog/cloud-to-local-ai-coding-workflow-benchmarks.html#post-faq",
+    "description": "Technical questions on splitting cloud reasoning from local execution, protecting IDE quotas, and verifying zero-telemetry static tools.",
+    "inLanguage": "en",
+    "dateModified": "2026-12-11",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "When should an AI coding task run in the cloud versus locally?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Offload multi-module architecture audits, long-context synthesis (4,000 to 1,000,000 tokens), and multimodal spec analysis to cloud Gemini 4 sessions, while keeping code edits under 50 lines, Git operations, unit tests, and private notes strictly local."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do antigravity-aistudio and antigravity-flow prevent accidental quota or credit burn?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "antigravity-aistudio v0.2.3 (283/283 tests) enforces pre-fill draft/session isolation, local diff compaction, and 0-retry account-verification halts, while antigravity-flow v0.3.4 (48/48 tests) runs a Fail-Closed Live Credit Sniffer with a 60-credit single-action ceiling."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can teams pair these open-source workflows with L.D. Studio SkillPay products?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The 12 GitHub repositories handle open-source coding offload, local utilities, and GEO scanning, while L.D. Studio's 6 commercial Alipay SkillPay skills add turnkey WeChat formatting, Xiaohongshu/WeChat visual storyboarding, and Chinese editorial quality gates."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-page="post_c2l">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#article-main" data-i18n="skip_to_content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" data-i18n-aria-label="brand_aria" aria-label="qq136692547-cmyk Open-Source Hub home">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="../assets/brand-icon-128.png" alt="" width="34" height="34" decoding="async" fetchpriority="high">
+        </span>
+        <span class="brand-text">
+          <strong>qq136692547-cmyk</strong>
+          <span data-i18n="brand_subtitle">Open-Source Engineering Workbench</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" data-i18n-aria-label="nav_aria" aria-label="Primary navigation">
+        <a href="../index.html" data-i18n="nav_home">Hub Home</a>
+        <a href="../nano-banana-3.html" data-i18n="nav_nb3">NB3 Tool</a>
+        <a href="/blog/" aria-current="page" data-i18n="nav_blog">Blog</a>
+        <a href="../about.html" data-i18n="nav_about">About</a>
+        <a href="https://github.com/qq136692547-cmyk" target="_blank" rel="noopener noreferrer" data-i18n="nav_github">GitHub</a>
+        <button type="button" id="lang-toggle" class="lang-toggle" aria-label="切换为中文">中文</button>
+        <button type="button" id="theme-toggle" class="theme-toggle">
+          <span class="theme-icon-to-dark">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+            </svg>
+            <span class="sr-only" data-i18n="theme_to_dark">Switch to dark theme</span>
+          </span>
+          <span class="theme-icon-to-light">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <span class="sr-only" data-i18n="theme_to_light">Switch to light theme</span>
+          </span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="article-main" class="trust-main">
+    <div class="container">
+      <article class="article-shell article-prose">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html" data-i18n="nav_home">Hub Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/blog/" data-i18n="nav_blog">Blog</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="pc2l_crumb">Cloud-to-Local Benchmarks</span>
+        </nav>
+
+        <p class="hero-status-tag" data-i18n="pc2l_tag">BENCHMARK MATRIX · 12 OSS REPOS · 331/331 TESTS</p>
+        <h1 data-i18n="pc2l_h1">AI Coding Workflows from Cloud to Local: 2026 Engineering Benchmarks</h1>
+        <p class="byline-row">
+          <strong data-i18n="byline_author">By qq136692547-cmyk</strong>
+          <span aria-hidden="true">&middot;</span>
+          <span data-i18n-html="nb3_updated">Calibrated <time datetime="2026-12-11">December 11, 2026</time></span>
+          <span aria-hidden="true">&middot;</span>
+          <a href="../nano-banana-3.html" data-i18n="pnb3_open_wb">Open Interactive Workbench →</a>
+        </p>
+
+        <div class="article-callout">
+          <p data-i18n-html="pc2l_callout">
+            <strong>Workflow Hub:</strong> Explore all 12 source-available repositories on the <a href="../index.html">Open-Source Hub</a>, test client-side layered SVGs in the <a href="../nano-banana-3.html">Nano Banana 3 Workbench</a>, or inspect live AI crawlability on <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a>.
+          </p>
+        </div>
+
+        <h2 data-i18n="pc2l_h2_why">Why Split AI Coding Workflows Between 1M-Token Cloud Reasoning and Local Execution?</h2>
+        <p data-i18n-html="pc2l_p1">
+          A <dfn>cloud-to-local AI coding workflow</dfn> refers to partitioning software engineering tasks so high-context synthesis (4,000 to 1,000,000 tokens) runs in isolated cloud reasoning sessions while file writes, unit tests, and private user state execute strictly on local hardware; therefore, solo engineers and small teams eliminate rapid IDE quota depletion without sacrificing deterministic local verification. For example, running full-repository architecture reviews or multi-file diff audits inside a local IDE quickly burns desktop rate limits, whereas routing those heavy passes through <code>antigravity-aistudio</code> v0.2.3 (283/283 passing tests, Apache 2.0) consumes 0% local IDE quota while enforcing pre-fill draft/session isolation and local diff compaction. Moreover, pairing cloud visual generation in <code>antigravity-flow</code> v0.3.4 (48/48 passing tests, 331/331 combined flagship unit tests, 60-credit single-action ceiling, and Nano Banana 3 layered SVG support at $0.0336 per 1K standard or $0.0168 Batch) with local-first utilities like <code>QuickNote</code> (Rust + Tauri SQLite vault), <code>bookmark-health-master</code> v2.2.0 (Chrome MV3), and <code>geo-score</code> v1.9 (11 dimensions, 85 checks, 100/100 static hub benchmark) keeps runtime telemetry at 0% across the entire stack. Additionally, every flagship module undergoes independent cross-vendor code review and public GitHub stars tracking with deterministic SHA-256 CSP and 86.1 KB self-hosted fonts. However, hybrid cloud-to-local automation carries an explicit operational trade-off and limitation: it should be noted that browser-mediated cloud offload depends on upstream web UI stability and manual account-verification gates whenever provider risk controls trigger, so mission-critical builds and tests must always remain runnable 100% offline.
+        </p>
+
+        <div class="table-wrap">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="pc2l_t_c1">Workflow Layer</th>
+                <th scope="col" data-i18n="pc2l_t_c2">Verified Tool / Repo</th>
+                <th scope="col" data-i18n="pc2l_t_c3">Measured Benchmark</th>
+                <th scope="col" data-i18n="pc2l_t_c4">Quota &amp; Custody Boundary</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-i18n-html="pc2l_r1_c1"><strong>Cloud 1M Reasoning</strong></td>
+                <td data-i18n-html="pc2l_r1_c2"><a href="https://github.com/qq136692547-cmyk/antigravity-aistudio" target="_blank" rel="noopener noreferrer">antigravity-aistudio v0.2.3</a></td>
+                <td data-i18n="pc2l_r1_c3">283/283 tests · 4K–1M tokens</td>
+                <td data-i18n="pc2l_r1_c4">0% local IDE quota · Apache 2.0</td>
+              </tr>
+              <tr>
+                <td data-i18n-html="pc2l_r2_c1"><strong>Cloud Visual &amp; SVG</strong></td>
+                <td data-i18n-html="pc2l_r2_c2"><a href="https://github.com/qq136692547-cmyk/antigravity-flow" target="_blank" rel="noopener noreferrer">antigravity-flow v0.3.4</a> + <a href="../nano-banana-3.html">NB3 Tool</a></td>
+                <td data-i18n="pc2l_r2_c3">48/48 tests · $0.0168 1K Batch</td>
+                <td data-i18n="pc2l_r2_c4">Fail-Closed 60-credit ceiling · DOMParser SVG</td>
+              </tr>
+              <tr>
+                <td data-i18n-html="pc2l_r3_c1"><strong>Local-First Execution</strong></td>
+                <td data-i18n-html="pc2l_r3_c2"><a href="https://anan.lat/" target="_blank" rel="noopener noreferrer">QuickNote</a> · <a href="https://bhm.geoscore.help/" target="_blank" rel="noopener noreferrer">BHM v2.2.0</a> · <a href="https://anan.zh.kg" target="_blank" rel="noopener noreferrer">anan-devtools</a></td>
+                <td data-i18n="pc2l_r3_c3">SQLite vault · MV3 · 21 web tools</td>
+                <td data-i18n="pc2l_r3_c4">100% on-device custody · zero cloud sync</td>
+              </tr>
+              <tr>
+                <td data-i18n-html="pc2l_r4_c1"><strong>GEO &amp; Commerce Audit</strong></td>
+                <td data-i18n-html="pc2l_r4_c2"><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">geo-score v1.9</a> · <a href="https://ttcalc.shop/" target="_blank" rel="noopener noreferrer">TTCalc</a></td>
+                <td data-i18n="pc2l_r4_c3">11 dims / 85 checks · 100/100 hub</td>
+                <td data-i18n="pc2l_r4_c4">Client-side &amp; CLI/MCP · 0% tracking</td>
+              </tr>
+              <tr>
+                <td data-i18n-html="pc2l_r5_c1"><strong>Commercial Skills</strong></td>
+                <td data-i18n-html="pc2l_r5_c2"><a href="https://skillpay.alipay.com/public/ldstudio" target="_blank" rel="noopener noreferrer">L.D. Studio (Alipay SkillPay)</a></td>
+                <td data-i18n="pc2l_r5_c3">6 live skills · ¥2.90–¥39.90</td>
+                <td data-i18n="pc2l_r5_c4">Closed-source licensed · Alipay AI Pay verified</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <figure class="article-hero-figure">
+          <img src="../assets/hero-banner.webp" data-i18n-alt="spotlight_img_alt" alt="Hand-drawn technical showcase banner for Antigravity AI Studio v0.2.3 Pure Gemini 4 cloud offloading architecture" width="1200" height="669" loading="lazy" decoding="async">
+          <figcaption data-i18n="pc2l_fig_cap">Cloud-to-local boundary: 1M-token Pure Gemini 4 reasoning in the cloud paired with deterministic local edits, contract tests, and zero-telemetry static delivery.</figcaption>
+        </figure>
+
+        <figure class="quote-card">
+          <blockquote cite="https://csrc.nist.gov/">
+            <p data-i18n="pc2l_quote">
+              &ldquo;Keep irreversible file mutations, credentials, and automated verification strictly local; delegate only stateless long-context analysis behind explicit fail-closed boundaries.&rdquo;
+            </p>
+          </blockquote>
+          <figcaption data-i18n-html="pc2l_quote_cite">
+            Least-privilege engineering principle aligned with <cite><a href="https://csrc.nist.gov/" target="_blank" rel="noopener noreferrer">NIST CSRC Security Guidance</a></cite> &amp; <a href="../about.html">qq136692547-cmyk Open-Source Lab</a>
+          </figcaption>
+        </figure>
+
+        <h2 data-i18n="pc2l_h2_steps">Three-Stage Cloud-to-Local Implementation Blueprint</h2>
+        <ol>
+          <li data-i18n-html="pc2l_s1">Install <code>antigravity-aistudio</code> v0.2.3 and route multi-file reviews (&gt;4,000 tokens) to Pure Gemini 4 (Thinking High+) with <code>check-session</code> and <code>compact</code> enabled.</li>
+          <li data-i18n-html="pc2l_s2">Keep all source edits, Git commits, unit tests, local SQLite notes (<a href="https://anan.lat/" target="_blank" rel="noopener noreferrer">QuickNote</a>), and browser diagnostics (<a href="https://bhm.geoscore.help/" target="_blank" rel="noopener noreferrer">BHM v2.2.0</a>) strictly on-device.</li>
+          <li data-i18n-html="pc2l_s3">Guard visual production with <code>antigravity-flow</code> v0.3.4 plus <a href="../nano-banana-3.html">/nano-banana-3.html</a>, and verify every static release with <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> and contract tests before publishing.</li>
+        </ol>
+
+        <h2 id="post-faq" data-i18n="pnb3_faq_h2">Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3 data-i18n="pc2l_fq1">When should an AI coding task run in the cloud versus locally?</h3>
+            <details open>
+              <summary data-i18n="faq_toggle">View technical answer</summary>
+              <p class="faq-answer" data-i18n="pc2l_fa1">Offload multi-module architecture audits, long-context synthesis (4,000 to 1,000,000 tokens), and multimodal spec analysis to cloud Gemini 4 sessions, while keeping code edits under 50 lines, Git operations, unit tests, and private notes strictly local.</p>
+            </details>
+          </article>
+          <article class="faq-item">
+            <h3 data-i18n="pc2l_fq2">How do antigravity-aistudio and antigravity-flow prevent accidental quota or credit burn?</h3>
+            <details>
+              <summary data-i18n="faq_toggle">View technical answer</summary>
+              <p class="faq-answer" data-i18n="pc2l_fa2">antigravity-aistudio v0.2.3 (283/283 tests) enforces pre-fill draft/session isolation, local diff compaction, and 0-retry account-verification halts, while antigravity-flow v0.3.4 (48/48 tests) runs a Fail-Closed Live Credit Sniffer with a 60-credit single-action ceiling.</p>
+            </details>
+          </article>
+          <article class="faq-item">
+            <h3 data-i18n="pc2l_fq3">Can teams pair these open-source workflows with L.D. Studio SkillPay products?</h3>
+            <details>
+              <summary data-i18n="faq_toggle">View technical answer</summary>
+              <p class="faq-answer" data-i18n="pc2l_fa3">Yes. The 12 GitHub repositories handle open-source coding offload, local utilities, and GEO scanning, while L.D. Studio's 6 commercial Alipay SkillPay skills add turnkey WeChat formatting, Xiaohongshu/WeChat visual storyboarding, and Chinese editorial quality gates.</p>
+            </details>
+          </article>
+        </div>
+
+        <h2 id="references" data-i18n="disc_refs_h3">Authoritative References &amp; Further Reading</h2>
+        <ul>
+          <li><a href="https://csrc.nist.gov/" target="_blank" rel="noopener noreferrer" data-i18n="ref_link_nist">NIST Computer Security Resource Center (CSRC)</a></li>
+          <li><a href="https://www.w3.org/TR/CSP3/" target="_blank" rel="noopener noreferrer" data-i18n="ref_link_csp3">W3C Content Security Policy Level 3</a></li>
+          <li><a href="https://llmstxt.org/" target="_blank" rel="noopener noreferrer" data-i18n="ref_link_llmstxt">llms.txt Specification</a></li>
+          <li><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer" data-i18n="ref_link_geoscore">GeoScore 11-Dimension Audit Suite</a></li>
+          <li><a href="../nano-banana-3.html" data-i18n="ref_link_nb3_wb">Nano Banana 3 Developer Workbench</a></li>
+          <li><a href="/blog/nano-banana-3-developer-guide.html" data-i18n="ref_link_nb3_guide">Nano Banana 3 Developer &amp; Flow Guide</a></li>
+          <li><a href="/blog/geoscore-53-to-100-static-hub-case-study.html" data-i18n="ref_link_geo_post">GeoScore 53 → 100 Static Hub Case Study</a></li>
+        </ul>
+
+        <div class="hub-crosslinks">
+          <span class="hub-crosslinks-label" data-i18n="hub_xlinks_label">Explore Hub &amp; Policies:</span>
+          <a href="../index.html" data-i18n="nav_home">Hub Home</a>
+          <a href="../nano-banana-3.html" data-i18n="nb3_crumb">Nano Banana 3 Workbench</a>
+          <a href="/blog/" data-i18n="nav_blog">Blog</a>
+          <a href="/blog/nano-banana-3-developer-guide.html" data-i18n="pnb3_crumb">Nano Banana 3 Guide</a>
+          <a href="/blog/geoscore-53-to-100-static-hub-case-study.html" data-i18n="pgeo_crumb">GeoScore 53 → 100</a>
+          <a href="../about.html" data-i18n="footer_about_link">About &amp; Contact</a>
+          <a href="../privacy.html" data-i18n="footer_privacy_link">Privacy Policy</a>
+          <a href="../terms.html" data-i18n="footer_terms_link">Terms of Use</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <div class="footer-links">
+        <a href="../index.html" data-i18n="nav_home">Hub Home</a>
+        <a href="../nano-banana-3.html" data-i18n="nav_nb3">NB3 Tool</a>
+        <a href="/blog/" data-i18n="nav_blog">Blog</a>
+        <a href="../about.html" data-i18n="nav_about">About</a>
+        <a href="../privacy.html" data-i18n="nav_privacy">Privacy</a>
+        <a href="../terms.html" data-i18n="nav_terms">Terms</a>
+        <a href="../feed.xml">RSS</a>
+        <a href="../llms.txt">llms.txt</a>
+        <a href="../sitemap.xml">Sitemap</a>
+      </div>
+      <p data-i18n-html="footer_bottom">&copy; 2026 qq136692547-cmyk. Built with zero dependencies, native CSS <code>light-dark()</code>, subgrid, and container queries.</p>
+    </div>
+  </footer>
+
+  <script src="../app.js" defer></script>
+</body>
+</html>

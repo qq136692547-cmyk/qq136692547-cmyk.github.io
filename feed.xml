@@ -5,8 +5,15 @@
     <link>https://qq136692547-cmyk.github.io/blog/</link>
     <description>Technical benchmarks, AI workflow engineering notes, Nano Banana 3 guides, and GeoScore 100/100 static web architecture case studies by qq136692547-cmyk.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://qq136692547-cmyk.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI Coding Workflows from Cloud to Local: 2026 Engineering Benchmarks</title>
+      <link>https://qq136692547-cmyk.github.io/blog/cloud-to-local-ai-coding-workflow-benchmarks.html</link>
+      <guid isPermaLink="true">https://qq136692547-cmyk.github.io/blog/cloud-to-local-ai-coding-workflow-benchmarks.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Empirical cloud-to-local AI coding workflow benchmarks comparing 1M-token Gemini 4 cloud offload (antigravity-aistudio v0.2.3), Google Flow credit guards (v0.3.4), local SQLite vaults, and GeoScore 100/100 static hubs.</description>
+    </item>
     <item>
       <title>Nano Banana 3 Developer &amp; Flow Engineering Guide: Layered SVGs, 3-6 Layer Split &amp; Token Pricing</title>
       <link>https://qq136692547-cmyk.github.io/blog/nano-banana-3-developer-guide.html</link>

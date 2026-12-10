@@ -1,5 +1,5 @@
 # AI Crawler Policy — qq136692547-cmyk Open-Source Hub (qq136692547-cmyk.github.io)
-# Last-Updated: 2026-12-09
+# Last-Updated: 2026-12-11
 # This file declares how AI crawlers and agents may discover, index, and cite this site.
 
 # ============================================================

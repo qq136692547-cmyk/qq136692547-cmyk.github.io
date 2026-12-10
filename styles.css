@@ -2500,3 +2500,48 @@ code {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Contextual In-Main Hub Cross-Link Directory */
+.hub-crosslinks-band {
+  padding-block: 1.35rem;
+  border-block-end: 1px solid var(--border-subtle);
+  background-color: var(--bg-page);
+}
+
+.hub-crosslinks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.75rem;
+  padding: 0.85rem 1.05rem;
+  border-radius: var(--radius-ctl);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.82rem;
+}
+
+.article-shell .hub-crosslinks,
+.trust-article .hub-crosslinks {
+  margin-block-start: 1.5rem;
+  background-color: var(--bg-page);
+}
+
+.hub-crosslinks-label {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.hub-crosslinks a {
+  color: var(--accent-cobalt);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.hub-crosslinks a:hover,
+.hub-crosslinks a:focus-visible {
+  text-decoration: underline;
+}

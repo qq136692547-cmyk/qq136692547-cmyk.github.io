@@ -12,7 +12,7 @@
       page_title_home: "qq136692547-cmyk | Open-Source Hub & Antigravity AI Studio",
       meta_desc_home:
         "Official hub for qq136692547-cmyk: 12 open-source projects across Antigravity AI plugins, local-first tools, GeoScore, plus 6 commercial SkillPay skills.",
-      page_title_about: "About & Author Credentials | qq136692547-cmyk Open-Source Hub",
+      page_title_about: "About & Author Profile | qq136692547-cmyk Open-Source Hub",
       meta_desc_about:
         "About qq136692547-cmyk Open-Source Lab: maintainer credentials, engineering principles, test verification standards, and public GitHub contact channels.",
       page_title_privacy: "Privacy Policy | qq136692547-cmyk Open-Source Hub",
@@ -21,18 +21,21 @@
       page_title_terms: "Terms of Use | qq136692547-cmyk Open-Source Hub",
       meta_desc_terms:
         "Terms of Use for qq136692547-cmyk.github.io: open-source MIT/Apache 2.0 scope, commercial SkillPay licensing, crawl rate limits, and vendor disclaimers.",
-      page_title_nb3: "Nano Banana 3 Workbench: Layered SVG, Layer Split & API Cost Calculator | qq136692547-cmyk",
+      page_title_nb3: "Nano Banana 3 SVG & Cost Workbench | qq136692547-cmyk",
       meta_desc_nb3:
         "Free zero-backend Nano Banana 3 workbench: layered SVG & 3-6 layer split prompt builder, 1K-8K Gemini API token calculator, and live SVG layer editor.",
       page_title_blog: "Engineering Blog & Technical Benchmarks | qq136692547-cmyk",
       meta_desc_blog:
         "Engineering blog by qq136692547-cmyk: practical Nano Banana 3 layered SVG guides, Google Flow fail-closed automation, and GeoScore 100/100 case studies.",
-      page_title_post_nb3: "Nano Banana 3 Developer & Flow Guide: Layered SVGs, Layer Split & Pricing | qq136692547-cmyk",
+      page_title_post_nb3: "Nano Banana 3 Developer & Flow Guide | qq136692547-cmyk",
       meta_desc_post_nb3:
         "Hands-on Nano Banana 3 guide: gemini-nano-banana-3 layered SVGs, 3-6 PNG layer decomposition, 1K-8K token pricing, and Google Flow credit guards.",
-      page_title_post_geo: "GeoScore 53 to 100 Case Study: Zero-Dependency Static Hub Optimization | qq136692547-cmyk",
+      page_title_post_geo: "GeoScore 53 to 100 Hub Case Study | qq136692547-cmyk",
       meta_desc_post_geo:
         "Empirical GeoScore 53 to 100 case study: 28 AI crawler rules, llms.txt indexing, top-level JSON-LD entities, and zero-dependency static hub CSP.",
+      page_title_post_c2l: "Cloud-to-Local AI Coding Workflow Benchmarks | L.D. Studio",
+      meta_desc_post_c2l:
+        "Empirical cloud-to-local AI coding workflow benchmarks: Gemini 4 1M offload, Google Flow credit guards, local SQLite vaults, and GeoScore 100/100 hubs.",
       lang_toggle_text: "中文",
       lang_toggle_aria: "切换为中文",
       skip_link: "Skip to projects",
@@ -206,7 +209,7 @@
       cs_title: "GEO Benchmark Case Study: Static Hub Optimization",
       byline_author: "By qq136692547-cmyk",
       byline_published: "Published April 10, 2026",
-      byline_updated: 'Last updated <time datetime="2026-12-09">December 9, 2026</time>',
+      byline_updated: 'Last updated <time datetime="2026-12-11">December 11, 2026</time>',
       byline_proof: "Verified via GeoScore 100/100 audit, Chrome Web Store & 331/331 flagship unit tests",
       cs_prose:
         'Generative Engine Optimization (GEO) benchmark analysis demonstrates that clean visual UI alone does not ensure citation by modern AI search systems; indeed, our baseline audit of this static hub on <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> scored 53 out of 100 (53.0%) primarily due to missing machine-readable discovery endpoints and unflattened JSON-LD entities. Therefore, we refactored the showcase around verifiable open-source benchmarks: <code>antigravity-aistudio</code> v0.2.3 achieves 100% pass rates across 283 unit tests while offloading 4,000 to 1,000,000 token workflows to Pure Gemini 4 with draft/session guards and local diff compaction, whereas <code>antigravity-flow</code> v0.3.4 passes 48/48 tests and enforces a strict 60-credit ceiling alongside <code>/project/&lt;id&gt;</code> isolation and Nano Banana 3 support over shared Google One AI pools. Moreover, <code>geo-score</code> v1.9 evaluates 85+ checks across 11 visibility dimensions with 0% tracking overhead, compared to proprietary SaaS auditors that require paid subscriptions. Additionally, pairing static HTML with top-level Organization, Person, Article, FAQPage, and HowTo schemas plus 28 explicit crawler directives (covering 18 international + 10 Chinese AI crawlers, incl. Bytespider &amp; PetalBot) makes documentation immediately parseable by retrieval agents. However, automated browser subagent workflows carry a practical trade-off and limitation: it should be noted that remote web UI selectors depend on upstream platform stability, and Cloudflare SVG badge caches refresh on a 6-hour (<code>s-maxage=21600</code>) edge cycle rather than instantaneously.',
@@ -311,7 +314,7 @@
         'sessionStorage key ("gh_repos_stars_v1") caches public repository star counts for 10 minutes to minimize redundant network calls.',
       privacy_h2_network: "Third-Party Network Requests",
       privacy_li_3:
-        "GitHub Pages hosting (GitHub, Inc.) delivers static HTML, CSS, JavaScript, JSON, and image assets under standard GitHub Pages infrastructure logging.",
+        "GitHub Pages hosting (GitHub) delivers static HTML, CSS, JavaScript, JSON, and image assets under standard GitHub Pages infrastructure logging.",
       privacy_li_4:
         "On the homepage, client-side JavaScript performs an optional read-only GET request to api.github.com to refresh public repository star counts, governed by a strict Content Security Policy.",
       privacy_li_5:
@@ -360,7 +363,7 @@
       nb3_h1: "Nano Banana 3 Developer & Flow Workbench",
       nb3_lead:
         "Build verified gemini-nano-banana-3 payloads for layered editable SVGs, 3-6 PNG layer decomposition, and native RGBA cutouts; calculate 1K-8K Standard vs Batch token costs; and inspect vector layers directly in your browser.",
-      nb3_updated: 'Calibrated <time datetime="2026-12-09">December 9, 2026</time>',
+      nb3_updated: 'Calibrated <time datetime="2026-12-11">December 11, 2026</time>',
       nb3_read_guide: "Read Engineering Deep-Dive →",
       nb3_m1_title: "1. Prompt & gemini-nano-banana-3 API Payload Builder",
       nb3_m1_config: "Workflow Mode & Parameters",
@@ -448,7 +451,7 @@
       blog_rss_cta: "RSS 2.0 Feed (/feed.xml) →",
       blog_archive_h2: "Published Technical Notes",
       blog_filter_aria: "Filter blog articles by topic",
-      blog_f_all: "All (2)",
+      blog_f_all: "All (3)",
       blog_f_gemini: "Gemini & Flow",
       blog_f_geo: "GEO & Search",
       blog_fig_cap:
@@ -657,6 +660,76 @@
       nb3_badge_tests: "v0.3.4 · 48/48 Tests",
       nb3_badge_sp: "SkillPay · L.D. Studio",
       nb3_cta_mofei: "MoFei ¥9.90 →",
+      hub_xlinks_label: "Explore Hub & Policies:",
+      blog_c3_pill: "Cloud-to-Local · Benchmarks",
+      blog_c3_time: "2026-12-11 · 9 min",
+      post_c2l_card_t: "AI Coding Workflows from Cloud to Local: 2026 Engineering Benchmarks",
+      post_c2l_card_d:
+        "Empirical matrix comparing 1M-token Gemini 4 cloud offloading (antigravity-aistudio v0.2.3, 283/283 tests), Google Flow credit guards (v0.3.4, 48/48), local SQLite vaults (QuickNote), and GeoScore 100/100 static hubs.",
+      blog_c3_foot: "Verified · 331/331 Flagship Tests",
+      blog_t_r3_c1: "Cloud-to-Local Workflow Benchmarks",
+      blog_t_r3_c2: "Static HTML5 · BlogPosting + HowTo",
+      blog_t_r3_c3: "AI coding & local-first developers",
+      blog_t_r3_c4: "Explore 12 Repos →",
+      pc2l_crumb: "Cloud-to-Local Benchmarks",
+      pc2l_tag: "BENCHMARK MATRIX · 12 OSS REPOS · 331/331 TESTS",
+      pc2l_h1: "AI Coding Workflows from Cloud to Local: 2026 Engineering Benchmarks",
+      pc2l_callout:
+        '<strong>Workflow Hub:</strong> Explore all 12 source-available repositories on the <a href="../index.html">Open-Source Hub</a>, test client-side layered SVGs in the <a href="../nano-banana-3.html">Nano Banana 3 Workbench</a>, or inspect live AI crawlability on <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a>.',
+      pc2l_h2_why: "Why Split AI Coding Workflows Between 1M-Token Cloud Reasoning and Local Execution?",
+      pc2l_p1:
+        'A <dfn>cloud-to-local AI coding workflow</dfn> refers to partitioning software engineering tasks so high-context synthesis (4,000 to 1,000,000 tokens) runs in isolated cloud reasoning sessions while file writes, unit tests, and private user state execute strictly on local hardware; therefore, solo engineers and small teams eliminate rapid IDE quota depletion without sacrificing deterministic local verification. For example, running full-repository architecture reviews or multi-file diff audits inside a local IDE quickly burns desktop rate limits, whereas routing those heavy passes through <code>antigravity-aistudio</code> v0.2.3 (283/283 passing tests, Apache 2.0) consumes 0% local IDE quota while enforcing pre-fill draft/session isolation and local diff compaction. Moreover, pairing cloud visual generation in <code>antigravity-flow</code> v0.3.4 (48/48 passing tests, 331/331 combined flagship unit tests, 60-credit single-action ceiling, and Nano Banana 3 layered SVG support at $0.0336 per 1K standard or $0.0168 Batch) with local-first utilities like <code>QuickNote</code> (Rust + Tauri SQLite vault), <code>bookmark-health-master</code> v2.2.0 (Chrome MV3), and <code>geo-score</code> v1.9 (11 dimensions, 85 checks, 100/100 static hub benchmark) keeps runtime telemetry at 0% across the entire stack. Additionally, every flagship module undergoes independent cross-vendor code review and public GitHub stars tracking with deterministic SHA-256 CSP and 86.1 KB self-hosted fonts. However, hybrid cloud-to-local automation carries an explicit operational trade-off and limitation: it should be noted that browser-mediated cloud offload depends on upstream web UI stability and manual account-verification gates whenever provider risk controls trigger, so mission-critical builds and tests must always remain runnable 100% offline.',
+      pc2l_t_c1: "Workflow Layer",
+      pc2l_t_c2: "Verified Tool / Repo",
+      pc2l_t_c3: "Measured Benchmark",
+      pc2l_t_c4: "Quota & Custody Boundary",
+      pc2l_r1_c1: "<strong>Cloud 1M Reasoning</strong>",
+      pc2l_r1_c2:
+        '<a href="https://github.com/qq136692547-cmyk/antigravity-aistudio" target="_blank" rel="noopener noreferrer">antigravity-aistudio v0.2.3</a>',
+      pc2l_r1_c3: "283/283 tests · 4K–1M tokens",
+      pc2l_r1_c4: "0% local IDE quota · Apache 2.0",
+      pc2l_r2_c1: "<strong>Cloud Visual &amp; SVG</strong>",
+      pc2l_r2_c2:
+        '<a href="https://github.com/qq136692547-cmyk/antigravity-flow" target="_blank" rel="noopener noreferrer">antigravity-flow v0.3.4</a> + <a href="../nano-banana-3.html">NB3 Tool</a>',
+      pc2l_r2_c3: "48/48 tests · $0.0168 1K Batch",
+      pc2l_r2_c4: "Fail-Closed 60-credit ceiling · DOMParser SVG",
+      pc2l_r3_c1: "<strong>Local-First Execution</strong>",
+      pc2l_r3_c2:
+        '<a href="https://anan.lat/" target="_blank" rel="noopener noreferrer">QuickNote</a> · <a href="https://bhm.geoscore.help/" target="_blank" rel="noopener noreferrer">BHM v2.2.0</a> · <a href="https://anan.zh.kg" target="_blank" rel="noopener noreferrer">anan-devtools</a>',
+      pc2l_r3_c3: "SQLite vault · MV3 · 21 web tools",
+      pc2l_r3_c4: "100% on-device custody · zero cloud sync",
+      pc2l_r4_c1: "<strong>GEO &amp; Commerce Audit</strong>",
+      pc2l_r4_c2:
+        '<a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">geo-score v1.9</a> · <a href="https://ttcalc.shop/" target="_blank" rel="noopener noreferrer">TTCalc</a>',
+      pc2l_r4_c3: "11 dims / 85 checks · 100/100 hub",
+      pc2l_r4_c4: "Client-side & CLI/MCP · 0% tracking",
+      pc2l_r5_c1: "<strong>Commercial Skills</strong>",
+      pc2l_r5_c2:
+        '<a href="https://skillpay.alipay.com/public/ldstudio" target="_blank" rel="noopener noreferrer">L.D. Studio (Alipay SkillPay)</a>',
+      pc2l_r5_c3: "6 live skills · ¥2.90–¥39.90",
+      pc2l_r5_c4: "Closed-source licensed · Alipay AI Pay verified",
+      pc2l_fig_cap:
+        "Cloud-to-local boundary: 1M-token Pure Gemini 4 reasoning in the cloud paired with deterministic local edits, contract tests, and zero-telemetry static delivery.",
+      pc2l_quote:
+        "“Keep irreversible file mutations, credentials, and automated verification strictly local; delegate only stateless long-context analysis behind explicit fail-closed boundaries.”",
+      pc2l_quote_cite:
+        'Least-privilege engineering principle aligned with <cite><a href="https://csrc.nist.gov/" target="_blank" rel="noopener noreferrer">NIST CSRC Security Guidance</a></cite> &amp; <a href="../about.html">qq136692547-cmyk Open-Source Lab</a>',
+      pc2l_h2_steps: "Three-Stage Cloud-to-Local Implementation Blueprint",
+      pc2l_s1:
+        'Install <code>antigravity-aistudio</code> v0.2.3 and route multi-file reviews (&gt;4,000 tokens) to Pure Gemini 4 (Thinking High+) with <code>check-session</code> and <code>compact</code> enabled.',
+      pc2l_s2:
+        'Keep all source edits, Git commits, unit tests, local SQLite notes (<a href="https://anan.lat/" target="_blank" rel="noopener noreferrer">QuickNote</a>), and browser diagnostics (<a href="https://bhm.geoscore.help/" target="_blank" rel="noopener noreferrer">BHM v2.2.0</a>) strictly on-device.',
+      pc2l_s3:
+        'Guard visual production with <code>antigravity-flow</code> v0.3.4 plus <a href="../nano-banana-3.html">/nano-banana-3.html</a>, and verify every static release with <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> and contract tests before publishing.',
+      pc2l_fq1: "When should an AI coding task run in the cloud versus locally?",
+      pc2l_fa1:
+        "Offload multi-module architecture audits, long-context synthesis (4,000 to 1,000,000 tokens), and multimodal spec analysis to cloud Gemini 4 sessions, while keeping code edits under 50 lines, Git operations, unit tests, and private notes strictly local.",
+      pc2l_fq2: "How do antigravity-aistudio and antigravity-flow prevent accidental quota or credit burn?",
+      pc2l_fa2:
+        "antigravity-aistudio v0.2.3 (283/283 tests) enforces pre-fill draft/session isolation, local diff compaction, and 0-retry account-verification halts, while antigravity-flow v0.3.4 (48/48 tests) runs a Fail-Closed Live Credit Sniffer with a 60-credit single-action ceiling.",
+      pc2l_fq3: "Can teams pair these open-source workflows with L.D. Studio SkillPay products?",
+      pc2l_fa3:
+        "Yes. The 12 GitHub repositories handle open-source coding offload, local utilities, and GEO scanning, while L.D. Studio's 6 commercial Alipay SkillPay skills add turnkey WeChat formatting, Xiaohongshu/WeChat visual storyboarding, and Chinese editorial quality gates.",
     },
     zh: {
       page_title_home: "qq136692547-cmyk | 开源工程工作台 & Antigravity AI Studio",
@@ -683,6 +756,9 @@
       page_title_post_geo: "GeoScore 从 53 到 100 分实战复盘：零依赖静态主页全栈优化 | qq136692547-cmyk",
       meta_desc_post_geo:
         "GeoScore 53 到 100 分实证复盘：28 条 AI 爬虫放行规则、llms.txt 索引、顶层 JSON-LD 实体与 SHA-256 CSP 安全架构。",
+      page_title_post_c2l: "云端到本地 AI 编程工作流 2026 基准实测 | L.D. Studio",
+      meta_desc_post_c2l:
+        "云端到本地 AI 编程工作流实证基准：对比 1M Token Gemini 4 云端卸载、Google Flow 积分防线、本地 SQLite 笔记库与 GeoScore 100/100 静态站架构。",
       lang_toggle_text: "EN",
       lang_toggle_aria: "Switch to English",
       skip_link: "跳过导航直达项目",
@@ -856,7 +932,7 @@
       cs_title: "GEO 基准实证案例：静态开源主页全栈优化",
       byline_author: "作者：qq136692547-cmyk",
       byline_published: "发布于 2026 年 4 月 10 日",
-      byline_updated: '最近更新 <time datetime="2026-12-09">2026-12-09</time>',
+      byline_updated: '最近更新 <time datetime="2026-12-11">2026-12-11</time>',
       byline_proof: "已通过 GeoScore 100/100 审计、Chrome 商店验证及 331/331 旗舰单元测试",
       cs_prose:
         '生成式引擎优化（GEO）的基准测试分析表明，仅靠简洁的前端视觉界面并不足以让 AI 搜索引擎稳定引用你的站点；事实上，本开源导航站在 <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> 上的基线审计得分为 53 / 100（53.0%），核心短板在于缺少机器可读的发现端点以及独立顶层的 JSON-LD 实体描述。因此，我们围绕可验证的开源工程基准对主页进行了系统性重构：<code>antigravity-aistudio</code> v0.2.3 在 283 项单元测试中保持 100% 通过率，在将 4,000 至 1,000,000 Token 的重度推理任务卸载至纯 Gemini 4 的同时提供草稿/会话隔离、本地 Diff 压缩与可选网页兜底；与此同时，<code>antigravity-flow</code> v0.3.4 通过了全部 48 项测试，在 <code>/project/&lt;id&gt;</code> 会话隔离与 Nano Banana 3 支持之上对共享 Google One AI 积分池强制执行 60 积分单次硬顶保护。此外，<code>geo-score</code> v1.9 以 0% 遥测追踪开销在浏览器端执行 11 个维度 85 项透明检测，显著优于依赖付费订阅的闭源工具。同时，在静态 HTML 中显式配置顶层 Organization、Person、Article、FAQPage 与 HowTo 结构化数据以及 28 条显式爬虫放行规则（覆盖 18 国际 + 10 国产 AI 与搜索爬虫，含 Bytespider 与 PetalBot）后，检索智能体可以直接解析所有工程事实。然而，这类浏览器子智能体工作流也存在客观的权衡与局限性：需要注意的是，自动化交互依赖上游网页界面稳定度，而且 Cloudflare 对外暴露的评分徽章边缘缓存周期为 6 小时（<code>s-maxage=21600</code>），代码推送后不会在徽章图像上立即生效，这一点在实际运维与社区反馈中均需如实说明。',
@@ -960,7 +1036,7 @@
         "sessionStorage 中的 \"gh_repos_stars_v1\" 键仅缓存公开仓库的 Star 数量 10 分钟，以减少重复网络请求。",
       privacy_h2_network: "第三方网络请求说明",
       privacy_li_3:
-        "本站由 GitHub Pages（GitHub, Inc.）托管静态 HTML、CSS、JavaScript、JSON 与图片资源，适用 GitHub Pages 标准基础设施日志规范。",
+        "本站由 GitHub Pages（GitHub）托管静态 HTML、CSS、JavaScript、JSON 与图片资源，适用 GitHub Pages 标准基础设施日志规范。",
       privacy_li_4:
         "在首页加载时，前端脚本会在严格的内容安全策略（CSP）约束下向 api.github.com 发起一次可选的只读 GET 请求，用于刷新公开仓库 Star 数。",
       privacy_li_5:
@@ -1009,7 +1085,7 @@
       nb3_h1: "Nano Banana 3 开发者与 Flow 交互工作台",
       nb3_lead:
         "一键生成 gemini-nano-banana-3 分层可编辑 SVG、3-6 层 PNG 拆解与原生透明抠图调用代码，精准测算 1K-8K 标准/批处理成本，并在浏览器内安全预览与改字导出矢量图层。",
-      nb3_updated: '校准日期 <time datetime="2026-12-09">2026-12-09</time>',
+      nb3_updated: '校准日期 <time datetime="2026-12-11">2026-12-11</time>',
       nb3_read_guide: "阅读配套深度教程 →",
       nb3_m1_title: "1. Prompt 与 gemini-nano-banana-3 API 代码生成器",
       nb3_m1_config: "工作流模式与参数配置",
@@ -1093,7 +1169,7 @@
       blog_rss_cta: "RSS 2.0 订阅源（/feed.xml）→",
       blog_archive_h2: "已发布技术实战文章",
       blog_filter_aria: "按技术专题筛选文章",
-      blog_f_all: "全部文章 (2)",
+      blog_f_all: "全部文章 (3)",
       blog_f_gemini: "Gemini 与 Flow",
       blog_f_geo: "GEO 与搜索架构",
       blog_fig_cap: "配套零后端交互工具台 /nano-banana-3.html 已上线，支持分层 SVG 改字与 1K-8K 成本精算。",
@@ -1295,6 +1371,76 @@
       nb3_badge_tests: "v0.3.4 · 48/48 项测试通过",
       nb3_badge_sp: "支付宝 SkillPay · L.D. Studio",
       nb3_cta_mofei: "墨扉字影 ¥9.90 →",
+      hub_xlinks_label: "全站导航与合规页面：",
+      blog_c3_pill: "云端到本地 · 工程基准",
+      blog_c3_time: "2026-12-11 · 约 9 分钟",
+      post_c2l_card_t: "云端到本地 AI 编程工作流：2026 工程实测基准",
+      post_c2l_card_d:
+        "实证对比矩阵：1M Token Gemini 4 云端卸载（antigravity-aistudio v0.2.3，283/283 测试）、Google Flow 积分防线（v0.3.4，48/48）、本地 SQLite 便签（QuickNote）与 GeoScore 100/100 静态站。",
+      blog_c3_foot: "实测验证 · 331/331 旗舰单元测试",
+      blog_t_r3_c1: "云端到本地 AI 编程工作流基准",
+      blog_t_r3_c2: "静态 HTML5 · BlogPosting + HowTo",
+      blog_t_r3_c3: "AI 编程与本地优先开发者",
+      blog_t_r3_c4: "浏览 12 个开源仓库 →",
+      pc2l_crumb: "云端到本地工作流基准",
+      pc2l_tag: "实证基准矩阵 · 12 个开源仓库 · 331/331 单元测试",
+      pc2l_h1: "云端到本地 AI 编程工作流：2026 工程实测基准",
+      pc2l_callout:
+        '<strong>工作流入口：</strong>在 <a href="../index.html">开源导航首页</a> 检索全部 12 个开源仓库，前往 <a href="../nano-banana-3.html">Nano Banana 3 交互工作台</a> 测试前端分层 SVG，或在 <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> 实时检测 AI 收录可见度。',
+      pc2l_h2_why: "为什么要将 1M Token 云端推理与本地执行拆层协作？",
+      pc2l_p1:
+        '<dfn>云端到本地 AI 编程工作流</dfn>是指按任务边界进行清晰分层：将 4,000 至 1,000,000 Token 的高上下文综合分析放入隔离的云端会话，而源码落盘、单元测试与私有数据严格留在本地硬件执行；因此，独立开发者与小型工程团队既能彻底避免本地 IDE 配额过快耗尽，又能守住可确定性复现的本地验证闭环。例如，直接在本地 IDE 中反复执行全仓架构审查或多文件 Diff 终审会迅速烧光桌面速率额度，而通过 <code>antigravity-aistudio</code> v0.2.3（283/283 项测试全通，Apache 2.0）路由此类重度上下文任务可实现 0% 本地 IDE 配额消耗，同时强制草稿保护/会话隔离与本地 Diff 压缩。此外，将云端视觉生产工具 <code>antigravity-flow</code> v0.3.4（48/48 项测试全通，旗舰合计 331/331 项全通，单次 60 积分硬顶，且支持 Nano Banana 3 分层 SVG，1K 标准 $0.0336 / Batch $0.0168）与 <code>QuickNote</code>（Rust + Tauri SQLite 本地库）、<code>bookmark-health-master</code> v2.2.0（Chrome MV3）及 <code>geo-score</code> v1.9（11 维度 85 项检测、静态主页 100/100 实测）组合后，全栈运行时追踪埋点始终为 0%。同时，核心模块均经过独立跨厂商代码审查、公开 GitHub Star 追踪，并配备确定性 SHA-256 CSP 与 86.1 KB 自托管字体。需要客观说明的操作权衡与局限在于：依赖浏览器媒介的云端卸载受上游网页 UI 稳定度与风控人工核验门禁约束，因此所有关键构建与测试仍必须保证 100% 离线可运行。',
+      pc2l_t_c1: "工作流分层",
+      pc2l_t_c2: "实测工具 / 开源仓库",
+      pc2l_t_c3: "实测基准指标",
+      pc2l_t_c4: "配额与数据主权边界",
+      pc2l_r1_c1: "<strong>云端 1M 深度推理</strong>",
+      pc2l_r1_c2:
+        '<a href="https://github.com/qq136692547-cmyk/antigravity-aistudio" target="_blank" rel="noopener noreferrer">antigravity-aistudio v0.2.3</a>',
+      pc2l_r1_c3: "283/283 测试全通 · 4K–1M Token",
+      pc2l_r1_c4: "0% 本地 IDE 配额消耗 · Apache 2.0",
+      pc2l_r2_c1: "<strong>云端视觉与分层 SVG</strong>",
+      pc2l_r2_c2:
+        '<a href="https://github.com/qq136692547-cmyk/antigravity-flow" target="_blank" rel="noopener noreferrer">antigravity-flow v0.3.4</a> + <a href="../nano-banana-3.html">NB3 工作台</a>',
+      pc2l_r2_c3: "48/48 测试全通 · 1K Batch $0.0168",
+      pc2l_r2_c4: "防穿透 60 积分硬顶 · DOMParser SVG 清洗",
+      pc2l_r3_c1: "<strong>本地优先执行层</strong>",
+      pc2l_r3_c2:
+        '<a href="https://anan.lat/" target="_blank" rel="noopener noreferrer">QuickNote</a> · <a href="https://bhm.geoscore.help/" target="_blank" rel="noopener noreferrer">BHM v2.2.0</a> · <a href="https://anan.zh.kg" target="_blank" rel="noopener noreferrer">anan-devtools</a>',
+      pc2l_r3_c3: "SQLite 保险库 · MV3 · 21 款在线工具",
+      pc2l_r3_c4: "100% 本地设备托管 · 零云端强同步",
+      pc2l_r4_c1: "<strong>GEO 与电商测算审计</strong>",
+      pc2l_r4_c2:
+        '<a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">geo-score v1.9</a> · <a href="https://ttcalc.shop/" target="_blank" rel="noopener noreferrer">TTCalc</a>',
+      pc2l_r4_c3: "11 维度 85 项检测 · 100/100 主页",
+      pc2l_r4_c4: "纯前端与 CLI/MCP · 0% 追踪埋点",
+      pc2l_r5_c1: "<strong>商业交付技能</strong>",
+      pc2l_r5_c2:
+        '<a href="https://skillpay.alipay.com/public/ldstudio" target="_blank" rel="noopener noreferrer">L.D. Studio（支付宝 SkillPay）</a>',
+      pc2l_r5_c3: "6 款在售技能 · ¥2.90–¥39.90",
+      pc2l_r5_c4: "闭源正版授权 · 支付宝 AI 付安全扫描",
+      pc2l_fig_cap:
+        "云端到本地边界示意：云端承接 1M Token 纯 Gemini 4 长上下文分析，本地把控确定性源码改写、契约测试与零遥测静态发布。",
+      pc2l_quote:
+        "“将不可逆的文件写入、本地密钥与自动化测试严格留在本地；仅把无状态长上下文分析放置在防穿透安全边界之外执行。”",
+      pc2l_quote_cite:
+        '最小权限工程原则对齐 <cite><a href="https://csrc.nist.gov/" target="_blank" rel="noopener noreferrer">NIST CSRC 安全指南</a></cite> 与 <a href="../about.html">qq136692547-cmyk 开源实验室</a>',
+      pc2l_h2_steps: "三阶段云端到本地实施蓝图",
+      pc2l_s1:
+        '安装 <code>antigravity-aistudio</code> v0.2.3，启用 <code>check-session</code> 与 <code>compact</code>，将超 4,000 Token 的跨文件审查卸载至纯 Gemini 4（Thinking High+）。',
+      pc2l_s2:
+        '将所有源码改动、Git 提交、单元测试、本地 SQLite 便签（<a href="https://anan.lat/" target="_blank" rel="noopener noreferrer">QuickNote</a>）与浏览器死链巡检（<a href="https://bhm.geoscore.help/" target="_blank" rel="noopener noreferrer">BHM v2.2.0</a>）严格留在本地设备。',
+      pc2l_s3:
+        '使用 <code>antigravity-flow</code> v0.3.4 与 <a href="../nano-banana-3.html">/nano-banana-3.html</a> 守护视觉资产生产，并在发布前通过 <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> 与自动化契约测试全量门禁校验。',
+      pc2l_fq1: "什么情况下 AI 编程任务应该放在云端，什么情况下必须留在本地？",
+      pc2l_fa1:
+        "多模块架构审查、4,000 至 1,000,000 Token 长上下文综合分析与多模态规范研读适合卸载至云端 Gemini 4 会话；50 行以内代码改写、Git 操作、单元测试与私有笔记则必须严格留在本地。",
+      pc2l_fq2: "antigravity-aistudio 与 antigravity-flow 如何避免意外烧毁配额或积分？",
+      pc2l_fa2:
+        "antigravity-aistudio v0.2.3（283/283 项测试全通）强制写稿前草稿/会话隔离、本地 Diff 压缩与核验零重试熔断；antigravity-flow v0.3.4（48/48 项测试全通）运行防穿透实时积分嗅探器与单次 60 积分上限。",
+      pc2l_fq3: "团队能否将这些开源工作流与 L.D. Studio 支付宝 SkillPay 商品配合使用？",
+      pc2l_fa3:
+        "可以。12 个 GitHub 仓库负责开源云端卸载、本地优先效率工具与 GEO 扫描；L.D. Studio 在支付宝 SkillPay 的 6 款商业技能补充了开箱即用的公众号排版、小红书/公众号视觉分镜与中文总编质量门禁。",
     },
   };
 
