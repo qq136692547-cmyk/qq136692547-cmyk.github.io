@@ -3,7 +3,7 @@
   "version": "1.2.0",
   "site": {
     "name": "qq136692547-cmyk Open-Source Hub",
-    "url": "https://qq136692547-cmyk.github.io/",
+    "url": "https://dengli.cyou/",
     "tagline": "Pragmatic AI plugins, local-first developer tools, AI Search (GEO) auditing, and commerce utilities.",
     "description": "Official open-source engineering hub by qq136692547-cmyk featuring 12 source-available projects with zero runtime dependencies, zero tracking telemetry, and production-tested workflows including antigravity-aistudio v0.2.3, antigravity-flow v0.3.4 (Nano Banana 3), and geo-score v1.9, plus a Nano Banana 3 Workbench and Engineering Blog.",
     "category": "Open-Source Developer Hub / AI Workflow Engineering",
@@ -15,8 +15,8 @@
   "publisher": {
     "name": "qq136692547-cmyk",
     "type": "Organization",
-    "url": "https://qq136692547-cmyk.github.io/",
-    "about_url": "https://qq136692547-cmyk.github.io/about.html",
+    "url": "https://dengli.cyou/",
+    "about_url": "https://dengli.cyou/about",
     "github": "https://github.com/qq136692547-cmyk",
     "skillpay_storefront": "https://skillpay.alipay.com/public/ldstudio"
   },
@@ -171,61 +171,61 @@
     {
       "priority": 1.0,
       "title": "qq136692547-cmyk Open-Source Hub",
-      "url": "https://qq136692547-cmyk.github.io/"
+      "url": "https://dengli.cyou/"
     },
     {
       "priority": 0.9,
       "title": "Nano Banana 3 Developer & Flow Workbench",
-      "url": "https://qq136692547-cmyk.github.io/nano-banana-3.html"
+      "url": "https://dengli.cyou/nano-banana-3"
     },
     {
       "priority": 0.9,
       "title": "Engineering Blog & Technical Case Studies",
-      "url": "https://qq136692547-cmyk.github.io/blog/"
+      "url": "https://dengli.cyou/blog/"
     },
     {
       "priority": 0.9,
       "title": "AI Coding Workflows from Cloud to Local: 2026 Engineering Benchmarks",
-      "url": "https://qq136692547-cmyk.github.io/blog/cloud-to-local-ai-coding-workflow-benchmarks.html"
+      "url": "https://dengli.cyou/blog/cloud-to-local-ai-coding-workflow-benchmarks"
     },
     {
       "priority": 0.9,
       "title": "Nano Banana 3 Developer & Flow Engineering Guide",
-      "url": "https://qq136692547-cmyk.github.io/blog/nano-banana-3-developer-guide.html"
+      "url": "https://dengli.cyou/blog/nano-banana-3-developer-guide"
     },
     {
       "priority": 0.8,
       "title": "GeoScore 53 to 100 Static Hub Case Study",
-      "url": "https://qq136692547-cmyk.github.io/blog/geoscore-53-to-100-static-hub-case-study.html"
+      "url": "https://dengli.cyou/blog/geoscore-53-to-100-static-hub-case-study"
     },
     {
       "priority": 0.8,
       "title": "About & Author Credentials",
-      "url": "https://qq136692547-cmyk.github.io/about.html"
+      "url": "https://dengli.cyou/about"
     },
     {
       "priority": 0.6,
       "title": "Privacy Policy",
-      "url": "https://qq136692547-cmyk.github.io/privacy.html"
+      "url": "https://dengli.cyou/privacy"
     },
     {
       "priority": 0.6,
       "title": "Terms of Use",
-      "url": "https://qq136692547-cmyk.github.io/terms.html"
+      "url": "https://dengli.cyou/terms"
     }
   ],
   "rate_limit": {
     "policy": "1 request per 5 seconds (12 requests per minute)",
     "x_ratelimit_guidance": "Respect upstream GitHub API X-RateLimit headers; static JSON/Markdown endpoints require no auth"
   },
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-16",
   "endpoints": {
-    "llms_txt": "https://qq136692547-cmyk.github.io/llms.txt",
-    "ai_txt": "https://qq136692547-cmyk.github.io/.well-known/ai.txt",
-    "summary_json": "https://qq136692547-cmyk.github.io/ai/summary.json",
-    "faq_json": "https://qq136692547-cmyk.github.io/ai/faq.json",
-    "rss_feed": "https://qq136692547-cmyk.github.io/feed.xml",
-    "sitemap": "https://qq136692547-cmyk.github.io/sitemap.xml",
-    "robots": "https://qq136692547-cmyk.github.io/robots.txt"
+    "llms_txt": "https://dengli.cyou/llms.txt",
+    "ai_txt": "https://dengli.cyou/.well-known/ai.txt",
+    "summary_json": "https://dengli.cyou/ai/summary.json",
+    "faq_json": "https://dengli.cyou/ai/faq.json",
+    "rss_feed": "https://dengli.cyou/feed.xml",
+    "sitemap": "https://dengli.cyou/sitemap.xml",
+    "robots": "https://dengli.cyou/robots.txt"
   }
 }

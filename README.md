@@ -1,10 +1,10 @@
 # qq136692547-cmyk.github.io
 
-[![GeoScore](https://geoscore.help/badge/qq136692547-cmyk.github.io.svg)](https://geoscore.help/)
+[![GeoScore](https://geoscore.help/badge/dengli.cyou.svg)](https://geoscore.help/)
 
-Zero-dependency static **GitHub Pages Open-Source Hub** showcasing all 12 source-available projects by [qq136692547-cmyk](https://github.com/qq136692547-cmyk)—featuring **[antigravity-aistudio](https://github.com/qq136692547-cmyk/antigravity-aistudio) v0.2.3** (Apache 2.0), **[antigravity-flow](https://github.com/qq136692547-cmyk/antigravity-flow) v0.3.4** (Nano Banana 3), **[geo-score](https://github.com/qq136692547-cmyk/geo-score) v1.9**, **[QuickNote](https://anan.lat/)** (`https://anan.lat/`), and **[bookmark-health-master](https://bhm.geoscore.help/) v2.2.0** (`https://bhm.geoscore.help/`)—plus the zero-backend **[Nano Banana 3 Workbench](https://qq136692547-cmyk.github.io/nano-banana-3.html)**, the **[Engineering Blog](https://qq136692547-cmyk.github.io/blog/)** (`/feed.xml`), and the 6 closed-source commercial Agent Skills at **[L.D. Studio｜AI Skill 工坊](https://skillpay.alipay.com/public/ldstudio)** on Alipay SkillPay.
+Zero-dependency static **Open-Source Hub** showcasing all 12 source-available projects by [qq136692547-cmyk](https://github.com/qq136692547-cmyk)—featuring **[antigravity-aistudio](https://github.com/qq136692547-cmyk/antigravity-aistudio) v0.2.3** (Apache 2.0), **[antigravity-flow](https://github.com/qq136692547-cmyk/antigravity-flow) v0.3.4** (Nano Banana 3), **[geo-score](https://github.com/qq136692547-cmyk/geo-score) v1.9**, **[QuickNote](https://anan.lat/)** (`https://anan.lat/`), and **[bookmark-health-master](https://bhm.geoscore.help/) v2.2.0** (`https://bhm.geoscore.help/`)—plus the zero-backend **[Nano Banana 3 Workbench](https://dengli.cyou/nano-banana-3)**, the **[Engineering Blog](https://dengli.cyou/blog/)** (`/feed.xml`), and the 6 closed-source commercial Agent Skills at **[L.D. Studio｜AI Skill 工坊](https://skillpay.alipay.com/public/ldstudio)** on Alipay SkillPay.
 
-Live URL: [https://qq136692547-cmyk.github.io/](https://qq136692547-cmyk.github.io/)
+Live URL: [https://dengli.cyou/](https://dengli.cyou/) (Cloudflare Pages primary; GitHub Pages mirror at [https://qq136692547-cmyk.github.io/](https://qq136692547-cmyk.github.io/))
 
 ## Architecture Highlights
 

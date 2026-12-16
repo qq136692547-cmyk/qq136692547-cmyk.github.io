@@ -17,10 +17,10 @@
         "About qq136692547-cmyk Open-Source Lab: maintainer credentials, engineering principles, test verification standards, and public GitHub contact channels.",
       page_title_privacy: "Privacy Policy | qq136692547-cmyk Open-Source Hub",
       meta_desc_privacy:
-        "Privacy Policy for qq136692547-cmyk.github.io: zero third-party analytics, local-only theme/language preferences, and read-only GitHub star caching.",
+        "Privacy Policy for dengli.cyou (L.D. Studio): zero third-party analytics, local-only theme/language preferences, and read-only GitHub star caching.",
       page_title_terms: "Terms of Use | qq136692547-cmyk Open-Source Hub",
       meta_desc_terms:
-        "Terms of Use for qq136692547-cmyk.github.io: open-source MIT/Apache 2.0 scope, commercial SkillPay licensing, crawl rate limits, and vendor disclaimers.",
+        "Terms of Use for dengli.cyou (L.D. Studio): open-source MIT/Apache 2.0 scope, commercial SkillPay licensing, crawl rate limits, and vendor disclaimers.",
       page_title_nb3: "Nano Banana 3 SVG & Cost Workbench | qq136692547-cmyk",
       meta_desc_nb3:
         "Free zero-backend Nano Banana 3 workbench: layered SVG & 3-6 layer split prompt builder, 1K-8K Gemini API token calculator, and live SVG layer editor.",
@@ -209,7 +209,7 @@
       cs_title: "GEO Benchmark Case Study: Static Hub Optimization",
       byline_author: "By qq136692547-cmyk",
       byline_published: "Published April 10, 2026",
-      byline_updated: 'Last updated <time datetime="2026-12-11">December 11, 2026</time>',
+      byline_updated: 'Last updated <time datetime="2026-12-16">December 16, 2026</time>',
       byline_proof: "Verified via GeoScore 100/100 audit, Chrome Web Store & 331/331 flagship unit tests",
       cs_prose:
         'Generative Engine Optimization (GEO) benchmark analysis demonstrates that clean visual UI alone does not ensure citation by modern AI search systems; indeed, our baseline audit of this static hub on <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> scored 53 out of 100 (53.0%) primarily due to missing machine-readable discovery endpoints and unflattened JSON-LD entities. Therefore, we refactored the showcase around verifiable open-source benchmarks: <code>antigravity-aistudio</code> v0.2.3 achieves 100% pass rates across 283 unit tests while offloading 4,000 to 1,000,000 token workflows to Pure Gemini 4 with draft/session guards and local diff compaction, whereas <code>antigravity-flow</code> v0.3.4 passes 48/48 tests and enforces a strict 60-credit ceiling alongside <code>/project/&lt;id&gt;</code> isolation and Nano Banana 3 support over shared Google One AI pools. Moreover, <code>geo-score</code> v1.9 evaluates 85+ checks across 11 visibility dimensions with 0% tracking overhead, compared to proprietary SaaS auditors that require paid subscriptions. Additionally, pairing static HTML with top-level Organization, Person, Article, FAQPage, and HowTo schemas plus 28 explicit crawler directives (covering 18 international + 10 Chinese AI crawlers, incl. Bytespider &amp; PetalBot) makes documentation immediately parseable by retrieval agents. However, automated browser subagent workflows carry a practical trade-off and limitation: it should be noted that remote web UI selectors depend on upstream platform stability, and Cloudflare SVG badge caches refresh on a 6-hour (<code>s-maxage=21600</code>) edge cycle rather than instantaneously.',
@@ -306,7 +306,7 @@
       privacy_eyebrow: "Data Minimization & Zero Telemetry",
       privacy_title: "Privacy Policy",
       privacy_intro:
-        "This static website (qq136692547-cmyk.github.io) is designed on a strict zero-telemetry architecture. We do not collect personal profiles, set advertising cookies, run behavioral analytics scripts, or sell visitor metadata.",
+        "This static website (dengli.cyou, mirrored on qq136692547-cmyk.github.io) is designed on a strict zero-telemetry architecture. We do not collect personal profiles, set advertising cookies, run behavioral analytics scripts, or sell visitor metadata.",
       privacy_h2_storage: "Browser Storage Usage",
       privacy_li_1:
         'localStorage keys ("color-scheme" and "site-lang") remain exclusively on your browser to remember light/dark mode and English/Chinese display preferences.',
@@ -314,7 +314,7 @@
         'sessionStorage key ("gh_repos_stars_v1") caches public repository star counts for 10 minutes to minimize redundant network calls.',
       privacy_h2_network: "Third-Party Network Requests",
       privacy_li_3:
-        "GitHub Pages hosting (GitHub) delivers static HTML, CSS, JavaScript, JSON, and image assets under standard GitHub Pages infrastructure logging.",
+        "Cloudflare Pages and GitHub Pages static hosting deliver HTML, CSS, JavaScript, JSON, and image assets under standard edge and infrastructure logging.",
       privacy_li_4:
         "On the homepage, client-side JavaScript performs an optional read-only GET request to api.github.com to refresh public repository star counts, governed by a strict Content Security Policy.",
       privacy_li_5:
@@ -324,7 +324,7 @@
       terms_eyebrow: "Licensing & Responsible Use",
       terms_title: "Terms of Use",
       terms_intro:
-        "By accessing qq136692547-cmyk.github.io or using the linked open-source repositories and commercial skills, you agree to observe each project's published license and polite automated access guidelines.",
+        "By accessing dengli.cyou (or its qq136692547-cmyk.github.io mirror) or using the linked open-source repositories and commercial skills, you agree to observe each project's published license and polite automated access guidelines.",
       terms_h2_license: "Open-Source & Commercial Licensing",
       terms_li_1:
         "Open-source repositories linked from this hub are provided under their respective licenses—primarily MIT, with antigravity-aistudio licensed under Apache 2.0—and hub documentation is licensed under CC BY-SA 4.0 unless stated otherwise.",
@@ -363,7 +363,7 @@
       nb3_h1: "Nano Banana 3 Developer & Flow Workbench",
       nb3_lead:
         "Build verified gemini-nano-banana-3 payloads for layered editable SVGs, 3-6 PNG layer decomposition, and native RGBA cutouts; calculate 1K-8K Standard vs Batch token costs; and inspect vector layers directly in your browser.",
-      nb3_updated: 'Calibrated <time datetime="2026-12-11">December 11, 2026</time>',
+      nb3_updated: 'Calibrated <time datetime="2026-12-16">December 16, 2026</time>',
       nb3_read_guide: "Read Engineering Deep-Dive →",
       nb3_m1_title: "1. Prompt & gemini-nano-banana-3 API Payload Builder",
       nb3_m1_config: "Workflow Mode & Parameters",
@@ -740,10 +740,10 @@
         "关于 qq136692547-cmyk 开源实验室：维护者工程原则、测试验证标准、L.D. Studio 商业货架与公开 GitHub 联系渠道。",
       page_title_privacy: "隐私政策 | qq136692547-cmyk 开源实验室",
       meta_desc_privacy:
-        "qq136692547-cmyk.github.io 隐私政策：零第三方追踪埋点、纯本地主题/语言偏好存储与只读 GitHub Star 同步说明。",
+        "dengli.cyou（L.D. Studio）隐私政策：零第三方追踪埋点、纯本地主题/语言偏好存储与只读 GitHub Star 同步说明。",
       page_title_terms: "使用条款 | qq136692547-cmyk 开源实验室",
       meta_desc_terms:
-        "qq136692547-cmyk.github.io 使用条款：MIT/Apache 2.0 开源许可范围、SkillPay 商业授权说明、爬虫速率限制与商标声明。",
+        "dengli.cyou（L.D. Studio）使用条款：MIT/Apache 2.0 开源许可范围、SkillPay 商业授权说明、爬虫速率限制与商标声明。",
       page_title_nb3: "Nano Banana 3 开发者工作台：分层 SVG、图层拆解与 API 成本计算器 | qq136692547-cmyk",
       meta_desc_nb3:
         "零后端纯前端 Nano Banana 3 工作台：支持分层 SVG 与 3-6 层拆解 Prompt/代码生成、1K-8K Token 成本精算与本地安全 SVG 编辑器。",
@@ -932,7 +932,7 @@
       cs_title: "GEO 基准实证案例：静态开源主页全栈优化",
       byline_author: "作者：qq136692547-cmyk",
       byline_published: "发布于 2026 年 4 月 10 日",
-      byline_updated: '最近更新 <time datetime="2026-12-11">2026-12-11</time>',
+      byline_updated: '最近更新 <time datetime="2026-12-16">2026-12-16</time>',
       byline_proof: "已通过 GeoScore 100/100 审计、Chrome 商店验证及 331/331 旗舰单元测试",
       cs_prose:
         '生成式引擎优化（GEO）的基准测试分析表明，仅靠简洁的前端视觉界面并不足以让 AI 搜索引擎稳定引用你的站点；事实上，本开源导航站在 <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> 上的基线审计得分为 53 / 100（53.0%），核心短板在于缺少机器可读的发现端点以及独立顶层的 JSON-LD 实体描述。因此，我们围绕可验证的开源工程基准对主页进行了系统性重构：<code>antigravity-aistudio</code> v0.2.3 在 283 项单元测试中保持 100% 通过率，在将 4,000 至 1,000,000 Token 的重度推理任务卸载至纯 Gemini 4 的同时提供草稿/会话隔离、本地 Diff 压缩与可选网页兜底；与此同时，<code>antigravity-flow</code> v0.3.4 通过了全部 48 项测试，在 <code>/project/&lt;id&gt;</code> 会话隔离与 Nano Banana 3 支持之上对共享 Google One AI 积分池强制执行 60 积分单次硬顶保护。此外，<code>geo-score</code> v1.9 以 0% 遥测追踪开销在浏览器端执行 11 个维度 85 项透明检测，显著优于依赖付费订阅的闭源工具。同时，在静态 HTML 中显式配置顶层 Organization、Person、Article、FAQPage 与 HowTo 结构化数据以及 28 条显式爬虫放行规则（覆盖 18 国际 + 10 国产 AI 与搜索爬虫，含 Bytespider 与 PetalBot）后，检索智能体可以直接解析所有工程事实。然而，这类浏览器子智能体工作流也存在客观的权衡与局限性：需要注意的是，自动化交互依赖上游网页界面稳定度，而且 Cloudflare 对外暴露的评分徽章边缘缓存周期为 6 小时（<code>s-maxage=21600</code>），代码推送后不会在徽章图像上立即生效，这一点在实际运维与社区反馈中均需如实说明。',
@@ -1028,7 +1028,7 @@
       privacy_eyebrow: "数据最小化与零遥测",
       privacy_title: "隐私政策",
       privacy_intro:
-        "本静态网站（qq136692547-cmyk.github.io）严格遵循零遥测架构设计。我们不收集个人档案、不植入广告 Cookie、不运行行为分析脚本，也不出售任何访问者元数据。",
+        "本静态网站（dengli.cyou，同步镜像于 qq136692547-cmyk.github.io）严格遵循零遥测架构设计。我们不收集个人档案、不植入广告 Cookie、不运行行为分析脚本，也不出售任何访问者元数据。",
       privacy_h2_storage: "浏览器本地存储说明",
       privacy_li_1:
         "localStorage 中的 \"color-scheme\" 与 \"site-lang\" 键仅保存在您的浏览器本地，用于记住深浅色主题与中英文界面偏好。",
@@ -1036,7 +1036,7 @@
         "sessionStorage 中的 \"gh_repos_stars_v1\" 键仅缓存公开仓库的 Star 数量 10 分钟，以减少重复网络请求。",
       privacy_h2_network: "第三方网络请求说明",
       privacy_li_3:
-        "本站由 GitHub Pages（GitHub）托管静态 HTML、CSS、JavaScript、JSON 与图片资源，适用 GitHub Pages 标准基础设施日志规范。",
+        "本站由 Cloudflare Pages 与 GitHub Pages 托管静态 HTML、CSS、JavaScript、JSON 与图片资源，适用标准边缘网络与基础设施日志规范。",
       privacy_li_4:
         "在首页加载时，前端脚本会在严格的内容安全策略（CSP）约束下向 api.github.com 发起一次可选的只读 GET 请求，用于刷新公开仓库 Star 数。",
       privacy_li_5:
@@ -1046,7 +1046,7 @@
       terms_eyebrow: "开源协议与负责任使用",
       terms_title: "使用条款",
       terms_intro:
-        "访问 qq136692547-cmyk.github.io 或使用本站链接的开源仓库及商业技能，即表示您同意遵守各自声明的许可协议及礼貌自动化访问准则。",
+        "访问 dengli.cyou（或镜像站点 qq136692547-cmyk.github.io）或使用本站链接的开源仓库及商业技能，即表示您同意遵守各自声明的许可协议及礼貌自动化访问准则。",
       terms_h2_license: "开源协议与商业授权",
       terms_li_1:
         "本站链接的开源仓库均适用其各自发布的许可证（主要为 MIT 协议，其中 antigravity-aistudio 采用 Apache 2.0 协议）；除非另有说明，站点文档采用 CC BY-SA 4.0 协议。",
@@ -1085,7 +1085,7 @@
       nb3_h1: "Nano Banana 3 开发者与 Flow 交互工作台",
       nb3_lead:
         "一键生成 gemini-nano-banana-3 分层可编辑 SVG、3-6 层 PNG 拆解与原生透明抠图调用代码，精准测算 1K-8K 标准/批处理成本，并在浏览器内安全预览与改字导出矢量图层。",
-      nb3_updated: '校准日期 <time datetime="2026-12-11">2026-12-11</time>',
+      nb3_updated: '校准日期 <time datetime="2026-12-16">2026-12-16</time>',
       nb3_read_guide: "阅读配套深度教程 →",
       nb3_m1_title: "1. Prompt 与 gemini-nano-banana-3 API 代码生成器",
       nb3_m1_config: "工作流模式与参数配置",

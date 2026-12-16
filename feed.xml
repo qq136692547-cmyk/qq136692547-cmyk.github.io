@@ -2,36 +2,36 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>qq136692547-cmyk Engineering Blog</title>
-    <link>https://qq136692547-cmyk.github.io/blog/</link>
+    <link>https://dengli.cyou/blog/</link>
     <description>Technical benchmarks, AI workflow engineering notes, Nano Banana 3 guides, and GeoScore 100/100 static web architecture case studies by qq136692547-cmyk.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://qq136692547-cmyk.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://dengli.cyou/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>AI Coding Workflows from Cloud to Local: 2026 Engineering Benchmarks</title>
-      <link>https://qq136692547-cmyk.github.io/blog/cloud-to-local-ai-coding-workflow-benchmarks.html</link>
-      <guid isPermaLink="true">https://qq136692547-cmyk.github.io/blog/cloud-to-local-ai-coding-workflow-benchmarks.html</guid>
+      <link>https://dengli.cyou/blog/cloud-to-local-ai-coding-workflow-benchmarks</link>
+      <guid isPermaLink="true">https://dengli.cyou/blog/cloud-to-local-ai-coding-workflow-benchmarks</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <description>Empirical cloud-to-local AI coding workflow benchmarks comparing 1M-token Gemini 4 cloud offload (antigravity-aistudio v0.2.3), Google Flow credit guards (v0.3.4), local SQLite vaults, and GeoScore 100/100 static hubs.</description>
     </item>
     <item>
       <title>Nano Banana 3 Developer &amp; Flow Engineering Guide: Layered SVGs, 3-6 Layer Split &amp; Token Pricing</title>
-      <link>https://qq136692547-cmyk.github.io/blog/nano-banana-3-developer-guide.html</link>
-      <guid isPermaLink="true">https://qq136692547-cmyk.github.io/blog/nano-banana-3-developer-guide.html</guid>
+      <link>https://dengli.cyou/blog/nano-banana-3-developer-guide</link>
+      <guid isPermaLink="true">https://dengli.cyou/blog/nano-banana-3-developer-guide</guid>
       <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
       <description>Hands-on engineering breakdown of gemini-nano-banana-3 layered SVGs, 3-6 PNG layer decomposition, 1K-8K Standard vs Batch pricing, and antigravity-flow v0.3.4 credit guards.</description>
     </item>
     <item>
       <title>Nano Banana 3 Interactive Workbench (Zero-Backend Layered SVG &amp; Token Calculator)</title>
-      <link>https://qq136692547-cmyk.github.io/nano-banana-3.html</link>
-      <guid isPermaLink="true">https://qq136692547-cmyk.github.io/nano-banana-3.html</guid>
+      <link>https://dengli.cyou/nano-banana-3</link>
+      <guid isPermaLink="true">https://dengli.cyou/nano-banana-3</guid>
       <pubDate>Wed, 09 Dec 2026 11:30:00 +0000</pubDate>
       <description>Client-side gemini-nano-banana-3 prompt and API code generator, 1K-8K token and Google Flow credit calculator, and sanitized live SVG layer inspector.</description>
     </item>
     <item>
       <title>From 53 to 100 on GeoScore: Engineering a Zero-Dependency Static Hub for 28 AI Crawlers</title>
-      <link>https://qq136692547-cmyk.github.io/blog/geoscore-53-to-100-static-hub-case-study.html</link>
-      <guid isPermaLink="true">https://qq136692547-cmyk.github.io/blog/geoscore-53-to-100-static-hub-case-study.html</guid>
+      <link>https://dengli.cyou/blog/geoscore-53-to-100-static-hub-case-study</link>
+      <guid isPermaLink="true">https://dengli.cyou/blog/geoscore-53-to-100-static-hub-case-study</guid>
       <pubDate>Sun, 06 Dec 2026 15:30:00 +0000</pubDate>
       <description>Empirical case study detailing the 11-dimension GEO refactor of qq136692547-cmyk.github.io from 53/100 to 100/100 with 28 AI crawler directives, SHA-256 CSP, and 86 KB self-hosted fonts.</description>
     </item>

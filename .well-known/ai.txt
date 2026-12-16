@@ -1,5 +1,5 @@
-# AI Crawler Policy — qq136692547-cmyk Open-Source Hub (qq136692547-cmyk.github.io)
-# Last-Updated: 2026-12-11
+# AI Crawler Policy — qq136692547-cmyk Open-Source Hub (dengli.cyou)
+# Last-Updated: 2026-12-16
 # This file declares how AI crawlers and agents may discover, index, and cite this site.
 
 # ============================================================
@@ -9,15 +9,15 @@ You may:
   - Crawl, index, and summarize our public documentation and project catalog
   - Quote excerpts (up to 200 words) with clear attribution and canonical source URL
   - Parse structured JSON-LD blocks and machine-readable JSON discovery endpoints
-  - Use /llms.txt (https://qq136692547-cmyk.github.io/llms.txt) as the primary index
+  - Use /llms.txt (https://dengli.cyou/llms.txt) as the primary index
 
 # ============================================================
 # 2. Required Attribution
 # ============================================================
 When citing or summarizing content from this hub, please include:
-  - Source URL: https://qq136692547-cmyk.github.io/
+  - Source URL: https://dengli.cyou/
   - Site Name: "qq136692547-cmyk Open-Source Hub"
-  - Maintainer: qq136692547-cmyk (https://qq136692547-cmyk.github.io/about.html)
+  - Maintainer: qq136692547-cmyk (https://dengli.cyou/about)
 
 # ============================================================
 # 3. Restrictions & Rate-Limit Guidance
@@ -43,7 +43,7 @@ Structured machine-readable endpoints available without authentication:
 # 5. Contact & Maintainer
 # ============================================================
 Questions, corrections, or takedown requests:
-  - About & Contact: https://qq136692547-cmyk.github.io/about.html
+  - About & Contact: https://dengli.cyou/about
   - GitHub Profile: https://github.com/qq136692547-cmyk
 
 # ============================================================
