@@ -1856,7 +1856,7 @@ code {
     flex: none;
   }
 
-  .header-nav a:not([href*="nano-banana-3.html"]):not([href="/blog/"]) {
+  .header-nav a:not([href="/nano-banana-3"]):not([href*="nano-banana-3.html"]):not([href="/blog/"]) {
     display: none;
   }
 

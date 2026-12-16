@@ -216,7 +216,7 @@
       cs_quote:
         '“GEO means structuring public documentation with explicit AI crawler access, a curated llms.txt index, standalone JSON-LD entity schemas, and verifiable E-E-A-T trust pages so retrieval engines can cite primary engineering facts accurately.”',
       cs_quote_cite:
-        'Principle summarized from <cite><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore GEO Audit Methodology</a></cite> &amp; <a href="about.html">About L.D. Studio</a>',
+        'Principle summarized from <cite><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore GEO Audit Methodology</a></cite> &amp; <a href="/about">About L.D. Studio</a>',
       qs_title: "3-Step Quickstart for Antigravity & GEO Verification",
       qs_step1_badge: "Step 1",
       qs_step1_title: "Install Flagship Plugins",
@@ -320,7 +320,7 @@
       privacy_li_5:
         "External project links (such as GitHub repositories, live demos, Alipay SkillPay, or geoscore.help) operate under their respective privacy policies once you navigate away from this domain.",
       privacy_li_6:
-        "On /nano-banana-3.html, if you voluntarily enter your own Google AI Studio API key in the optional BYOK test box, the key remains strictly in transient browser memory (never persisted to storage) and sends requests directly to generativelanguage.googleapis.com with zero intermediary server.",
+        "On /nano-banana-3, if you voluntarily enter your own Google AI Studio API key in the optional BYOK test box, the key remains strictly in transient browser memory (never persisted to storage) and sends requests directly to generativelanguage.googleapis.com with zero intermediary server.",
       terms_eyebrow: "Licensing & Responsible Use",
       terms_title: "Terms of Use",
       terms_intro:
@@ -417,7 +417,7 @@
       nb3_quote:
         "“Separating vector typography, isolated subject cutouts, and background layers inside standards-compliant SVG turns generative visuals from throwaway bitmaps into maintainable software assets.”",
       nb3_quote_cite:
-        'Engineering note aligned with <cite><a href="https://www.w3.org/TR/SVG2/" target="_blank" rel="noopener noreferrer">W3C SVG 2 Specification</a></cite> &amp; <a href="/blog/nano-banana-3-developer-guide.html">Nano Banana 3 Developer Guide</a>',
+        'Engineering note aligned with <cite><a href="https://www.w3.org/TR/SVG2/" target="_blank" rel="noopener noreferrer">W3C SVG 2 Specification</a></cite> &amp; <a href="/blog/nano-banana-3-developer-guide">Nano Banana 3 Developer Guide</a>',
       nb3_step1_h: "Configure Mode & Copy Code",
       nb3_step1_p:
         "Pick Layered SVG, 3-6 Layer Split, RGBA Cutout, or Brand HEX Lock above and export ready-to-run Python, Node.js, cURL, or Google Flow prompts.",
@@ -455,7 +455,7 @@
       blog_f_gemini: "Gemini & Flow",
       blog_f_geo: "GEO & Search",
       blog_fig_cap:
-        "Companion workbench available at /nano-banana-3.html with zero-backend layered SVG editing and 1K-8K token cost estimation.",
+        "Companion workbench available at /nano-banana-3 with zero-backend layered SVG editing and 1K-8K token cost estimation.",
       blog_why_title: "How Are Technical Articles Verified Before Publication?",
       blog_why_prose:
         "Every technical note in this static engineering column follows strict evidence-first verification rather than speculative summary rewriting; therefore, no version number, benchmark metric, or API parameter appears here unless it is directly verified against live source code, unit tests, or official documentation. For example, our Nano Banana 3 developer guide traces every pricing tier ($0.0336 standard vs $0.0168 batch at 1K, scaling to $0.3402 standard at 8K) and every <code>antigravity-flow</code> v0.3.4 credit-sniffer test case (48/48 passing, 331/331 combined flagship unit tests across our verified GitHub repositories) directly back to runnable test scripts. Moreover, delivering each post as standalone semantic HTML5 paired with top-level <code>Organization</code>, <code>BlogPosting</code>, <code>HowTo</code>, and <code>FAQPage</code> JSON-LD schemas plus <code>/feed.xml</code> ensures 100% deterministic indexing by both search engines and retrieval agents compared to client-rendered SPA blogs. However, static HTML authoring carries a practical trade-off and limitation: it should be noted that cross-page navigation updates require disciplined automated contract tests (such as our multi-page verification suite) to prevent metadata drift across pages and discovery endpoints.",
@@ -468,7 +468,7 @@
         "Review architecture tables, real token pricing math, and source-linked caveats before adopting new models.",
       blog_s2_h: "Test Locally in Browser",
       blog_s2_p:
-        "Open companion static utilities like /nano-banana-3.html with zero sign-up friction and zero tracking telemetry.",
+        "Open companion static utilities like /nano-banana-3 with zero sign-up friction and zero tracking telemetry.",
       blog_s3_h: "Track Releases via RSS",
       blog_s3_p:
         "Follow /feed.xml or GitHub repositories for zero-noise technical release notes and updated benchmarks.",
@@ -483,7 +483,7 @@
       pnb3_h1: "Nano Banana 3 Developer & Flow Engineering Guide",
       pnb3_open_wb: "Open Interactive Workbench →",
       pnb3_callout:
-        '<strong>Companion Tool:</strong> Want to generate <code>gemini-nano-banana-3</code> Python/Node/cURL snippets, model 1K–8K Batch budgets, or test layered SVG visibility right now? Use the zero-backend <a href="../nano-banana-3.html">Nano Banana 3 Developer Workbench</a>.',
+        '<strong>Companion Tool:</strong> Want to generate <code>gemini-nano-banana-3</code> Python/Node/cURL snippets, model 1K–8K Batch budgets, or test layered SVG visibility right now? Use the zero-backend <a href="/nano-banana-3">Nano Banana 3 Developer Workbench</a>.',
       pnb3_h2_what: "What Actually Changed in Nano Banana 3 vs Nano Banana 2.1?",
       pnb3_p1:
         "Google released <strong>Nano Banana 3</strong> (<code>gemini-nano-banana-3</code>) on December 8, 2026, shifting image generation from flat raster bitmaps into layer-aware, production-editable design assets; therefore, teams building marketing automation, UI icon pipelines, or bilingual editorial graphics no longer need to regenerate an entire frame after a single copy edit. Specifically, <dfn>svg_layering</dfn> refers to generating standards-compliant grouped vector SVG markup with live editable text nodes whose shadows and reflections adapt dynamically. Unlike Nano Banana 2.1 and conventional diffusion pipelines that collapse lighting, subjects, and lettering onto one opaque pixel plane, Nano Banana 3 natively separates scenes into 3 to 6 full-canvas RGBA PNG layers with automatic background inpainting behind moved objects and outputs isolated transparent cutouts without manual chroma-key masking. Moreover, Google kept 1K and 2K output token rates flat ($0.0336 and $0.0504 standard; 50% lower via Batch API) while adding a native 8K (8192 × 8192px) upscale tier at $0.3402 standard ($0.1701 Batch), embedding SynthID plus C2PA Content Credentials across every output, and passing independent cross-vendor code review with public GitHub stars tracking across our automation suite. However, adopting the API carries an explicit architectural trade-off and limitation: it should be noted that <code>gemini-nano-banana-3</code> provides no free tier inside Google AI Studio or Vertex AI, so developers must separate zero-cost ideation (Gemini app or Google Flow's 50 daily credits) from paid programmatic batch runs.",
@@ -498,16 +498,16 @@
       pnb3_quote:
         "“Embedding cryptographic Content Credentials (C2PA) alongside layer-structured SVG and alpha outputs bridges the gap between rapid AI generation and auditable commercial publishing.”",
       pnb3_quote_cite:
-        'Provenance principle aligned with <cite><a href="https://c2pa.org/" target="_blank" rel="noopener noreferrer">C2PA Technical Specification</a></cite> &amp; <a href="../about.html">L.D. Studio Open-Source Lab</a>',
+        'Provenance principle aligned with <cite><a href="https://c2pa.org/" target="_blank" rel="noopener noreferrer">C2PA Technical Specification</a></cite> &amp; <a href="/about">L.D. Studio Open-Source Lab</a>',
       pnb3_h2_steps: "3. Three-Step Migration Checklist",
       pnb3_s1:
         "Update SDK and MCP model strings to gemini-nano-banana-3 (or set imageModel in magpie-gemini-media-tools).",
       pnb3_s2:
-        "Benchmark your monthly volume in the /nano-banana-3.html calculator to route bulk jobs to the 50%-off Batch API and interactive design passes to Google Flow's 50 daily credits.",
+        "Benchmark your monthly volume in the /nano-banana-3 calculator to route bulk jobs to the 50%-off Batch API and interactive design passes to Google Flow's 50 daily credits.",
       pnb3_s3:
         "Sanitize any model-generated SVG through DOMParser before injecting into production DOMs so strict Content Security Policies (style-src 'self', zero inline scripts) stay intact.",
       pnb3_cta_box:
-        '<strong>Next Steps:</strong> Try the free <a href="../nano-banana-3.html">Nano Banana 3 Interactive Workbench</a>, install <a href="https://github.com/qq136692547-cmyk/antigravity-flow" target="_blank" rel="noopener noreferrer">antigravity-flow v0.3.4 on GitHub</a>, or explore L.D. Studio\'s 3 commercial Chinese cover &amp; storyboard prompt skills on <a href="https://skillpay.alipay.com/public/ldstudio" target="_blank" rel="noopener noreferrer">Alipay SkillPay</a>.',
+        '<strong>Next Steps:</strong> Try the free <a href="/nano-banana-3">Nano Banana 3 Interactive Workbench</a>, install <a href="https://github.com/qq136692547-cmyk/antigravity-flow" target="_blank" rel="noopener noreferrer">antigravity-flow v0.3.4 on GitHub</a>, or explore L.D. Studio\'s 3 commercial Chinese cover &amp; storyboard prompt skills on <a href="https://skillpay.alipay.com/public/ldstudio" target="_blank" rel="noopener noreferrer">Alipay SkillPay</a>.',
       pnb3_faq_h2: "Frequently Asked Questions",
       pgeo_tag: "EMPIRICAL CASE STUDY · 11 DIMENSIONS · 28 AI CRAWLERS",
       pgeo_h1: "From 53 to 100 on GeoScore: Engineering a Zero-Dependency Static Hub",
@@ -539,7 +539,7 @@
       pgeo_quote:
         "“Treat AI discovery files (robots.txt, llms.txt, JSON-LD, and FAQ JSON) as tested build contracts rather than one-off SEO checklists, and regressions drop to zero.”",
       pgeo_quote_cite:
-        'Methodology verified with <cite><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore Open-Source Audit Engine</a></cite> &amp; <a href="../about.html">L.D. Studio</a>',
+        'Methodology verified with <cite><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore Open-Source Audit Engine</a></cite> &amp; <a href="/about">L.D. Studio</a>',
       pgeo_h2_steps: "Three-Step Static GEO Blueprint",
       pgeo_s1:
         'Audit your live domain with <code>npx geoscore https://your-domain/</code> or <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">geoscore.help</a> to capture baseline failures across all 11 dimensions.',
@@ -675,7 +675,7 @@
       pc2l_tag: "BENCHMARK MATRIX · 12 OSS REPOS · 331/331 TESTS",
       pc2l_h1: "AI Coding Workflows from Cloud to Local: 2026 Engineering Benchmarks",
       pc2l_callout:
-        '<strong>Workflow Hub:</strong> Explore all 12 source-available repositories on the <a href="../index.html">Open-Source Hub</a>, test client-side layered SVGs in the <a href="../nano-banana-3.html">Nano Banana 3 Workbench</a>, or inspect live AI crawlability on <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a>.',
+        '<strong>Workflow Hub:</strong> Explore all 12 source-available repositories on the <a href="/">Open-Source Hub</a>, test client-side layered SVGs in the <a href="/nano-banana-3">Nano Banana 3 Workbench</a>, or inspect live AI crawlability on <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a>.',
       pc2l_h2_why: "Why Split AI Coding Workflows Between 1M-Token Cloud Reasoning and Local Execution?",
       pc2l_p1:
         'A <dfn>cloud-to-local AI coding workflow</dfn> refers to partitioning software engineering tasks so high-context synthesis (4,000 to 1,000,000 tokens) runs in isolated cloud reasoning sessions while file writes, unit tests, and private user state execute strictly on local hardware; therefore, solo engineers and small teams eliminate rapid IDE quota depletion without sacrificing deterministic local verification. For example, running full-repository architecture reviews or multi-file diff audits inside a local IDE quickly burns desktop rate limits, whereas routing those heavy passes through <code>antigravity-aistudio</code> v0.2.3 (283/283 passing tests, Apache 2.0) consumes 0% local IDE quota while enforcing pre-fill draft/session isolation and local diff compaction. Moreover, pairing cloud visual generation in <code>antigravity-flow</code> v0.3.4 (48/48 passing tests, 331/331 combined flagship unit tests, 60-credit single-action ceiling, and Nano Banana 3 layered SVG support at $0.0336 per 1K standard or $0.0168 Batch) with local-first utilities like <code>QuickNote</code> (Rust + Tauri SQLite vault), <code>bookmark-health-master</code> v2.2.0 (Chrome MV3), and <code>geo-score</code> v1.9 (11 dimensions, 85 checks, 100/100 static hub benchmark) keeps runtime telemetry at 0% across the entire stack. Additionally, every flagship module undergoes independent cross-vendor code review and public GitHub stars tracking with deterministic SHA-256 CSP and 86.1 KB self-hosted fonts. However, hybrid cloud-to-local automation carries an explicit operational trade-off and limitation: it should be noted that browser-mediated cloud offload depends on upstream web UI stability and manual account-verification gates whenever provider risk controls trigger, so mission-critical builds and tests must always remain runnable 100% offline.',
@@ -690,7 +690,7 @@
       pc2l_r1_c4: "0% local IDE quota · Apache 2.0",
       pc2l_r2_c1: "<strong>Cloud Visual &amp; SVG</strong>",
       pc2l_r2_c2:
-        '<a href="https://github.com/qq136692547-cmyk/antigravity-flow" target="_blank" rel="noopener noreferrer">antigravity-flow v0.3.4</a> + <a href="../nano-banana-3.html">NB3 Tool</a>',
+        '<a href="https://github.com/qq136692547-cmyk/antigravity-flow" target="_blank" rel="noopener noreferrer">antigravity-flow v0.3.4</a> + <a href="/nano-banana-3">NB3 Tool</a>',
       pc2l_r2_c3: "48/48 tests · $0.0168 1K Batch",
       pc2l_r2_c4: "Fail-Closed 60-credit ceiling · DOMParser SVG",
       pc2l_r3_c1: "<strong>Local-First Execution</strong>",
@@ -713,14 +713,14 @@
       pc2l_quote:
         "“Keep irreversible file mutations, credentials, and automated verification strictly local; delegate only stateless long-context analysis behind explicit fail-closed boundaries.”",
       pc2l_quote_cite:
-        'Least-privilege engineering principle aligned with <cite><a href="https://csrc.nist.gov/" target="_blank" rel="noopener noreferrer">NIST CSRC Security Guidance</a></cite> &amp; <a href="../about.html">L.D. Studio Open-Source Lab</a>',
+        'Least-privilege engineering principle aligned with <cite><a href="https://csrc.nist.gov/" target="_blank" rel="noopener noreferrer">NIST CSRC Security Guidance</a></cite> &amp; <a href="/about">L.D. Studio Open-Source Lab</a>',
       pc2l_h2_steps: "Three-Stage Cloud-to-Local Implementation Blueprint",
       pc2l_s1:
         'Install <code>antigravity-aistudio</code> v0.2.3 and route multi-file reviews (&gt;4,000 tokens) to Pure Gemini 4 (Thinking High+) with <code>check-session</code> and <code>compact</code> enabled.',
       pc2l_s2:
         'Keep all source edits, Git commits, unit tests, local SQLite notes (<a href="https://anan.lat/" target="_blank" rel="noopener noreferrer">QuickNote</a>), and browser diagnostics (<a href="https://bhm.geoscore.help/" target="_blank" rel="noopener noreferrer">BHM v2.2.0</a>) strictly on-device.',
       pc2l_s3:
-        'Guard visual production with <code>antigravity-flow</code> v0.3.4 plus <a href="../nano-banana-3.html">/nano-banana-3.html</a>, and verify every static release with <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> and contract tests before publishing.',
+        'Guard visual production with <code>antigravity-flow</code> v0.3.4 plus <a href="/nano-banana-3">/nano-banana-3</a>, and verify every static release with <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> and contract tests before publishing.',
       pc2l_fq1: "When should an AI coding task run in the cloud versus locally?",
       pc2l_fa1:
         "Offload multi-module architecture audits, long-context synthesis (4,000 to 1,000,000 tokens), and multimodal spec analysis to cloud Gemini 4 sessions, while keeping code edits under 50 lines, Git operations, unit tests, and private notes strictly local.",
@@ -939,7 +939,7 @@
       cs_quote:
         "“GEO 的核心在于为公开技术文档提供清晰的 AI 爬虫放行策略、规范化的 llms.txt 索引、独立顶层 JSON-LD 实体以及可验证的 E-E-A-T 信任页面，从而让生成式检索系统准确引用一手工程事实。”",
       cs_quote_cite:
-        '方法论摘自 <cite><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore GEO 审计方法论</a></cite> 与 <a href="about.html">关于 L.D. Studio</a>',
+        '方法论摘自 <cite><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore GEO 审计方法论</a></cite> 与 <a href="/about">关于 L.D. Studio</a>',
       qs_title: "Antigravity 插件与 GEO 验收 3 步快速指南",
       qs_step1_badge: "第 1 步",
       qs_step1_title: "安装旗舰开源插件",
@@ -1042,7 +1042,7 @@
       privacy_li_5:
         "当您点击跳转至 GitHub 仓库、在线演示站、支付宝 SkillPay 或 geoscore.help 等外部站点时，将适用目标站点各自的隐私政策。",
       privacy_li_6:
-        "在 /nano-banana-3.html 页面中，若您自愿在可选 BYOK 测试框中输入个人 Google AI Studio API Key，该密钥仅保留在当前页面临时内存中（绝不写入任何本地存储），且请求直接发往 generativelanguage.googleapis.com，无任何中间服务器转发。",
+        "在 /nano-banana-3 页面中，若您自愿在可选 BYOK 测试框中输入个人 Google AI Studio API Key，该密钥仅保留在当前页面临时内存中（绝不写入任何本地存储），且请求直接发往 generativelanguage.googleapis.com，无任何中间服务器转发。",
       terms_eyebrow: "开源协议与负责任使用",
       terms_title: "使用条款",
       terms_intro:
@@ -1138,7 +1138,7 @@
       nb3_quote:
         "“将矢量文字、独立主体抠图与背景图层拆分在符合标准的 SVG 中，能让生成式视觉内容从一次性位图真正升级为可维护的软件资产。”",
       nb3_quote_cite:
-        '工程准则对齐 <cite><a href="https://www.w3.org/TR/SVG2/" target="_blank" rel="noopener noreferrer">W3C SVG 2 规范</a></cite> 与 <a href="/blog/nano-banana-3-developer-guide.html">Nano Banana 3 开发者实战指南</a>',
+        '工程准则对齐 <cite><a href="https://www.w3.org/TR/SVG2/" target="_blank" rel="noopener noreferrer">W3C SVG 2 规范</a></cite> 与 <a href="/blog/nano-banana-3-developer-guide">Nano Banana 3 开发者实战指南</a>',
       nb3_step1_h: "选择模式并复制代码",
       nb3_step1_p: "在上方切换分层 SVG、3-6 层拆解、RGBA 抠图或品牌色锁定，一键复制 Python、Node.js、cURL 或 Google Flow 提示词。",
       nb3_step2_h: "精算 1K-8K 批量预算",
@@ -1172,7 +1172,7 @@
       blog_f_all: "全部文章 (3)",
       blog_f_gemini: "Gemini 与 Flow",
       blog_f_geo: "GEO 与搜索架构",
-      blog_fig_cap: "配套零后端交互工具台 /nano-banana-3.html 已上线，支持分层 SVG 改字与 1K-8K 成本精算。",
+      blog_fig_cap: "配套零后端交互工具台 /nano-banana-3 已上线，支持分层 SVG 改字与 1K-8K 成本精算。",
       blog_why_title: "专栏中的每一篇技术文章如何做事实核验？",
       blog_why_prose:
         "本静态技术专栏坚持一手实证而非搬运二手传闻；因此，所有版本号、测试通过率与 API 参数都必须能够直接溯源到公开仓库代码、单元测试脚本或官方技术规范。例如，Nano Banana 3 实战指南中的全档位成本数据（1K 标准 $0.0336 / Batch $0.0168，直至 8K 标准 $0.3402）以及 <code>antigravity-flow</code> v0.3.4 全部 48 项测试（旗舰总计 331/331 项全通）均可本地一键复现。此外，每篇文章均采用独立语义化 HTML5 页面配合顶层 <code>Organization</code>、<code>BlogPosting</code>、<code>HowTo</code> 与 <code>FAQPage</code> 结构化数据及 <code>/feed.xml</code>，相比客户端渲染博客更易被搜索引擎与 AI 检索引擎稳定收录。需要注意的是，纯静态 HTML 维护存在跨页元数据同步成本，因此我们配套了自动化多页契约测试来杜绝漂移。",
@@ -1183,7 +1183,7 @@
       blog_s1_h: "阅读一手实测基准",
       blog_s1_p: "在接入新模型前先核对架构对比表、真实 Token 算账与客观局限性说明。",
       blog_s2_h: "在浏览器直接试用工具",
-      blog_s2_p: "免注册打开 /nano-banana-3.html 等纯前端工具台，零追踪埋点。",
+      blog_s2_p: "免注册打开 /nano-banana-3 等纯前端工具台，零追踪埋点。",
       blog_s3_h: "通过 RSS 追踪更新",
       blog_s3_p: "订阅 /feed.xml 或关注 GitHub 仓库，零噪音获取发版与复盘更新。",
       blog_faq_h2: "技术专栏架构常见问答",
@@ -1197,7 +1197,7 @@
       pnb3_h1: "Nano Banana 3 开发者与 Flow 实战指南",
       pnb3_open_wb: "打开交互工作台 →",
       pnb3_callout:
-        '<strong>配套工具：</strong>想立即生成 <code>gemini-nano-banana-3</code> Python/Node/cURL 代码、测算 1K–8K Batch 预算或在线测试分层 SVG 开关？直接打开零后端 <a href="../nano-banana-3.html">Nano Banana 3 开发者工作台</a>。',
+        '<strong>配套工具：</strong>想立即生成 <code>gemini-nano-banana-3</code> Python/Node/cURL 代码、测算 1K–8K Batch 预算或在线测试分层 SVG 开关？直接打开零后端 <a href="/nano-banana-3">Nano Banana 3 开发者工作台</a>。',
       pnb3_h2_what: "Nano Banana 3 相比 2.1 到底升级了什么？",
       pnb3_p1:
         "Google 于 2026 年 12 月 8 日正式发布 <strong>Nano Banana 3</strong>（<code>gemini-nano-banana-3</code>），将 AI 图像模型从单层位图生成推进到了可分图层、可二次编辑的生产工作流；因此，无论营销自动化、UI 图标管线还是中英双语海报制作，都不再需要因为改一个字而整图重抽。具体而言，<dfn>svg_layering</dfn> 是指输出符合 W3C 标准的分组矢量 SVG，内含实时可编辑文本节点且阴影与倒影可动态自适应。与 Nano Banana 2.1 及传统扩散模型把光影、主体和文字压死在一张不透明像素图上不同，Nano Banana 3 原生支持将画面拆解为 3 至 6 层全画幅 RGBA PNG 图层并自动补全遮挡背景，还能直出透明底抠图。此外，1K 与 2K 档位单价保持平稳（标准 $0.0336 与 $0.0504，Batch API 直降 50%），新增 8K（8192 × 8192px）超分输出（标准 $0.3402 / Batch $0.1701），全量产物内置 SynthID 与 C2PA 溯源凭证，配套开源插件亦经过跨厂商独立代码审查并公开 GitHub Star 记录。但需要客观指出一项核心局限：<code>gemini-nano-banana-3</code> 在 AI Studio 与 Vertex AI 中不设免费 API 档位，团队应将零成本探索（Gemini App 或 Google Flow 每日 50 积分）与付费批处理严格分层。",
@@ -1212,13 +1212,13 @@
       pnb3_quote:
         "“将密码学溯源凭证（C2PA）与结构化分层 SVG、原生透明通道结合，正在弥合快速 AI 生成与可审计商业交付之间的鸿沟。”",
       pnb3_quote_cite:
-        '溯源理念参考 <cite><a href="https://c2pa.org/" target="_blank" rel="noopener noreferrer">C2PA 技术规范</a></cite> 与 <a href="../about.html">L.D. Studio 开源实验室</a>',
+        '溯源理念参考 <cite><a href="https://c2pa.org/" target="_blank" rel="noopener noreferrer">C2PA 技术规范</a></cite> 与 <a href="/about">L.D. Studio 开源实验室</a>',
       pnb3_h2_steps: "3. 三步升级检查清单",
       pnb3_s1: "将 SDK 与 MCP 模型配置升级为 gemini-nano-banana-3（如在 magpie-gemini-media-tools 中配置 imageModel）。",
-      pnb3_s2: "在 /nano-banana-3.html 计算器中测算月度用量，把大批量生产路由至 5 折 Batch API，创意探索留在 Google Flow 每日 50 免费积分。",
+      pnb3_s2: "在 /nano-banana-3 计算器中测算月度用量，把大批量生产路由至 5 折 Batch API，创意探索留在 Google Flow 每日 50 免费积分。",
       pnb3_s3: "在前端展示任何模型生成的 SVG 前，务必经由 DOMParser 清洗脚本与内联样式，确保严格 CSP（style-src 'self'）不被破坏。",
       pnb3_cta_box:
-        '<strong>下一步推荐：</strong>立即试用免费的 <a href="../nano-banana-3.html">Nano Banana 3 交互工作台</a>、在 GitHub 安装 <a href="https://github.com/qq136692547-cmyk/antigravity-flow" target="_blank" rel="noopener noreferrer">antigravity-flow v0.3.4</a>，或前往 <a href="https://skillpay.alipay.com/public/ldstudio" target="_blank" rel="noopener noreferrer">支付宝 SkillPay 官方货架</a> 获取 3 款适配 Nano Banana 3 的中文封面与分镜提示词技能。',
+        '<strong>下一步推荐：</strong>立即试用免费的 <a href="/nano-banana-3">Nano Banana 3 交互工作台</a>、在 GitHub 安装 <a href="https://github.com/qq136692547-cmyk/antigravity-flow" target="_blank" rel="noopener noreferrer">antigravity-flow v0.3.4</a>，或前往 <a href="https://skillpay.alipay.com/public/ldstudio" target="_blank" rel="noopener noreferrer">支付宝 SkillPay 官方货架</a> 获取 3 款适配 Nano Banana 3 的中文封面与分镜提示词技能。',
       pnb3_faq_h2: "常见技术问答",
       pgeo_tag: "实证基准复盘 · 11 维度 · 28 个 AI 爬虫",
       pgeo_h1: "GeoScore 从 53 到 100 分：零依赖静态主页全栈优化复盘",
@@ -1250,7 +1250,7 @@
       pgeo_quote:
         "“把 AI 发现文件（robots.txt、llms.txt、JSON-LD 与 FAQ JSON）当成受单元测试保护的构建契约，而不是一次性 SEO 清单，回归率才能归零。”",
       pgeo_quote_cite:
-        '方法论经 <cite><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore 开源审计引擎</a></cite> 与 <a href="../about.html">L.D. Studio</a> 实测验证',
+        '方法论经 <cite><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore 开源审计引擎</a></cite> 与 <a href="/about">L.D. Studio</a> 实测验证',
       pgeo_h2_steps: "静态站三步 GEO 满分蓝图",
       pgeo_s1:
         '先用 <code>npx geoscore https://your-domain/</code> 或 <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">geoscore.help</a> 扫描线上基线，锁定 11 个维度的真实失分点。',
@@ -1386,7 +1386,7 @@
       pc2l_tag: "实证基准矩阵 · 12 个开源仓库 · 331/331 单元测试",
       pc2l_h1: "云端到本地 AI 编程工作流：2026 工程实测基准",
       pc2l_callout:
-        '<strong>工作流入口：</strong>在 <a href="../index.html">开源导航首页</a> 检索全部 12 个开源仓库，前往 <a href="../nano-banana-3.html">Nano Banana 3 交互工作台</a> 测试前端分层 SVG，或在 <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> 实时检测 AI 收录可见度。',
+        '<strong>工作流入口：</strong>在 <a href="/">开源导航首页</a> 检索全部 12 个开源仓库，前往 <a href="/nano-banana-3">Nano Banana 3 交互工作台</a> 测试前端分层 SVG，或在 <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> 实时检测 AI 收录可见度。',
       pc2l_h2_why: "为什么要将 1M Token 云端推理与本地执行拆层协作？",
       pc2l_p1:
         '<dfn>云端到本地 AI 编程工作流</dfn>是指按任务边界进行清晰分层：将 4,000 至 1,000,000 Token 的高上下文综合分析放入隔离的云端会话，而源码落盘、单元测试与私有数据严格留在本地硬件执行；因此，独立开发者与小型工程团队既能彻底避免本地 IDE 配额过快耗尽，又能守住可确定性复现的本地验证闭环。例如，直接在本地 IDE 中反复执行全仓架构审查或多文件 Diff 终审会迅速烧光桌面速率额度，而通过 <code>antigravity-aistudio</code> v0.2.3（283/283 项测试全通，Apache 2.0）路由此类重度上下文任务可实现 0% 本地 IDE 配额消耗，同时强制草稿保护/会话隔离与本地 Diff 压缩。此外，将云端视觉生产工具 <code>antigravity-flow</code> v0.3.4（48/48 项测试全通，旗舰合计 331/331 项全通，单次 60 积分硬顶，且支持 Nano Banana 3 分层 SVG，1K 标准 $0.0336 / Batch $0.0168）与 <code>QuickNote</code>（Rust + Tauri SQLite 本地库）、<code>bookmark-health-master</code> v2.2.0（Chrome MV3）及 <code>geo-score</code> v1.9（11 维度 85 项检测、静态主页 100/100 实测）组合后，全栈运行时追踪埋点始终为 0%。同时，核心模块均经过独立跨厂商代码审查、公开 GitHub Star 追踪，并配备确定性 SHA-256 CSP 与 86.1 KB 自托管字体。需要客观说明的操作权衡与局限在于：依赖浏览器媒介的云端卸载受上游网页 UI 稳定度与风控人工核验门禁约束，因此所有关键构建与测试仍必须保证 100% 离线可运行。',
@@ -1401,7 +1401,7 @@
       pc2l_r1_c4: "0% 本地 IDE 配额消耗 · Apache 2.0",
       pc2l_r2_c1: "<strong>云端视觉与分层 SVG</strong>",
       pc2l_r2_c2:
-        '<a href="https://github.com/qq136692547-cmyk/antigravity-flow" target="_blank" rel="noopener noreferrer">antigravity-flow v0.3.4</a> + <a href="../nano-banana-3.html">NB3 工作台</a>',
+        '<a href="https://github.com/qq136692547-cmyk/antigravity-flow" target="_blank" rel="noopener noreferrer">antigravity-flow v0.3.4</a> + <a href="/nano-banana-3">NB3 工作台</a>',
       pc2l_r2_c3: "48/48 测试全通 · 1K Batch $0.0168",
       pc2l_r2_c4: "防穿透 60 积分硬顶 · DOMParser SVG 清洗",
       pc2l_r3_c1: "<strong>本地优先执行层</strong>",
@@ -1424,14 +1424,14 @@
       pc2l_quote:
         "“将不可逆的文件写入、本地密钥与自动化测试严格留在本地；仅把无状态长上下文分析放置在防穿透安全边界之外执行。”",
       pc2l_quote_cite:
-        '最小权限工程原则对齐 <cite><a href="https://csrc.nist.gov/" target="_blank" rel="noopener noreferrer">NIST CSRC 安全指南</a></cite> 与 <a href="../about.html">L.D. Studio 开源实验室</a>',
+        '最小权限工程原则对齐 <cite><a href="https://csrc.nist.gov/" target="_blank" rel="noopener noreferrer">NIST CSRC 安全指南</a></cite> 与 <a href="/about">L.D. Studio 开源实验室</a>',
       pc2l_h2_steps: "三阶段云端到本地实施蓝图",
       pc2l_s1:
         '安装 <code>antigravity-aistudio</code> v0.2.3，启用 <code>check-session</code> 与 <code>compact</code>，将超 4,000 Token 的跨文件审查卸载至纯 Gemini 4（Thinking High+）。',
       pc2l_s2:
         '将所有源码改动、Git 提交、单元测试、本地 SQLite 便签（<a href="https://anan.lat/" target="_blank" rel="noopener noreferrer">QuickNote</a>）与浏览器死链巡检（<a href="https://bhm.geoscore.help/" target="_blank" rel="noopener noreferrer">BHM v2.2.0</a>）严格留在本地设备。',
       pc2l_s3:
-        '使用 <code>antigravity-flow</code> v0.3.4 与 <a href="../nano-banana-3.html">/nano-banana-3.html</a> 守护视觉资产生产，并在发布前通过 <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> 与自动化契约测试全量门禁校验。',
+        '使用 <code>antigravity-flow</code> v0.3.4 与 <a href="/nano-banana-3">/nano-banana-3</a> 守护视觉资产生产，并在发布前通过 <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> 与自动化契约测试全量门禁校验。',
       pc2l_fq1: "什么情况下 AI 编程任务应该放在云端，什么情况下必须留在本地？",
       pc2l_fa1:
         "多模块架构审查、4,000 至 1,000,000 Token 长上下文综合分析与多模态规范研读适合卸载至云端 Gemini 4 会话；50 行以内代码改写、Git 操作、单元测试与私有笔记则必须严格留在本地。",
