@@ -2,10 +2,10 @@
   "$schema": "https://geoscore.help/ai/schema/summary.v1.json",
   "version": "1.2.0",
   "site": {
-    "name": "qq136692547-cmyk Open-Source Hub",
+    "name": "L.D. Studio Open-Source Hub",
     "url": "https://dengli.cyou/",
     "tagline": "Pragmatic AI plugins, local-first developer tools, AI Search (GEO) auditing, and commerce utilities.",
-    "description": "Official open-source engineering hub by qq136692547-cmyk featuring 12 source-available projects with zero runtime dependencies, zero tracking telemetry, and production-tested workflows including antigravity-aistudio v0.2.3, antigravity-flow v0.3.4 (Nano Banana 3), and geo-score v1.9, plus a Nano Banana 3 Workbench and Engineering Blog.",
+    "description": "Official open-source engineering hub by L.D. Studio (GitHub: qq136692547-cmyk) featuring 12 source-available projects with zero runtime dependencies, zero tracking telemetry, and production-tested workflows including antigravity-aistudio v0.2.3, antigravity-flow v0.3.4 (Nano Banana 3), and geo-score v1.9, plus a Nano Banana 3 Workbench and Engineering Blog.",
     "category": "Open-Source Developer Hub / AI Workflow Engineering",
     "audience": "Software engineers, AI workflow architects, technical founders, GEO/SEO practitioners, and online commerce operators",
     "language": "en",
@@ -13,7 +13,8 @@
     "license": "MIT / Apache-2.0 (code) / CC BY-SA 4.0 (documentation)"
   },
   "publisher": {
-    "name": "qq136692547-cmyk",
+    "name": "L.D. Studio",
+    "alternateName": "qq136692547-cmyk",
     "type": "Organization",
     "url": "https://dengli.cyou/",
     "about_url": "https://dengli.cyou/about",
@@ -170,7 +171,7 @@
   "key_pages": [
     {
       "priority": 1.0,
-      "title": "qq136692547-cmyk Open-Source Hub",
+      "title": "L.D. Studio Open-Source Hub",
       "url": "https://dengli.cyou/"
     },
     {

@@ -9,28 +9,28 @@
 
   const I18N = {
     en: {
-      page_title_home: "qq136692547-cmyk | Open-Source Hub & Antigravity AI Studio",
+      page_title_home: "L.D. Studio | Open-Source Hub & Antigravity AI Studio",
       meta_desc_home:
-        "Official hub for qq136692547-cmyk: 12 open-source projects across Antigravity AI plugins, local-first tools, GeoScore, plus 6 commercial SkillPay skills.",
-      page_title_about: "About & Author Profile | qq136692547-cmyk Open-Source Hub",
+        "Official hub for L.D. Studio: 12 open-source projects across Antigravity AI plugins, local-first tools, GeoScore, plus 6 commercial SkillPay skills.",
+      page_title_about: "About & Author Profile | L.D. Studio Open-Source Hub",
       meta_desc_about:
-        "About qq136692547-cmyk Open-Source Lab: maintainer credentials, engineering principles, test verification standards, and public GitHub contact channels.",
-      page_title_privacy: "Privacy Policy | qq136692547-cmyk Open-Source Hub",
+        "About L.D. Studio Open-Source Lab: maintainer credentials, engineering principles, test verification standards, and public GitHub contact channels.",
+      page_title_privacy: "Privacy Policy | L.D. Studio Open-Source Hub",
       meta_desc_privacy:
         "Privacy Policy for dengli.cyou (L.D. Studio): zero third-party analytics, local-only theme/language preferences, and read-only GitHub star caching.",
-      page_title_terms: "Terms of Use | qq136692547-cmyk Open-Source Hub",
+      page_title_terms: "Terms of Use | L.D. Studio Open-Source Hub",
       meta_desc_terms:
         "Terms of Use for dengli.cyou (L.D. Studio): open-source MIT/Apache 2.0 scope, commercial SkillPay licensing, crawl rate limits, and vendor disclaimers.",
-      page_title_nb3: "Nano Banana 3 SVG & Cost Workbench | qq136692547-cmyk",
+      page_title_nb3: "Nano Banana 3 SVG & Cost Workbench | L.D. Studio",
       meta_desc_nb3:
         "Free zero-backend Nano Banana 3 workbench: layered SVG & 3-6 layer split prompt builder, 1K-8K Gemini API token calculator, and live SVG layer editor.",
-      page_title_blog: "Engineering Blog & Technical Benchmarks | qq136692547-cmyk",
+      page_title_blog: "Engineering Blog & Technical Benchmarks | L.D. Studio",
       meta_desc_blog:
-        "Engineering blog by qq136692547-cmyk: practical Nano Banana 3 layered SVG guides, Google Flow fail-closed automation, and GeoScore 100/100 case studies.",
-      page_title_post_nb3: "Nano Banana 3 Developer & Flow Guide | qq136692547-cmyk",
+        "Engineering blog by L.D. Studio: practical Nano Banana 3 layered SVG guides, Google Flow fail-closed automation, and GeoScore 100/100 case studies.",
+      page_title_post_nb3: "Nano Banana 3 Developer & Flow Guide | L.D. Studio",
       meta_desc_post_nb3:
         "Hands-on Nano Banana 3 guide: gemini-nano-banana-3 layered SVGs, 3-6 PNG layer decomposition, 1K-8K token pricing, and Google Flow credit guards.",
-      page_title_post_geo: "GeoScore 53 to 100 Hub Case Study | qq136692547-cmyk",
+      page_title_post_geo: "GeoScore 53 to 100 Hub Case Study | L.D. Studio",
       meta_desc_post_geo:
         "Empirical GeoScore 53 to 100 case study: 28 AI crawler rules, llms.txt indexing, top-level JSON-LD entities, and zero-dependency static hub CSP.",
       page_title_post_c2l: "Cloud-to-Local AI Coding Workflow Benchmarks | L.D. Studio",
@@ -40,7 +40,7 @@
       lang_toggle_aria: "切换为中文",
       skip_link: "Skip to projects",
       skip_to_content: "Skip to main content",
-      brand_aria: "qq136692547-cmyk Open-Source Hub home",
+      brand_aria: "L.D. Studio Open-Source Hub home",
       brand_subtitle: "Open-Source Engineering Workbench",
       nav_aria: "Primary navigation",
       nav_projects: "Projects (12)",
@@ -207,7 +207,7 @@
       cmp_r4_tests: "v2.2.0 · Chrome Web Store",
       cmp_r4_quota: "100% local-first custody; folder protection & atomic rollback",
       cs_title: "GEO Benchmark Case Study: Static Hub Optimization",
-      byline_author: "By qq136692547-cmyk",
+      byline_author: "By L.D. Studio",
       byline_published: "Published April 10, 2026",
       byline_updated: 'Last updated <time datetime="2026-12-16">December 16, 2026</time>',
       byline_proof: "Verified via GeoScore 100/100 audit, Chrome Web Store & 331/331 flagship unit tests",
@@ -216,7 +216,7 @@
       cs_quote:
         '“GEO means structuring public documentation with explicit AI crawler access, a curated llms.txt index, standalone JSON-LD entity schemas, and verifiable E-E-A-T trust pages so retrieval engines can cite primary engineering facts accurately.”',
       cs_quote_cite:
-        'Principle summarized from <cite><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore GEO Audit Methodology</a></cite> &amp; <a href="about.html">About qq136692547-cmyk</a>',
+        'Principle summarized from <cite><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore GEO Audit Methodology</a></cite> &amp; <a href="about.html">About L.D. Studio</a>',
       qs_title: "3-Step Quickstart for Antigravity & GEO Verification",
       qs_step1_badge: "Step 1",
       qs_step1_title: "Install Flagship Plugins",
@@ -232,9 +232,9 @@
         "Verify <code>robots.txt</code>, <code>/llms.txt</code>, JSON-LD blocks, and discovery endpoints with <code>geo-score</code> CLI or web scanner.",
       faq_title: "Frequently Asked Questions",
       faq_toggle: "View technical answer",
-      faq_q1: "What is qq136692547-cmyk Open-Source Hub?",
+      faq_q1: "What is L.D. Studio Open-Source Hub?",
       faq_a1:
-        "qq136692547-cmyk Open-Source Hub is the canonical static portfolio and technical documentation index for 12 source-available projects maintained by qq136692547-cmyk across four domains (plus L.D. Studio's 6 commercial SkillPay skills). The hub itself runs with zero runtime dependencies and zero tracking telemetry.",
+        "L.D. Studio Open-Source Hub is the canonical static portfolio and technical documentation index for 12 source-available projects maintained by L.D. Studio (GitHub: qq136692547-cmyk) across four domains, alongside 6 commercial SkillPay Agent Skills. The hub itself runs with zero runtime dependencies and zero tracking telemetry.",
       faq_q2: "How does antigravity-aistudio preserve local IDE quota?",
       faq_a2:
         "antigravity-aistudio v0.2.3 routes heavy long-context reasoning (4,000 to 1,000,000 tokens), prompt tuning, and independent diff audits to Google AI Studio via Antigravity's built-in browser subagent using Pure Gemini 4 models (Hydrogen, Argon, Neon, Carbon) with Thinking level set to High or above, pre-fill draft/session isolation (check-session), local diff/log compaction (compact), and opt-in gemini.google.com prepare-only fallback (check-fallback). Local file edits, git commands, and test execution stay on the local workstation.",
@@ -279,15 +279,15 @@
       copy_addr_btn: "Copy Address",
       copy_addr_aria: "Copy USDT BNB Smart Chain wallet address",
       footer_bottom:
-        "&copy; 2026 qq136692547-cmyk. Built with zero dependencies, native CSS <code>light-dark()</code>, subgrid, and container queries.",
+        "&copy; 2026 L.D. Studio. Built with zero dependencies, native CSS <code>light-dark()</code>, subgrid, and container queries.",
       copy_copied: "Copied",
       copy_failed: "Copy failed",
       usdt_copied_status: "USDT (BEP-20) address copied to clipboard.",
       results_status: (visible, total) => `Showing ${visible} of ${total} open-source projects.`,
       about_eyebrow: "Maintainer & Trust Profile",
-      about_title: "About qq136692547-cmyk Open-Source Lab",
+      about_title: "About L.D. Studio Open-Source Lab",
       about_intro:
-        "qq136692547-cmyk Open-Source Lab is an independent engineering initiative focused on pragmatic AI workflow plugins, local-first desktop and browser utilities, Generative Engine Optimization (GEO) tooling, and transparent e-commerce calculators. All 12 cataloged projects are published as source-available repositories on GitHub alongside 6 commercial Agent Skills on Alipay SkillPay.",
+        "L.D. Studio Open-Source Lab is an independent engineering initiative focused on pragmatic AI workflow plugins, local-first desktop and browser utilities, Generative Engine Optimization (GEO) tooling, and transparent e-commerce calculators. All 12 cataloged projects are published as source-available repositories on GitHub alongside 6 commercial Agent Skills on Alipay SkillPay.",
       about_h2_principles: "Engineering & Verification Principles",
       about_li_1:
         "Fail-closed safety boundaries: flagship plugins (antigravity-aistudio v0.2.3 under Apache 2.0 with 283/283 passing tests, and antigravity-flow v0.3.4 with 48/48 passing tests) enforce strict zero-retry gates, composer draft/session isolation, and explicit credit ceilings before executing remote actions.",
@@ -298,7 +298,7 @@
       about_h2_contact: "Public Contact & Verification Channels",
       about_contact_p:
         "For technical questions, security disclosures, or repository feedback, open an issue or review commit history through the verified public channels below:",
-      about_link_gh: "GitHub Profile & Repositories (github.com/qq136692547-cmyk)",
+      about_link_gh: "L.D. Studio GitHub Profile (github.com/qq136692547-cmyk)",
       about_link_issues: "antigravity-aistudio Issue Tracker",
       about_link_geoscore: "GeoScore Live Scanner (geoscore.help)",
       about_link_skillpay: "L.D. Studio Commercial Storefront (Alipay SkillPay)",
@@ -498,7 +498,7 @@
       pnb3_quote:
         "“Embedding cryptographic Content Credentials (C2PA) alongside layer-structured SVG and alpha outputs bridges the gap between rapid AI generation and auditable commercial publishing.”",
       pnb3_quote_cite:
-        'Provenance principle aligned with <cite><a href="https://c2pa.org/" target="_blank" rel="noopener noreferrer">C2PA Technical Specification</a></cite> &amp; <a href="../about.html">qq136692547-cmyk Open-Source Lab</a>',
+        'Provenance principle aligned with <cite><a href="https://c2pa.org/" target="_blank" rel="noopener noreferrer">C2PA Technical Specification</a></cite> &amp; <a href="../about.html">L.D. Studio Open-Source Lab</a>',
       pnb3_h2_steps: "3. Three-Step Migration Checklist",
       pnb3_s1:
         "Update SDK and MCP model strings to gemini-nano-banana-3 (or set imageModel in magpie-gemini-media-tools).",
@@ -539,7 +539,7 @@
       pgeo_quote:
         "“Treat AI discovery files (robots.txt, llms.txt, JSON-LD, and FAQ JSON) as tested build contracts rather than one-off SEO checklists, and regressions drop to zero.”",
       pgeo_quote_cite:
-        'Methodology verified with <cite><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore Open-Source Audit Engine</a></cite> &amp; <a href="../about.html">qq136692547-cmyk</a>',
+        'Methodology verified with <cite><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore Open-Source Audit Engine</a></cite> &amp; <a href="../about.html">L.D. Studio</a>',
       pgeo_h2_steps: "Three-Step Static GEO Blueprint",
       pgeo_s1:
         'Audit your live domain with <code>npx geoscore https://your-domain/</code> or <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">geoscore.help</a> to capture baseline failures across all 11 dimensions.',
@@ -568,7 +568,7 @@
       ref_link_nb3_wb: "Nano Banana 3 Developer Workbench",
       ref_link_nb3_guide: "Nano Banana 3 Developer & Flow Guide",
       ref_link_geo_post: "GeoScore 53 → 100 Static Hub Case Study",
-      ref_link_gh_profile: "qq136692547-cmyk GitHub Profile",
+      ref_link_gh_profile: "L.D. Studio GitHub Profile",
       pgeo_r1_c1: "<strong>AI Crawlability</strong>",
       pgeo_r1_c2: "Wildcard only",
       pgeo_r1_c3: "100% (18 intl + 10 CN · 9/9 CN)",
@@ -713,7 +713,7 @@
       pc2l_quote:
         "“Keep irreversible file mutations, credentials, and automated verification strictly local; delegate only stateless long-context analysis behind explicit fail-closed boundaries.”",
       pc2l_quote_cite:
-        'Least-privilege engineering principle aligned with <cite><a href="https://csrc.nist.gov/" target="_blank" rel="noopener noreferrer">NIST CSRC Security Guidance</a></cite> &amp; <a href="../about.html">qq136692547-cmyk Open-Source Lab</a>',
+        'Least-privilege engineering principle aligned with <cite><a href="https://csrc.nist.gov/" target="_blank" rel="noopener noreferrer">NIST CSRC Security Guidance</a></cite> &amp; <a href="../about.html">L.D. Studio Open-Source Lab</a>',
       pc2l_h2_steps: "Three-Stage Cloud-to-Local Implementation Blueprint",
       pc2l_s1:
         'Install <code>antigravity-aistudio</code> v0.2.3 and route multi-file reviews (&gt;4,000 tokens) to Pure Gemini 4 (Thinking High+) with <code>check-session</code> and <code>compact</code> enabled.',
@@ -732,28 +732,28 @@
         "Yes. The 12 GitHub repositories handle open-source coding offload, local utilities, and GEO scanning, while L.D. Studio's 6 commercial Alipay SkillPay skills add turnkey WeChat formatting, Xiaohongshu/WeChat visual storyboarding, and Chinese editorial quality gates.",
     },
     zh: {
-      page_title_home: "qq136692547-cmyk | 开源工程工作台 & Antigravity AI Studio",
+      page_title_home: "L.D. Studio | 开源工程工作台 & Antigravity AI Studio",
       meta_desc_home:
-        "qq136692547-cmyk 官方开源导航：涵盖 Antigravity AI 插件、本地优先工具、GeoScore 诊断等 12 个开源项目，及 6 款支付宝 SkillPay 商业技能。",
-      page_title_about: "关于与作者资质 | qq136692547-cmyk 开源实验室",
+        "L.D. Studio 官方开源导航：涵盖 Antigravity AI 插件、本地优先工具、GeoScore 诊断等 12 个开源项目，及 6 款支付宝 SkillPay 商业技能。",
+      page_title_about: "关于与作者资质 | L.D. Studio 开源实验室",
       meta_desc_about:
-        "关于 qq136692547-cmyk 开源实验室：维护者工程原则、测试验证标准、L.D. Studio 商业货架与公开 GitHub 联系渠道。",
-      page_title_privacy: "隐私政策 | qq136692547-cmyk 开源实验室",
+        "关于 L.D. Studio 开源实验室：维护者工程原则、测试验证标准、SkillPay 商业货架与公开 GitHub 联系渠道。",
+      page_title_privacy: "隐私政策 | L.D. Studio 开源实验室",
       meta_desc_privacy:
         "dengli.cyou（L.D. Studio）隐私政策：零第三方追踪埋点、纯本地主题/语言偏好存储与只读 GitHub Star 同步说明。",
-      page_title_terms: "使用条款 | qq136692547-cmyk 开源实验室",
+      page_title_terms: "使用条款 | L.D. Studio 开源实验室",
       meta_desc_terms:
         "dengli.cyou（L.D. Studio）使用条款：MIT/Apache 2.0 开源许可范围、SkillPay 商业授权说明、爬虫速率限制与商标声明。",
-      page_title_nb3: "Nano Banana 3 开发者工作台：分层 SVG、图层拆解与 API 成本计算器 | qq136692547-cmyk",
+      page_title_nb3: "Nano Banana 3 开发者工作台：分层 SVG、图层拆解与 API 成本计算器 | L.D. Studio",
       meta_desc_nb3:
         "零后端纯前端 Nano Banana 3 工作台：支持分层 SVG 与 3-6 层拆解 Prompt/代码生成、1K-8K Token 成本精算与本地安全 SVG 编辑器。",
-      page_title_blog: "技术实战专栏与基准案例 | qq136692547-cmyk",
+      page_title_blog: "技术实战专栏与基准案例 | L.D. Studio",
       meta_desc_blog:
-        "qq136692547-cmyk 个人技术博客专栏：涵盖 Nano Banana 3 分层 SVG 实战指南、Google Flow 自动化与 GeoScore 100/100 静态站复盘。",
-      page_title_post_nb3: "Nano Banana 3 开发者与创作者实战指南：分层 SVG、图层拆解与成本精算 | qq136692547-cmyk",
+        "L.D. Studio 技术博客专栏：涵盖 Nano Banana 3 分层 SVG 实战指南、Google Flow 自动化与 GeoScore 100/100 静态站复盘。",
+      page_title_post_nb3: "Nano Banana 3 开发者与创作者实战指南：分层 SVG、图层拆解与成本精算 | L.D. Studio",
       meta_desc_post_nb3:
         "Nano Banana 3 实战教程：详解 gemini-nano-banana-3 可编辑分层 SVG、3-6 层 PNG 拆解、1K-8K Token 计费与 Google Flow 积分护盾。",
-      page_title_post_geo: "GeoScore 从 53 到 100 分实战复盘：零依赖静态主页全栈优化 | qq136692547-cmyk",
+      page_title_post_geo: "GeoScore 从 53 到 100 分实战复盘：零依赖静态主页全栈优化 | L.D. Studio",
       meta_desc_post_geo:
         "GeoScore 53 到 100 分实证复盘：28 条 AI 爬虫放行规则、llms.txt 索引、顶层 JSON-LD 实体与 SHA-256 CSP 安全架构。",
       page_title_post_c2l: "云端到本地 AI 编程工作流 2026 基准实测 | L.D. Studio",
@@ -763,7 +763,7 @@
       lang_toggle_aria: "Switch to English",
       skip_link: "跳过导航直达项目",
       skip_to_content: "跳过导航直达正文",
-      brand_aria: "qq136692547-cmyk 开源实验室首页",
+      brand_aria: "L.D. Studio 开源工作台首页",
       brand_subtitle: "开源工程工作台",
       nav_aria: "主导航",
       nav_projects: "开源项目 (12)",
@@ -930,7 +930,7 @@
       cmp_r4_tests: "v2.2.0 · Chrome 商店版",
       cmp_r4_quota: "100% 本地托管；目录保护与原子级回滚",
       cs_title: "GEO 基准实证案例：静态开源主页全栈优化",
-      byline_author: "作者：qq136692547-cmyk",
+      byline_author: "作者：L.D. Studio",
       byline_published: "发布于 2026 年 4 月 10 日",
       byline_updated: '最近更新 <time datetime="2026-12-16">2026-12-16</time>',
       byline_proof: "已通过 GeoScore 100/100 审计、Chrome 商店验证及 331/331 旗舰单元测试",
@@ -939,7 +939,7 @@
       cs_quote:
         "“GEO 的核心在于为公开技术文档提供清晰的 AI 爬虫放行策略、规范化的 llms.txt 索引、独立顶层 JSON-LD 实体以及可验证的 E-E-A-T 信任页面，从而让生成式检索系统准确引用一手工程事实。”",
       cs_quote_cite:
-        '方法论摘自 <cite><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore GEO 审计方法论</a></cite> 与 <a href="about.html">关于 qq136692547-cmyk</a>',
+        '方法论摘自 <cite><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore GEO 审计方法论</a></cite> 与 <a href="about.html">关于 L.D. Studio</a>',
       qs_title: "Antigravity 插件与 GEO 验收 3 步快速指南",
       qs_step1_badge: "第 1 步",
       qs_step1_title: "安装旗舰开源插件",
@@ -955,9 +955,9 @@
         "通过 <code>geo-score</code> CLI 或在线扫描器校验 <code>robots.txt</code>、<code>/llms.txt</code>、JSON-LD 块与发现端点。",
       faq_title: "常见问题与解答",
       faq_toggle: "展开查看技术解答",
-      faq_q1: "什么是 qq136692547-cmyk 开源导航官网？",
+      faq_q1: "什么是 L.D. Studio 开源导航官网？",
       faq_a1:
-        "qq136692547-cmyk 开源导航官网是作者维护的 12 个原创开源项目的权威静态索引与技术文档中心（同时展示 L.D. Studio 在支付宝 SkillPay 上架的 6 款商业 Agent Skill）。站点本身零运行时依赖、零追踪埋点。",
+        "L.D. Studio 开源导航官网是团队维护的 12 个原创开源项目（GitHub: qq136692547-cmyk）的权威静态索引与技术文档中心，同时展示在支付宝 SkillPay 上架的 6 款商业 Agent Skill。站点本身零运行时依赖、零追踪埋点。",
       faq_q2: "antigravity-aistudio 如何实现零消耗本地 IDE 配额？",
       faq_a2:
         "antigravity-aistudio v0.2.3 通过 Antigravity 内置浏览器子智能体，将 4,000 至 1,000,000 Token 的长上下文推理、Prompt 调优与独立 Diff 终审卸载至 Google AI Studio 纯 Gemini 4（Hydrogen、Argon、Neon、Carbon，强制 Thinking High+），同时内置草稿保护与跨会话隔离（check-session）、上传前本地 Diff/日志压缩（compact）与可选 gemini.google.com 仅备稿兜底通道（check-fallback），而本地文件改写、Git 操作与单元测试留在本地执行。",
@@ -1001,15 +1001,15 @@
       copy_addr_btn: "复制地址",
       copy_addr_aria: "复制 USDT (BNB Smart Chain) 收款地址",
       footer_bottom:
-        "&copy; 2026 qq136692547-cmyk。零运行时依赖构建，采用原生 CSS <code>light-dark()</code>、subgrid 与容器查询。",
+        "&copy; 2026 L.D. Studio。零运行时依赖构建，采用原生 CSS <code>light-dark()</code>、subgrid 与容器查询。",
       copy_copied: "已复制",
       copy_failed: "复制失败",
       usdt_copied_status: "USDT (BEP-20) 收款地址已复制到剪贴板。",
       results_status: (visible, total) => `当前显示 ${visible} / ${total} 个开源项目。`,
       about_eyebrow: "维护者与信任档案",
-      about_title: "关于 qq136692547-cmyk 开源实验室",
+      about_title: "关于 L.D. Studio 开源实验室",
       about_intro:
-        "qq136692547-cmyk 开源实验室专注于务实的 AI 工作流插件、本地优先桌面与浏览器效率工具、生成式引擎优化（GEO）诊断工具以及透明的跨境电商/金融计算器。收录的 12 个项目均在 GitHub 公开源码，同时在支付宝 SkillPay 运营 L.D. Studio（6 款商业技能）。",
+        "L.D. Studio 开源实验室专注于务实的 AI 工作流插件、本地优先桌面与浏览器效率工具、生成式引擎优化（GEO）诊断工具以及透明的跨境电商/金融计算器。收录的 12 个项目均在 GitHub 公开源码，同时在支付宝 SkillPay 上架 6 款原创商业 Agent Skill。",
       about_h2_principles: "工程原则与验证标准",
       about_li_1:
         "防穿透安全边界：旗舰插件（antigravity-aistudio v0.2.3 采用 Apache 2.0 且 283/283 项测试全通、antigravity-flow v0.3.4 含 48/48 项测试全通）在远程动作前强制执行零重试核验熔断、草稿/跨会话隔离与积分上限控制。",
@@ -1020,7 +1020,7 @@
       about_h2_contact: "公开联系与核验渠道",
       about_contact_p:
         "如需技术交流、安全反馈或提交功能建议，请通过以下经验证的公开渠道提交 Issue 或查阅提交记录：",
-      about_link_gh: "GitHub 个人主页与仓库（github.com/qq136692547-cmyk）",
+      about_link_gh: "L.D. Studio GitHub 开源主页（github.com/qq136692547-cmyk）",
       about_link_issues: "antigravity-aistudio Issue 反馈入口",
       about_link_geoscore: "GeoScore 在线扫描器（geoscore.help）",
       about_link_skillpay: "L.D. Studio 商业技能货架（支付宝 SkillPay）",
@@ -1212,7 +1212,7 @@
       pnb3_quote:
         "“将密码学溯源凭证（C2PA）与结构化分层 SVG、原生透明通道结合，正在弥合快速 AI 生成与可审计商业交付之间的鸿沟。”",
       pnb3_quote_cite:
-        '溯源理念参考 <cite><a href="https://c2pa.org/" target="_blank" rel="noopener noreferrer">C2PA 技术规范</a></cite> 与 <a href="../about.html">qq136692547-cmyk 开源实验室</a>',
+        '溯源理念参考 <cite><a href="https://c2pa.org/" target="_blank" rel="noopener noreferrer">C2PA 技术规范</a></cite> 与 <a href="../about.html">L.D. Studio 开源实验室</a>',
       pnb3_h2_steps: "3. 三步升级检查清单",
       pnb3_s1: "将 SDK 与 MCP 模型配置升级为 gemini-nano-banana-3（如在 magpie-gemini-media-tools 中配置 imageModel）。",
       pnb3_s2: "在 /nano-banana-3.html 计算器中测算月度用量，把大批量生产路由至 5 折 Batch API，创意探索留在 Google Flow 每日 50 免费积分。",
@@ -1250,7 +1250,7 @@
       pgeo_quote:
         "“把 AI 发现文件（robots.txt、llms.txt、JSON-LD 与 FAQ JSON）当成受单元测试保护的构建契约，而不是一次性 SEO 清单，回归率才能归零。”",
       pgeo_quote_cite:
-        '方法论经 <cite><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore 开源审计引擎</a></cite> 与 <a href="../about.html">qq136692547-cmyk</a> 实测验证',
+        '方法论经 <cite><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore 开源审计引擎</a></cite> 与 <a href="../about.html">L.D. Studio</a> 实测验证',
       pgeo_h2_steps: "静态站三步 GEO 满分蓝图",
       pgeo_s1:
         '先用 <code>npx geoscore https://your-domain/</code> 或 <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">geoscore.help</a> 扫描线上基线，锁定 11 个维度的真实失分点。',
@@ -1279,7 +1279,7 @@
       ref_link_nb3_wb: "Nano Banana 3 开发者交互工作台",
       ref_link_nb3_guide: "Nano Banana 3 开发者与 Flow 实战指南",
       ref_link_geo_post: "GeoScore 53 → 100 静态站全栈优化复盘",
-      ref_link_gh_profile: "qq136692547-cmyk GitHub 开源主页",
+      ref_link_gh_profile: "L.D. Studio GitHub 开源主页",
       pgeo_r1_c1: "<strong>AI 爬虫可抓取性</strong>",
       pgeo_r1_c2: "仅通配符放行",
       pgeo_r1_c3: "100%（18 国际 + 10 国内 · 9/9 国产满分）",
@@ -1424,7 +1424,7 @@
       pc2l_quote:
         "“将不可逆的文件写入、本地密钥与自动化测试严格留在本地；仅把无状态长上下文分析放置在防穿透安全边界之外执行。”",
       pc2l_quote_cite:
-        '最小权限工程原则对齐 <cite><a href="https://csrc.nist.gov/" target="_blank" rel="noopener noreferrer">NIST CSRC 安全指南</a></cite> 与 <a href="../about.html">qq136692547-cmyk 开源实验室</a>',
+        '最小权限工程原则对齐 <cite><a href="https://csrc.nist.gov/" target="_blank" rel="noopener noreferrer">NIST CSRC 安全指南</a></cite> 与 <a href="../about.html">L.D. Studio 开源实验室</a>',
       pc2l_h2_steps: "三阶段云端到本地实施蓝图",
       pc2l_s1:
         '安装 <code>antigravity-aistudio</code> v0.2.3，启用 <code>check-session</code> 与 <code>compact</code>，将超 4,000 Token 的跨文件审查卸载至纯 Gemini 4（Thinking High+）。',

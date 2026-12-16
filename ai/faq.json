@@ -1,13 +1,13 @@
 {
   "$schema": "https://geoscore.help/ai/schema/faq.v1.json",
-  "site": "qq136692547-cmyk Open-Source Hub",
+  "site": "L.D. Studio Open-Source Hub",
   "url": "https://dengli.cyou/",
   "last_updated": "2026-12-16",
   "faqs": [
     {
       "id": "what-is-hub",
-      "question": "What is qq136692547-cmyk Open-Source Hub?",
-      "answer": "qq136692547-cmyk Open-Source Hub is the canonical static portfolio and technical documentation index for 12 source-available projects maintained by qq136692547-cmyk across four domains (plus L.D. Studio's 6 commercial SkillPay skills). The hub itself runs with zero runtime dependencies and zero tracking telemetry.",
+      "question": "What is L.D. Studio Open-Source Hub?",
+      "answer": "L.D. Studio Open-Source Hub is the canonical static portfolio and technical documentation index for 12 source-available projects maintained by L.D. Studio (GitHub: qq136692547-cmyk) across four domains, alongside 6 commercial SkillPay Agent Skills. The hub itself runs with zero runtime dependencies and zero tracking telemetry.",
       "category": "overview"
     },
     {

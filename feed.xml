@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>qq136692547-cmyk Engineering Blog</title>
+    <title>L.D. Studio Engineering Blog</title>
     <link>https://dengli.cyou/blog/</link>
-    <description>Technical benchmarks, AI workflow engineering notes, Nano Banana 3 guides, and GeoScore 100/100 static web architecture case studies by qq136692547-cmyk.</description>
+    <description>Technical benchmarks, AI workflow engineering notes, Nano Banana 3 guides, and GeoScore 100/100 static web architecture case studies by L.D. Studio.</description>
     <language>en-us</language>
     <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://dengli.cyou/feed.xml" rel="self" type="application/rss+xml"/>

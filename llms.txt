@@ -1,6 +1,6 @@
-# qq136692547-cmyk Open-Source Hub
+# L.D. Studio Open-Source Hub
 
-> Independent open-source engineering lab and developer hub by qq136692547-cmyk at dengli.cyou, showcasing 12 source-available projects across Antigravity AI & Gemini plugins (antigravity-aistudio v0.2.3, antigravity-flow v0.3.4 with Nano Banana 3), local-first developer utilities, AI Search / GEO auditing (geo-score v1.9), a zero-backend Nano Banana 3 Workbench (/nano-banana-3), an Engineering Blog (/blog/), and the official Alipay SkillPay storefront (L.D. Studio｜AI Skill 工坊, 6 live commercial Agent Skills). Zero runtime dependencies and zero tracking telemetry.
+> Independent open-source engineering lab and developer hub by L.D. Studio (GitHub: qq136692547-cmyk) at dengli.cyou, showcasing 12 source-available projects across Antigravity AI & Gemini plugins (antigravity-aistudio v0.2.3, antigravity-flow v0.3.4 with Nano Banana 3), local-first developer utilities, AI Search / GEO auditing (geo-score v1.9), a zero-backend Nano Banana 3 Workbench (/nano-banana-3), an Engineering Blog (/blog/), and the official Alipay SkillPay storefront (L.D. Studio｜AI Skill 工坊, 6 live commercial Agent Skills). Zero runtime dependencies and zero tracking telemetry.
 
 ## Hub, Workbenches & Engineering Blog
 
