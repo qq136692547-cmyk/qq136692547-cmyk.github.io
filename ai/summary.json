@@ -19,7 +19,18 @@
     "url": "https://dengli.cyou/",
     "about_url": "https://dengli.cyou/about",
     "github": "https://github.com/qq136692547-cmyk",
-    "skillpay_storefront": "https://skillpay.alipay.com/public/ldstudio"
+    "skillpay_storefront": "https://skillpay.alipay.com/public/ldstudio",
+    "credentials": [
+      {
+        "name": "Gemini Certified University Student",
+        "issuer": "Google for Education",
+        "recipient": "Li Deng",
+        "identifier": "3c544a65-3035-4aa0-a959-865291af790f",
+        "issued_on": "2026-12-28",
+        "valid_through": "2029-12-28",
+        "verification_url": "https://edu.google.accredible.com/3c544a65-3035-4aa0-a959-865291af790f"
+      }
+    ]
   },
   "commercial_storefront": {
     "name": "L.D. Studio｜AI Skill 工坊",
@@ -219,7 +230,7 @@
     "policy": "1 request per 5 seconds (12 requests per minute)",
     "x_ratelimit_guidance": "Respect upstream GitHub API X-RateLimit headers; static JSON/Markdown endpoints require no auth"
   },
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-29",
   "endpoints": {
     "llms_txt": "https://dengli.cyou/llms.txt",
     "ai_txt": "https://dengli.cyou/.well-known/ai.txt",
