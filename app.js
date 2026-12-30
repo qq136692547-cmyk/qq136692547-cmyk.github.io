@@ -9,9 +9,9 @@
 
   const I18N = {
     en: {
-      page_title_home: "L.D. Studio | Open-Source Hub & Antigravity AI Studio",
+      page_title_home: "L.D. Studio | Independent Web Products, Apps & Open Tools",
       meta_desc_home:
-        "L.D. Studio hub: 15 open-source repos, 14 SkillPay skills, 9 live web tools, 6 HarmonyOS apps, 3 Chrome MV3 extensions, QuickNote v0.2.5, and 5 MVs.",
+        "L.D. Studio: 9 live web products, 6 HarmonyOS apps, QuickNote v0.2.5, 3 Chrome MV3 extensions, 15 open-source repos, 5 XHS tools, and 5 YouTube MVs.",
       page_title_about: "About & Author Profile | L.D. Studio Open-Source Hub",
       meta_desc_about:
         "About L.D. Studio Open-Source Lab: maintainer credentials, engineering principles, test verification standards, and public GitHub contact channels.",
@@ -41,12 +41,13 @@
         "The requested page could not be found on dengli.cyou. Browse L.D. Studio's 15 open-source repos, /apps directory, /works, or engineering blog.",
       lang_toggle_text: "中文",
       lang_toggle_aria: "切换为中文",
-      skip_link: "Skip to projects",
+      skip_link: "Skip to live sites",
       skip_to_content: "Skip to main content",
       brand_aria: "L.D. Studio Open-Source Hub home",
-      brand_subtitle: "Open-Source Engineering Workbench",
+      brand_subtitle: "Independent Software & Web Studio",
       nav_aria: "Primary navigation",
-      nav_projects: "Projects (15)",
+      nav_sites: "Sites (9)",
+      nav_projects: "Open Source",
       nav_apps: "Apps",
       nav_works: "Works",
       apps_crumb: "Apps & Platforms",
@@ -65,18 +66,115 @@
       nav_terms: "Terms",
       theme_to_dark: "Switch to dark theme",
       theme_to_light: "Switch to light theme",
-      hero_status_tag: "ZERO-TELEMETRY · PRODUCTION BENCHMARKED",
-      hero_title: "Pragmatic AI Plugins, Local-First Tools & Web Utilities",
+      hero_status_tag: "INDEPENDENT PRODUCT STUDIO · ZERO TELEMETRY",
+      hero_title: 'Independent <span class="hl-pill">Web Products</span>, Native Apps &amp; Open Tools.',
       hero_lead:
-        "15 source-available repositories, 14 commercial Agent Skills, 9 live web tools, 6 HarmonyOS apps, 3 Chrome extensions, and 5 YouTube MVs — zero runtime bloat or tracking.",
-      hero_stats_aria: "Portfolio summary",
+        "9 live web products, 6 HarmonyOS apps, QuickNote v0.2.5 desktop, 3 Chrome MV3 extensions, 1 WeChat mini-program, 5 XHS mini-tools, 15 open-source repos, and 5 YouTube MVs.",
+      hero_stats_aria: "Studio product summary",
+      stat_sites: "Live Web Sites",
+      stat_harmony: "HarmonyOS Apps",
       stat_repos: "Open-Source Repos",
       stat_skills: "SkillPay Live Skills",
       stat_tests: "Flagship Unit Tests",
-      stat_telemetry: "Runtime Telemetry",
-      hero_cta_primary: "Search 15 Projects ↓",
+      stat_telemetry: "Tracking Telemetry",
+      hero_cta_primary: "Explore 9 Live Sites ↓",
+      hero_cta_apps: "Apps & Platforms →",
+      hero_cta_works: "Research & MVs",
       hero_cta_skillpay: "L.D. Studio SkillPay (14)",
       hero_cta_secondary: "GitHub Profile →",
+      deck_aria: "Featured live web products preview deck",
+      deck_switch_aria: "Switch featured website preview",
+      deck_tab_geo: "GeoScore",
+      deck_tab_qn: "QuickNote",
+      deck_tab_ttc: "TTCalc",
+      deck_open_geo: "Open GeoScore live site",
+      deck_open_qn: "Open QuickNote live site",
+      deck_open_ttc: "Open TTCalc live site",
+      sites_eyebrow: "FLAGSHIP INDEPENDENT WEBSITES",
+      sites_title: "9 Live Web Products in Production",
+      sites_lead: "Every domain below returned HTTP 200 on December 30, 2026 with zero login walls required to inspect or test core calculators and docs.",
+      sites_all_cta: "Full Web & Privacy Table →",
+      sites_live_badge: "Live · 200",
+      sites_free_tag: "Free",
+      sites_visit: "Visit Live Site →",
+      sites_geo_tag: "AI Search · GEO",
+      sites_geo_price: "Free + Pro",
+      sites_geo_title: "GeoScore — AI Search & Citation Audit Platform",
+      sites_geo_desc: "11-dimension, 85-check Generative Engine Optimization scanner auditing AI crawlability, llms.txt, schema, and E-E-A-T. Ships with Chrome MV3 extension v1.9.1, npm CLI & MCP server v1.8.0, and a CC BY 4.0 Zenodo dataset.",
+      sites_geo_open: "Open geoscore.help →",
+      sites_geo_ext: "Chrome v1.9.1",
+      sites_geo_pkg: "npm / MCP v1.8.0",
+      sites_geo_m1_k: "Audit Checks",
+      sites_geo_m1_v: "11 / 85",
+      sites_geo_m2_k: "Chrome MV3",
+      sites_geo_m2_v: "v1.9.1",
+      sites_geo_m3_k: "npm & MCP",
+      sites_geo_m3_v: "v1.8.0",
+      sites_geo_alt: "GeoScore live web app showing 11-dimension AI search readiness audit results",
+      sites_qn_tag: "Windows Desktop",
+      sites_qn_price: "Free / $29 Pro",
+      sites_qn_title: "QuickNote — Offline AI Scratchpad",
+      sites_qn_desc: "Rust + Tauri v2 local-first encrypted SQLite vault. Latest GitHub release is v0.2.5 (note: anan.lat landing page currently displays v0.2.4).",
+      sites_qn_open: "Open anan.lat →",
+      sites_qn_rel: "GH v0.2.5",
+      sites_qn_alt: "QuickNote landing site showing offline Windows AI scratchpad and encrypted SQLite vault",
+      sites_bhm_tag: "Chrome MV3",
+      sites_bhm_price: "Free + Pro",
+      sites_bhm_title: "Bookmark Health Master",
+      sites_bhm_desc: "100% local-first dead-link auditor using Range-GET + Cloudflare DoH. Store ships v2.2.1 (landing page & Zenodo paper cite v2.2.0).",
+      sites_bhm_open: "Open Site →",
+      sites_bhm_ext: "CWS v2.2.1",
+      sites_bhm_alt: "Bookmark Health Master web page showing local dead-link verification sandbox",
+      sites_ttc_tag: "E-Commerce",
+      sites_ttc_title: "TTCalc",
+      sites_ttc_desc: "2026 TikTok Shop fee, FBT fulfillment, and ROAS calculators paired with Chrome extension v1.0.1 and an open MIT dataset.",
+      sites_ttc_ext: "CWS v1.0.1",
+      sites_ttc_alt: "TTCalc live TikTok Shop fee, FBT fulfillment, and margin calculator",
+      sites_akp_tag: "Market Analytics",
+      sites_akp_title: "AiKanPan",
+      sites_akp_desc: "AI-assisted A-share, HK, and US market daily review web workbench (distinct from the native HarmonyOS AiFuPan app).",
+      sites_akp_alt: "AiKanPan market analytics web workbench with index pulse cards and daily review panels",
+      sites_fba_tag: "Amazon FBA",
+      sites_fba_title: "FBATools",
+      sites_fba_desc: "Zero-signup Amazon FBA referral, fulfillment, storage, and FBA-vs-FBM profit comparison calculator suite.",
+      sites_fba_alt: "FBATools Amazon FBA fee and profit calculator web app",
+      sites_sen_tag: "Studio Ops",
+      sites_sen_price: "Free / $19 Pack",
+      sites_sen_title: "Footage Retention Sentinel",
+      sites_sen_desc: "Track raw-footage retention deadlines, renewal alerts, and client contract clauses (free 3-project tier + $19 clause pack).",
+      sites_sen_gen: "Generator",
+      sites_sen_alt: "Footage Retention Sentinel web app for video production raw-footage deadlines",
+      sites_dev_tag: "Dev Utilities",
+      sites_dev_title: "AnAn DevTools",
+      sites_dev_desc: "21 zero-login, client-side browser utilities for JSON, JWT, UUID, Base64, regex, and cryptographic hashing.",
+      sites_dev_alt: "AnAn DevTools browser-side developer utilities dashboard",
+      sites_nb3_tag: "Interactive Tool",
+      sites_nb3_title: "Nano Banana 3 Workbench",
+      sites_nb3_desc: "Zero-backend layered SVG builder, 3–6 layer split prompt engine, 1K–8K API cost calculator, and DOMParser inspector.",
+      sites_nb3_open: "Open Workbench →",
+      sites_nb3_alt: "Nano Banana 3 SVG layering prompt builder and API token cost calculator workbench",
+      plat_eyebrow: "NATIVE APPS & MINI-PROGRAMS",
+      plat_title: "Shipping Beyond the Browser",
+      plat_lead: "6 native HarmonyOS apps (7 AppGallery releases), Windows desktop, Chrome MV3 extensions, WeChat, and Xiaohongshu mini-tools.",
+      plat_all_cta: "Open /apps Directory (42) →",
+      plat_hm_badge: "Huawei AppGallery",
+      plat_hm_title: "6 On-Shelf HarmonyOS Apps (7 Store Releases)",
+      plat_hm_desc: "Verified releaseState = 0: AiFuPan, Pure2FA (13 markets), DongTaYa (Atomic Service v1.6.1 + App v1.0.0), ShouNaEr Inventory, Daka Self-Discipline, and CiYan Flashcards.",
+      plat_desk_t: "Desktop & Chrome MV3",
+      plat_desk_d: "QuickNote v0.2.5 (Windows x64) plus GeoScore v1.9.1, BHM v2.2.1 & TTCalc v1.0.1 extensions.",
+      plat_xhs_t: "Xiaohongshu Mini-Tools (6 Published)",
+      plat_xhs_d: "Bouquet dual pack (Free + ¥5.90 Pro), Coffee Lab, Retro Receipt, AI Citation Checkup & 6998 Crystal Quiz.",
+      plat_wx_t: "WeChat Mini-Program",
+      plat_wx_d: "Watermark ID Photo Compressor: v1.0.3 currently live (v1.0.6 approved, awaiting manual publish).",
+      works_prev_eyebrow: "OPEN DATA · PACKAGES · AI MUSIC",
+      works_prev_title: "Research DOIs, npm/MCP & Official YouTube MVs",
+      works_prev_desc: "geoscore & geoscore-mcp-server v1.8.0 (Official MCP Registry), 2 DataCite-indexed Zenodo DOIs (CC BY 4.0), 3 MIT dataset/prompt repos, plus 5 official MVs & 5 Shorts by TsubasaNeko Music.",
+      works_prev_cta: "Explore /works Directory →",
+      works_prev_alt1: "Snow Falls Half a Beat Late official AI music video thumbnail",
+      works_prev_alt2: "Evening Breeze Across the Coastline official AI music video thumbnail",
+      wb_strip_title: "WorkBuddy Open Platform (15 Published: 9 Skills + 6 Experts)",
+      wb_strip_note: "Outfit Flatlay & MoFei Type are cross-listed with Alipay SkillPay (cross-channel distribution, not duplicate software).",
+      wb_strip_cta: "View 15 WorkBuddy Assets →",
       gw_apps_kicker: "Live Software Directory",
       gw_apps_title: "Apps & Cross-Platform Releases →",
       gw_apps_meta: "9 Web · 6 HarmonyOS · 1 WeChat · 5 XHS · 15 WorkBuddy · 1 Desktop · 3 Chrome MV3",
@@ -818,9 +916,9 @@
         "Yes. The 12 GitHub repositories handle open-source coding offload, local utilities, and GEO scanning, while L.D. Studio's 6 commercial Alipay SkillPay skills add turnkey WeChat formatting, Xiaohongshu/WeChat visual storyboarding, and Chinese editorial quality gates.",
     },
     zh: {
-      page_title_home: "L.D. Studio | 开源工程工作台 & Antigravity AI Studio",
+      page_title_home: "L.D. Studio | 独立产品、全平台应用与开源工作室",
       meta_desc_home:
-        "L.D. Studio 官方导航：涵盖 15 个开源仓库、14 款支付宝 SkillPay 商业技能、9 个在线 Web 工具、6 款鸿蒙应用、3 款 Chrome 扩展与 5 首音乐 MV。",
+        "L.D. Studio 官方主页：9 个在线独立网站、6 款鸿蒙原生应用、QuickNote v0.2.5、3 款 Chrome 扩展、15 个开源仓库、5 款小红书小工具与 5 首音乐 MV。",
       page_title_about: "关于与作者资质 | L.D. Studio 开源实验室",
       meta_desc_about:
         "关于 L.D. Studio 开源实验室：维护者工程原则、测试验证标准、SkillPay 商业货架与公开 GitHub 联系渠道。",
@@ -850,12 +948,13 @@
         "您访问的页面在 dengli.cyou 上不存在。可返回首页浏览 15 个开源仓库、/apps 全平台应用目录、/works 作品与研究页或技术实战专栏。",
       lang_toggle_text: "EN",
       lang_toggle_aria: "Switch to English",
-      skip_link: "跳过导航直达项目",
+      skip_link: "跳过导航直达独立网站",
       skip_to_content: "跳过导航直达正文",
       brand_aria: "L.D. Studio 开源工作台首页",
-      brand_subtitle: "开源工程工作台",
+      brand_subtitle: "独立软件与产品工作室",
       nav_aria: "主导航",
-      nav_projects: "开源项目 (15)",
+      nav_sites: "独立站 (9)",
+      nav_projects: "开源",
       nav_apps: "应用",
       nav_works: "作品",
       apps_crumb: "应用与全平台",
@@ -874,18 +973,115 @@
       nav_terms: "条款",
       theme_to_dark: "切换为深色主题",
       theme_to_light: "切换为浅色主题",
-      hero_status_tag: "零遥测 · 生产级单元测试实证",
-      hero_title: "务实的 AI 插件、本地优先工具与 Web 效率套件",
+      hero_status_tag: "独立软件与产品工作室 · 零追踪埋点",
+      hero_title: '专注打造<span class="hl-pill">独立网站</span>、<span class="nowrap">原生应用</span>与开源工具。',
       hero_lead:
-        "精选 15 个源码公开仓库、14 款在售商业 Agent Skill、9 个在线 Web 工具、6 款鸿蒙应用、3 款 Chrome 扩展与 5 首 YouTube MV——零运行时冗余与埋点。",
-      hero_stats_aria: "开源项目核心指标",
+        "9 个正式在线独立网站、6 款鸿蒙原生应用、QuickNote v0.2.5 桌面端、3 款 Chrome 扩展、1 个微信小程序、5 款小红书小工具、15 个开源仓库与 5 首 YouTube MV。",
+      hero_stats_aria: "工作室核心产品指标",
+      stat_sites: "在线独立网站",
+      stat_harmony: "鸿蒙原生应用",
       stat_repos: "开源仓库",
       stat_skills: "SkillPay 在售技能",
       stat_tests: "旗舰单元测试通过",
       stat_telemetry: "运行时追踪埋点",
-      hero_cta_primary: "检索 15 个开源项目 ↓",
+      hero_cta_primary: "浏览 9 个独立网站 ↓",
+      hero_cta_apps: "全平台应用目录 →",
+      hero_cta_works: "研究与 MV",
       hero_cta_skillpay: "L.D. Studio 商业工坊 (14)",
       hero_cta_secondary: "GitHub 主页 →",
+      deck_aria: "精选独立网站实时预览叠卡",
+      deck_switch_aria: "切换预览独立网站",
+      deck_tab_geo: "GeoScore",
+      deck_tab_qn: "QuickNote",
+      deck_tab_ttc: "TTCalc",
+      deck_open_geo: "打开 GeoScore 官网",
+      deck_open_qn: "打开 QuickNote 官网",
+      deck_open_ttc: "打开 TTCalc 官网",
+      sites_eyebrow: "核心在线独立网站",
+      sites_title: "9 个正在运行的独立 Web 产品",
+      sites_lead: "全部 9 个域名于 2026-12-30 实测 HTTP 200 在线，核心计算器与文档无需注册即可直接访问体验。",
+      sites_all_cta: "完整站点与隐私表 →",
+      sites_live_badge: "在线 · 200",
+      sites_free_tag: "免费",
+      sites_visit: "访问独立站 →",
+      sites_geo_tag: "AI 搜索 · GEO",
+      sites_geo_price: "免费 + 专业版",
+      sites_geo_title: "GeoScore — AI 搜索与引文审计平台",
+      sites_geo_desc: "11 维度、85 项检测的生成式引擎优化体检平台，覆盖 AI 爬虫、llms.txt、Schema 与 E-E-A-T。配套 Chrome 扩展 v1.9.1、npm CLI / MCP v1.8.0 与 CC BY 4.0 数据集。",
+      sites_geo_open: "打开 geoscore.help →",
+      sites_geo_ext: "Chrome v1.9.1",
+      sites_geo_pkg: "npm / MCP v1.8.0",
+      sites_geo_m1_k: "维度 / 检测项",
+      sites_geo_m1_v: "11 / 85",
+      sites_geo_m2_k: "Chrome MV3",
+      sites_geo_m2_v: "v1.9.1",
+      sites_geo_m3_k: "npm / MCP",
+      sites_geo_m3_v: "v1.8.0",
+      sites_geo_alt: "GeoScore 在线应用实拍截图（11 维度 AI 搜索就绪度审计结果）",
+      sites_qn_tag: "Windows 桌面端",
+      sites_qn_price: "免费 / $29 买断",
+      sites_qn_title: "随身记 QuickNote — 离线 AI 速记本",
+      sites_qn_desc: "Rust + Tauri v2 本地优先 AES-256-GCM 加密 SQLite 速记库。GitHub 最新版为 v0.2.5（注：官网 anan.lat 当前仍展示 v0.2.4）。",
+      sites_qn_open: "打开 anan.lat →",
+      sites_qn_rel: "GH v0.2.5",
+      sites_qn_alt: "QuickNote 官网实拍截图（离线 Windows AI 速记本与加密库）",
+      sites_bhm_tag: "Chrome MV3",
+      sites_bhm_price: "免费 + 专业版",
+      sites_bhm_title: "Bookmark Health Master 书签管家",
+      sites_bhm_desc: "纯本地书签死链排查与防 WAF 误报工具（Range-GET + Cloudflare DoH）。商店已发 v2.2.1（官网与论文标注 v2.2.0）。",
+      sites_bhm_open: "访问官网 →",
+      sites_bhm_ext: "CWS v2.2.1",
+      sites_bhm_alt: "Bookmark Health Master 网页实拍截图（本地死链核验沙盒）",
+      sites_ttc_tag: "跨境电商",
+      sites_ttc_title: "TTCalc",
+      sites_ttc_desc: "2026 美区 TikTok Shop 佣金、FBT 履约费与 ROAS 计算器，配套 Chrome 扩展 v1.0.1 与开源 MIT 费率数据集。",
+      sites_ttc_ext: "CWS v1.0.1",
+      sites_ttc_alt: "TTCalc 在线 TikTok Shop 费用与利润计算器实拍截图",
+      sites_akp_tag: "行情复盘",
+      sites_akp_title: "爱看盘 AiKanPan",
+      sites_akp_desc: "A 股/港股/美股 AI 每日复盘与行情分析网页端（与鸿蒙原生独立应用「爱复盘」区分计数）。",
+      sites_akp_alt: "爱看盘行情分析网页工作台实拍截图",
+      sites_fba_tag: "亚马逊 FBA",
+      sites_fba_title: "FBATools",
+      sites_fba_desc: "免注册亚马逊 FBA 佣金、配送费、仓储费与 FBA/FBM 利润对比计算套件。",
+      sites_fba_alt: "FBATools 亚马逊 FBA 费用与利润计算器实拍截图",
+      sites_sen_tag: "制作运维",
+      sites_sen_price: "免费 / $19 条款包",
+      sites_sen_title: "Footage Retention Sentinel",
+      sites_sen_desc: "面向摄影与视频团队的原始素材留存期限管理、到期提醒与合同条款生成（免费 3 项目 + $19 条款包）。",
+      sites_sen_gen: "免费生成器",
+      sites_sen_alt: "Footage Retention Sentinel 素材留存期限管理工具实拍截图",
+      sites_dev_tag: "开发工具",
+      sites_dev_title: "AnAn DevTools",
+      sites_dev_desc: "21 款纯前端免登录开发者工具（JSON、JWT、UUID、Base64、正则与哈希）。",
+      sites_dev_alt: "AnAn DevTools 浏览器端开发者工具箱实拍截图",
+      sites_nb3_tag: "交互工作台",
+      sites_nb3_title: "Nano Banana 3 工作台",
+      sites_nb3_desc: "零后端分层 SVG 提示词生成器、3–6 层拆解、1K–8K API 成本精算与 DOMParser 检查器。",
+      sites_nb3_open: "打开工作台 →",
+      sites_nb3_alt: "Nano Banana 3 分层 SVG 与 API 成本计算工作台实拍截图",
+      plat_eyebrow: "原生应用与小程序",
+      plat_title: "跨越浏览器，触达全平台终端",
+      plat_lead: "6 款鸿蒙原生应用（7 个应用市场形态）、Windows 桌面端、Chrome 扩展、微信小程序与小红书小工具。",
+      plat_all_cta: "打开 /apps 目录（42 项）→",
+      plat_hm_badge: "华为应用市场",
+      plat_hm_title: "6 款在架鸿蒙应用（7 个发行形态）",
+      plat_hm_desc: "均已实核 releaseState = 0：爱复盘、纯粹验证器（13 国/地区）、懂它呀（元服务 v1.6.1 + App v1.0.0）、收哪儿·物品清单、打卡·自律台与词焰手扎。",
+      plat_desk_t: "桌面端与 Chrome 扩展",
+      plat_desk_d: "QuickNote v0.2.5（Windows x64）以及 GeoScore v1.9.1、BHM v2.2.1、TTCalc v1.0.1 三款 MV3 扩展。",
+      plat_xhs_t: "小红书小工具（6 个已发布）",
+      plat_xhs_d: "送你一束花双包（免费 + ¥5.90 典藏版）、咖啡秘密配方馆、复古黑白小票、AI 搜索引用力体检与 6998 玄学开石铺。",
+      plat_wx_t: "微信小程序",
+      plat_wx_d: "防盗水印寸照压缩助手：当前线上 v1.0.3（v1.0.6 已审核通过待手动发布）。",
+      works_prev_eyebrow: "开源数据 · 开发包 · AI 音乐",
+      works_prev_title: "Zenodo DOI、npm/MCP 与官方 YouTube MV",
+      works_prev_desc: "geoscore 与 geoscore-mcp-server v1.8.0（已入驻官方 MCP Registry）、2 项 DataCite 可检索 DOI（CC BY 4.0）、3 个开源数据仓库，以及翼貓频道 5 首完整 MV 与 5 条 Shorts。",
+      works_prev_cta: "浏览 /works 作品目录 →",
+      works_prev_alt1: "雪落慢半拍 官方 AI 音乐视频封面缩略图",
+      works_prev_alt2: "晚风漫过海岸线 官方 AI 音乐视频封面缩略图",
+      wb_strip_title: "WorkBuddy 开放平台（15 项已发布：9 技能 + 6 专家）",
+      wb_strip_note: "「穿搭衣影」与「墨扉字影」同时在支付宝 SkillPay 在售（跨平台同步发行，不重复计为独立软件）。",
+      wb_strip_cta: "查看 15 项 WorkBuddy 资产 →",
       gw_apps_kicker: "全平台在线软件目录",
       gw_apps_title: "全平台应用与发行版 →",
       gw_apps_meta: "9 Web · 6 鸿蒙 · 1 微信 · 5 小红书 · 15 WorkBuddy · 1 桌面 · 3 Chrome",
@@ -2075,6 +2271,54 @@
         }
       });
     }
+  }
+
+  const deckStage = document.querySelector(".hero-deck-stage");
+  const deckCards = Array.from(document.querySelectorAll(".deck-card[data-deck-index]"));
+  const deckBtns = Array.from(document.querySelectorAll(".deck-pill[data-deck-btn]"));
+  if (deckStage && deckCards.length && deckBtns.length) {
+    let deckActive = 0;
+    const setDeckActive = (nextIdx) => {
+      const n = deckCards.length;
+      deckActive = ((nextIdx % n) + n) % n;
+      deckStage.dataset.deckActive = String(deckActive);
+      for (const card of deckCards) {
+        const idx = Number(card.dataset.deckIndex);
+        const pos = ((idx - deckActive) % n + n) % n;
+        card.dataset.deckPos = String(pos);
+        const isFront = pos === 0;
+        const link = card.querySelector("a.deck-shot-link");
+        if (isFront) {
+          card.removeAttribute("inert");
+          card.removeAttribute("aria-hidden");
+          if (link) link.removeAttribute("tabindex");
+        } else {
+          card.setAttribute("inert", "");
+          card.setAttribute("aria-hidden", "true");
+          if (link) link.setAttribute("tabindex", "-1");
+        }
+      }
+      for (const btn of deckBtns) {
+        btn.setAttribute("aria-pressed", String(Number(btn.dataset.deckBtn) === deckActive));
+      }
+    };
+    for (const btn of deckBtns) {
+      btn.addEventListener("click", () => setDeckActive(Number(btn.dataset.deckBtn)));
+      btn.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowRight") {
+          e.preventDefault();
+          const target = (Number(btn.dataset.deckBtn) + 1) % deckBtns.length;
+          setDeckActive(target);
+          deckBtns[target].focus();
+        } else if (e.key === "ArrowLeft") {
+          e.preventDefault();
+          const target = (Number(btn.dataset.deckBtn) - 1 + deckBtns.length) % deckBtns.length;
+          setDeckActive(target);
+          deckBtns[target].focus();
+        }
+      });
+    }
+    setDeckActive(0);
   }
 
   applyLanguage(currentLang);

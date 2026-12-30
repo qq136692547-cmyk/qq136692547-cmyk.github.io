@@ -6,8 +6,8 @@
   <meta name="color-scheme" content="light dark">
   <script>try{document.querySelector('meta[name="color-scheme"]').content=localStorage.getItem("color-scheme")??"light dark"}catch{}try{var p=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("site-lang"),n=(navigator.language||"").toLowerCase(),l=p==="zh"||p==="en"?p:s==="zh"||s==="en"?s:n.startsWith("zh")?"zh":"en";document.documentElement.lang=l==="zh"?"zh-CN":"en";document.documentElement.dataset.lang=l}catch{}</script>
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-R361j0I7HgIYn5H5MlvS3bzQ+ypXg27M39gyW3tumgU='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
-  <title>L.D. Studio | Open-Source Hub &amp; Antigravity AI Studio</title>
-  <meta name="description" content="L.D. Studio hub: 15 open-source repos, 14 SkillPay skills, 9 live web tools, 6 HarmonyOS apps, 3 Chrome MV3 extensions, QuickNote v0.2.5, and 5 MVs.">
+  <title>L.D. Studio | Independent Web Products, Apps &amp; Open Tools</title>
+  <meta name="description" content="L.D. Studio: 9 live web products, 6 HarmonyOS apps, QuickNote v0.2.5, 3 Chrome MV3 extensions, 15 open-source repos, 5 XHS tools, and 5 YouTube MVs.">
   <meta name="author" content="L.D. Studio">
   <meta name="google-site-verification" content="RAM00btmju3cR4kD3bnrsiXR4pIjGHqc4c2hISn_jnc">
   <meta name="last-modified" content="2026-12-30">
@@ -15,13 +15,13 @@
   <link rel="alternate" type="application/rss+xml" title="L.D. Studio Engineering Blog RSS" href="feed.xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="L.D. Studio">
-  <meta property="og:title" content="L.D. Studio | Open-Source Developer Hub">
-  <meta property="og:description" content="15 open-source repos, 14 SkillPay skills, 9 live web tools, 6 HarmonyOS apps, 3 Chrome MV3 extensions, QuickNote v0.2.5, and 5 YouTube MVs.">
+  <meta property="og:title" content="L.D. Studio | Independent Web Products &amp; Apps">
+  <meta property="og:description" content="9 live web products, 6 HarmonyOS apps, QuickNote v0.2.5, 3 Chrome MV3 extensions, 5 XHS mini-tools, 15 open-source repos, and 5 YouTube MVs.">
   <meta property="og:url" content="https://dengli.cyou/">
   <meta property="og:image" content="https://dengli.cyou/assets/hero-banner.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="L.D. Studio | Open-Source Developer Hub">
-  <meta name="twitter:description" content="Explore 15 open-source repos, 14 SkillPay skills, 9 web tools, 6 HarmonyOS apps, 3 Chrome MV3 extensions, and 5 YouTube MVs by L.D. Studio.">
+  <meta name="twitter:title" content="L.D. Studio | Independent Web Products &amp; Apps">
+  <meta name="twitter:description" content="Explore 9 live web products, 6 HarmonyOS apps, QuickNote v0.2.5, 3 Chrome MV3 extensions, 15 open-source repos, and 5 YouTube MVs.">
   <meta name="twitter:image" content="https://dengli.cyou/assets/hero-banner.png">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -234,7 +234,7 @@
 </head>
 <body data-page="home">
   <div class="scroll-progress" aria-hidden="true"></div>
-  <a class="skip-link" href="#projects" data-i18n="skip_link">Skip to projects</a>
+  <a class="skip-link" href="#sites" data-i18n="skip_link">Skip to live sites</a>
 
   <header class="site-header">
     <div class="container header-inner">
@@ -244,15 +244,15 @@
         </span>
         <span class="brand-text">
           <strong>L.D. Studio</strong>
-          <span data-i18n="brand_subtitle">Open-Source Engineering Workbench</span>
+          <span data-i18n="brand_subtitle">Independent Software &amp; Web Studio</span>
         </span>
       </a>
 
       <nav class="header-nav" data-i18n-aria-label="nav_aria" aria-label="Primary navigation">
-        <a href="#projects" data-i18n="nav_projects">Projects (15)</a>
+        <a href="#sites" data-i18n="nav_sites">Sites (9)</a>
         <a href="/apps" data-i18n="nav_apps">Apps</a>
         <a href="/works" data-i18n="nav_works">Works</a>
-        <a href="#skillpay" data-i18n="nav_skillpay">SkillPay (14)</a>
+        <a href="#projects" data-i18n="nav_projects">Open Source</a>
         <a href="/nano-banana-3" data-i18n="nav_nb3">NB3</a>
         <a href="/blog/" data-i18n="nav_blog">Blog</a>
         <a href="https://github.com/qq136692547-cmyk" target="_blank" rel="noopener noreferrer" data-i18n="nav_github">GitHub</a>
@@ -277,62 +277,414 @@
   </header>
 
   <main id="top">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="hero-status-tag" data-i18n="hero_status_tag">ZERO-TELEMETRY · PRODUCTION BENCHMARKED</p>
-          <h1 id="hero-title" data-i18n="hero_title">Pragmatic AI Plugins, Local-First Tools &amp; Web Utilities</h1>
+    <section class="hero studio-hero" aria-labelledby="hero-title">
+      <div class="container studio-hero-grid">
+        <div class="hero-copy studio-hero-copy">
+          <p class="hero-status-tag" data-i18n="hero_status_tag">INDEPENDENT PRODUCT STUDIO · ZERO TELEMETRY</p>
+          <h1 id="hero-title" class="studio-display-h1" data-i18n-html="hero_title">Independent <span class="hl-pill">Web Products</span>, Native Apps &amp; Open Tools.</h1>
           <p class="hero-lead" data-i18n="hero_lead">
-            15 source-available repositories, 14 commercial Agent Skills, 9 live web tools, 6 HarmonyOS apps, 3 Chrome extensions, and 5 YouTube MVs — zero runtime bloat or tracking.
+            9 live web products, 6 HarmonyOS apps, QuickNote v0.2.5 desktop, 3 Chrome MV3 extensions, 1 WeChat mini-program, 5 XHS mini-tools, 15 open-source repos, and 5 YouTube MVs.
           </p>
 
-          <dl class="hero-stats tabular-nums" data-i18n-aria-label="hero_stats_aria" aria-label="Portfolio summary">
+          <dl class="hero-stats studio-kpi-strip tabular-nums" data-i18n-aria-label="hero_stats_aria" aria-label="Studio product summary">
+            <div class="stat-item">
+              <dt data-i18n="stat_sites">Live Web Sites</dt>
+              <dd>9</dd>
+            </div>
+            <div class="stat-item">
+              <dt data-i18n="stat_harmony">HarmonyOS Apps</dt>
+              <dd>6</dd>
+            </div>
             <div class="stat-item">
               <dt data-i18n="stat_repos">Open-Source Repos</dt>
               <dd>15</dd>
             </div>
             <div class="stat-item">
-              <dt data-i18n="stat_skills">SkillPay Live Skills</dt>
-              <dd>14</dd>
-            </div>
-            <div class="stat-item">
-              <dt data-i18n="stat_tests">Flagship Unit Tests</dt>
-              <dd>331 / 331</dd>
-            </div>
-            <div class="stat-item">
-              <dt data-i18n="stat_telemetry">Runtime Telemetry</dt>
+              <dt data-i18n="stat_telemetry">Tracking Telemetry</dt>
               <dd>0</dd>
             </div>
           </dl>
 
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects" data-i18n="hero_cta_primary">Search 15 Projects ↓</a>
-            <a class="btn btn-secondary" href="#skillpay" data-i18n="hero_cta_skillpay">L.D. Studio SkillPay (14)</a>
-            <a class="btn btn-secondary" href="https://github.com/qq136692547-cmyk" target="_blank" rel="noopener noreferrer" data-i18n="hero_cta_secondary">GitHub Profile →</a>
+            <a class="btn btn-primary" href="#sites" data-i18n="hero_cta_primary">Explore 9 Live Sites ↓</a>
+            <a class="btn btn-secondary" href="/apps" data-i18n="hero_cta_apps">Apps &amp; Platforms →</a>
+            <a class="btn btn-secondary" href="/works" data-i18n="hero_cta_works">Research &amp; MVs</a>
           </div>
         </div>
 
-        <aside id="spotlight" class="spotlight" aria-labelledby="spotlight-title">
-          <div class="spotlight-media">
+        <div class="hero-deck-col">
+          <div class="hero-deck-stage" data-deck-active="0" role="region" data-i18n-aria-label="deck_aria" aria-label="Featured live web products preview deck">
+            <article class="deck-card" data-deck-index="0" data-deck-pos="0">
+              <div class="browser-chrome">
+                <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="browser-domain">geoscore.help</span>
+                <span class="site-status-pill"><span class="status-dot" aria-hidden="true"></span><span data-i18n="sites_live_badge">Live · 200</span></span>
+              </div>
+              <a class="deck-shot-link" href="https://geoscore.help/" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="deck_open_geo" aria-label="Open GeoScore live site">
+                <img src="assets/sites/geoscore.webp" data-i18n-alt="sites_geo_alt" alt="GeoScore live web app showing 11-dimension AI search readiness audit results" width="960" height="600" loading="eager" fetchpriority="high" decoding="async">
+              </a>
+            </article>
+
+            <article class="deck-card" data-deck-index="1" data-deck-pos="1" inert aria-hidden="true">
+              <div class="browser-chrome">
+                <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="browser-domain">anan.lat</span>
+                <span class="site-status-pill"><span class="status-dot" aria-hidden="true"></span><span data-i18n="sites_live_badge">Live · 200</span></span>
+              </div>
+              <a class="deck-shot-link" href="https://anan.lat/" target="_blank" rel="noopener noreferrer" tabindex="-1" data-i18n-aria-label="deck_open_qn" aria-label="Open QuickNote live site">
+                <img src="assets/sites/quicknote.webp" data-i18n-alt="sites_qn_alt" alt="QuickNote landing site showing offline Windows AI scratchpad and encrypted SQLite vault" width="960" height="600" loading="eager" decoding="async">
+              </a>
+            </article>
+
+            <article class="deck-card" data-deck-index="2" data-deck-pos="2" inert aria-hidden="true">
+              <div class="browser-chrome">
+                <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="browser-domain">ttcalc.shop</span>
+                <span class="site-status-pill"><span class="status-dot" aria-hidden="true"></span><span data-i18n="sites_live_badge">Live · 200</span></span>
+              </div>
+              <a class="deck-shot-link" href="https://ttcalc.shop/" target="_blank" rel="noopener noreferrer" tabindex="-1" data-i18n-aria-label="deck_open_ttc" aria-label="Open TTCalc live site">
+                <img src="assets/sites/ttcalc.webp" data-i18n-alt="sites_ttc_alt" alt="TTCalc live TikTok Shop fee, FBT fulfillment, and margin calculator" width="800" height="500" loading="eager" decoding="async">
+              </a>
+            </article>
+          </div>
+
+          <div class="deck-switcher" role="group" data-i18n-aria-label="deck_switch_aria" aria-label="Switch featured website preview">
+            <button type="button" class="deck-pill" data-deck-btn="0" aria-pressed="true" data-i18n="deck_tab_geo">GeoScore</button>
+            <button type="button" class="deck-pill" data-deck-btn="1" aria-pressed="false" data-i18n="deck_tab_qn">QuickNote</button>
+            <button type="button" class="deck-pill" data-deck-btn="2" aria-pressed="false" data-i18n="deck_tab_ttc">TTCalc</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sites" class="sites-section reveal-section" aria-labelledby="sites-title">
+      <div class="container">
+        <div class="sites-section-head">
+          <div>
+            <p class="hero-status-tag" data-i18n="sites_eyebrow">FLAGSHIP INDEPENDENT WEBSITES</p>
+            <h2 id="sites-title" data-i18n="sites_title">9 Live Web Products in Production</h2>
+            <p class="section-lead" data-i18n="sites_lead">
+              Every domain below returned HTTP 200 on December 30, 2026 with zero login walls required to inspect or test core calculators and docs.
+            </p>
+          </div>
+          <a class="btn btn-secondary" href="/apps#web-tools" data-i18n="sites_all_cta">Full Web &amp; Privacy Table →</a>
+        </div>
+
+        <div class="sites-bento-top">
+          <article class="site-card site-card-lead">
+            <div class="browser-chrome">
+              <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="browser-domain">geoscore.help</span>
+              <span class="site-status-pill"><span class="status-dot" aria-hidden="true"></span><span data-i18n="sites_live_badge">Live · 200</span></span>
+            </div>
+            <div class="site-shot">
+              <img src="assets/sites/geoscore.webp" data-i18n-alt="sites_geo_alt" alt="GeoScore live web app showing 11-dimension AI search readiness audit results" width="960" height="600" loading="lazy" decoding="async">
+            </div>
+            <div class="site-card-body">
+              <div class="site-card-top">
+                <span class="cat-pill cat-geo" data-i18n="sites_geo_tag">AI Search · GEO</span>
+                <span class="site-price tabular-nums" data-i18n="sites_geo_price">Free + Pro</span>
+              </div>
+              <h3 data-i18n="sites_geo_title">GeoScore — AI Search &amp; Citation Audit Platform</h3>
+              <p class="site-card-summary" data-i18n="sites_geo_desc">
+                11-dimension, 85-check Generative Engine Optimization scanner auditing AI crawlability, llms.txt, schema, and E-E-A-T. Ships with Chrome MV3 extension v1.9.1, npm CLI &amp; MCP server v1.8.0, and a CC BY 4.0 Zenodo dataset.
+              </p>
+              <dl class="site-lead-metrics tabular-nums">
+                <div>
+                  <dt data-i18n="sites_geo_m1_k">Audit Checks</dt>
+                  <dd data-i18n="sites_geo_m1_v">11 / 85</dd>
+                </div>
+                <div>
+                  <dt data-i18n="sites_geo_m2_k">Chrome MV3</dt>
+                  <dd data-i18n="sites_geo_m2_v">v1.9.1</dd>
+                </div>
+                <div>
+                  <dt data-i18n="sites_geo_m3_k">npm &amp; MCP</dt>
+                  <dd data-i18n="sites_geo_m3_v">v1.8.0</dd>
+                </div>
+              </dl>
+              <div class="site-card-links">
+                <a class="demo-link" href="https://geoscore.help/" target="_blank" rel="noopener noreferrer" data-i18n="sites_geo_open">Open geoscore.help →</a>
+                <a class="demo-link" href="https://chromewebstore.google.com/detail/geoscore-free-geo-aeo-llm/cboppgehhkhaamcgfcikhekkdaelichn" target="_blank" rel="noopener noreferrer" data-i18n="sites_geo_ext">Chrome v1.9.1</a>
+                <a class="demo-link" href="/works#packages" data-i18n="sites_geo_pkg">npm / MCP v1.8.0</a>
+              </div>
+            </div>
+          </article>
+
+          <div class="sites-bento-stack">
+            <article class="site-card">
+              <div class="browser-chrome">
+                <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="browser-domain">anan.lat</span>
+                <span class="site-status-pill"><span class="status-dot" aria-hidden="true"></span><span data-i18n="sites_live_badge">Live · 200</span></span>
+              </div>
+              <div class="site-shot site-shot-compact">
+                <img src="assets/sites/quicknote.webp" data-i18n-alt="sites_qn_alt" alt="QuickNote landing site showing offline Windows AI scratchpad and encrypted SQLite vault" width="960" height="600" loading="lazy" decoding="async">
+              </div>
+              <div class="site-card-body">
+                <div class="site-card-top">
+                  <span class="cat-pill cat-dev" data-i18n="sites_qn_tag">Windows Desktop</span>
+                  <span class="site-price tabular-nums" data-i18n="sites_qn_price">Free / $29 Pro</span>
+                </div>
+                <h3 data-i18n="sites_qn_title">QuickNote — Offline AI Scratchpad</h3>
+                <p class="site-card-summary" data-i18n="sites_qn_desc">
+                  Rust + Tauri v2 local-first encrypted SQLite vault. Latest GitHub release is v0.2.5 (note: anan.lat landing page currently displays v0.2.4).
+                </p>
+                <div class="site-card-links">
+                  <a class="demo-link" href="https://anan.lat/" target="_blank" rel="noopener noreferrer" data-i18n="sites_qn_open">Open anan.lat →</a>
+                  <a class="demo-link" href="https://github.com/qq136692547-cmyk/QuickNote/releases/tag/v0.2.5" target="_blank" rel="noopener noreferrer" data-i18n="sites_qn_rel">GH v0.2.5</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="site-card">
+              <div class="browser-chrome">
+                <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="browser-domain">bhm.geoscore.help</span>
+                <span class="site-status-pill"><span class="status-dot" aria-hidden="true"></span><span data-i18n="sites_live_badge">Live · 200</span></span>
+              </div>
+              <div class="site-shot site-shot-compact">
+                <img src="assets/sites/bhm.webp" data-i18n-alt="sites_bhm_alt" alt="Bookmark Health Master web page showing local dead-link verification sandbox" width="960" height="600" loading="lazy" decoding="async">
+              </div>
+              <div class="site-card-body">
+                <div class="site-card-top">
+                  <span class="cat-pill cat-dev" data-i18n="sites_bhm_tag">Chrome MV3</span>
+                  <span class="site-price tabular-nums" data-i18n="sites_bhm_price">Free + Pro</span>
+                </div>
+                <h3 data-i18n="sites_bhm_title">Bookmark Health Master</h3>
+                <p class="site-card-summary" data-i18n="sites_bhm_desc">
+                  100% local-first dead-link auditor using Range-GET + Cloudflare DoH. Store ships v2.2.1 (landing page &amp; Zenodo paper cite v2.2.0).
+                </p>
+                <div class="site-card-links">
+                  <a class="demo-link" href="https://bhm.geoscore.help/" target="_blank" rel="noopener noreferrer" data-i18n="sites_bhm_open">Open Site →</a>
+                  <a class="demo-link" href="https://chromewebstore.google.com/detail/nomieaphhhhhikklfhmhhjcdgicaikgn" target="_blank" rel="noopener noreferrer" data-i18n="sites_bhm_ext">CWS v2.2.1</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="sites-bento-grid">
+          <article class="site-card">
+            <div class="browser-chrome">
+              <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="browser-domain">ttcalc.shop</span>
+              <span class="site-status-pill"><span class="status-dot" aria-hidden="true"></span><span data-i18n="sites_live_badge">Live · 200</span></span>
+            </div>
+            <div class="site-shot">
+              <img src="assets/sites/ttcalc.webp" data-i18n-alt="sites_ttc_alt" alt="TTCalc live TikTok Shop fee, FBT fulfillment, and margin calculator" width="800" height="500" loading="lazy" decoding="async">
+            </div>
+            <div class="site-card-body">
+              <div class="site-card-top">
+                <span class="cat-pill cat-commerce" data-i18n="sites_ttc_tag">E-Commerce</span>
+                <span class="site-price" data-i18n="sites_free_tag">Free</span>
+              </div>
+              <h3 data-i18n="sites_ttc_title">TTCalc</h3>
+              <p class="site-card-summary" data-i18n="sites_ttc_desc">2026 TikTok Shop fee, FBT fulfillment, and ROAS calculators paired with Chrome extension v1.0.1 and an open MIT dataset.</p>
+              <div class="site-card-links">
+                <a class="demo-link" href="https://ttcalc.shop/" target="_blank" rel="noopener noreferrer" data-i18n="sites_visit">Visit Live Site →</a>
+                <a class="demo-link" href="https://chromewebstore.google.com/detail/kgjmleonecndbgdebgdfkjjdeacjncip" target="_blank" rel="noopener noreferrer" data-i18n="sites_ttc_ext">CWS v1.0.1</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="site-card">
+            <div class="browser-chrome">
+              <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="browser-domain">aikanpan.top</span>
+              <span class="site-status-pill"><span class="status-dot" aria-hidden="true"></span><span data-i18n="sites_live_badge">Live · 200</span></span>
+            </div>
+            <div class="site-shot">
+              <img src="assets/sites/aikanpan.webp" data-i18n-alt="sites_akp_alt" alt="AiKanPan market analytics web workbench with index pulse cards and daily review panels" width="800" height="500" loading="lazy" decoding="async">
+            </div>
+            <div class="site-card-body">
+              <div class="site-card-top">
+                <span class="cat-pill cat-commerce" data-i18n="sites_akp_tag">Market Analytics</span>
+                <span class="site-price" data-i18n="sites_free_tag">Free</span>
+              </div>
+              <h3 data-i18n="sites_akp_title">AiKanPan</h3>
+              <p class="site-card-summary" data-i18n="sites_akp_desc">AI-assisted A-share, HK, and US market daily review web workbench (distinct from the native HarmonyOS AiFuPan app).</p>
+              <div class="site-card-links">
+                <a class="demo-link" href="https://aikanpan.top/" target="_blank" rel="noopener noreferrer" data-i18n="sites_visit">Visit Live Site →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="site-card">
+            <div class="browser-chrome">
+              <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="browser-domain">fbatools.zh.kg</span>
+              <span class="site-status-pill"><span class="status-dot" aria-hidden="true"></span><span data-i18n="sites_live_badge">Live · 200</span></span>
+            </div>
+            <div class="site-shot">
+              <img src="assets/sites/fbatools.webp" data-i18n-alt="sites_fba_alt" alt="FBATools Amazon FBA fee and profit calculator web app" width="800" height="500" loading="lazy" decoding="async">
+            </div>
+            <div class="site-card-body">
+              <div class="site-card-top">
+                <span class="cat-pill cat-commerce" data-i18n="sites_fba_tag">Amazon FBA</span>
+                <span class="site-price" data-i18n="sites_free_tag">Free</span>
+              </div>
+              <h3 data-i18n="sites_fba_title">FBATools</h3>
+              <p class="site-card-summary" data-i18n="sites_fba_desc">Zero-signup Amazon FBA referral, fulfillment, storage, and FBA-vs-FBM profit comparison calculator suite.</p>
+              <div class="site-card-links">
+                <a class="demo-link" href="https://fbatools.zh.kg/" target="_blank" rel="noopener noreferrer" data-i18n="sites_visit">Visit Live Site →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="site-card">
+            <div class="browser-chrome">
+              <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="browser-domain">sentinel.dengli.cyou</span>
+              <span class="site-status-pill"><span class="status-dot" aria-hidden="true"></span><span data-i18n="sites_live_badge">Live · 200</span></span>
+            </div>
+            <div class="site-shot">
+              <img src="assets/sites/sentinel.webp" data-i18n-alt="sites_sen_alt" alt="Footage Retention Sentinel web app for video production raw-footage deadlines" width="800" height="500" loading="lazy" decoding="async">
+            </div>
+            <div class="site-card-body">
+              <div class="site-card-top">
+                <span class="cat-pill cat-dev" data-i18n="sites_sen_tag">Studio Ops</span>
+                <span class="site-price tabular-nums" data-i18n="sites_sen_price">Free / $19 Pack</span>
+              </div>
+              <h3 data-i18n="sites_sen_title">Footage Retention Sentinel</h3>
+              <p class="site-card-summary" data-i18n="sites_sen_desc">Track raw-footage retention deadlines, renewal alerts, and client contract clauses (free 3-project tier + $19 clause pack).</p>
+              <div class="site-card-links">
+                <a class="demo-link" href="https://sentinel.dengli.cyou/" target="_blank" rel="noopener noreferrer" data-i18n="sites_visit">Visit Live Site →</a>
+                <a class="demo-link" href="https://sentinel.dengli.cyou/generator/" target="_blank" rel="noopener noreferrer" data-i18n="sites_sen_gen">Generator</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="site-card">
+            <div class="browser-chrome">
+              <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="browser-domain">anan.zh.kg</span>
+              <span class="site-status-pill"><span class="status-dot" aria-hidden="true"></span><span data-i18n="sites_live_badge">Live · 200</span></span>
+            </div>
+            <div class="site-shot">
+              <img src="assets/sites/devtools.webp" data-i18n-alt="sites_dev_alt" alt="AnAn DevTools browser-side developer utilities dashboard" width="800" height="500" loading="lazy" decoding="async">
+            </div>
+            <div class="site-card-body">
+              <div class="site-card-top">
+                <span class="cat-pill cat-dev" data-i18n="sites_dev_tag">Dev Utilities</span>
+                <span class="site-price" data-i18n="sites_free_tag">Free</span>
+              </div>
+              <h3 data-i18n="sites_dev_title">AnAn DevTools</h3>
+              <p class="site-card-summary" data-i18n="sites_dev_desc">21 zero-login, client-side browser utilities for JSON, JWT, UUID, Base64, regex, and cryptographic hashing.</p>
+              <div class="site-card-links">
+                <a class="demo-link" href="https://anan.zh.kg/" target="_blank" rel="noopener noreferrer" data-i18n="sites_visit">Visit Live Site →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="site-card">
+            <div class="browser-chrome">
+              <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="browser-domain">dengli.cyou/nano-banana-3</span>
+              <span class="site-status-pill"><span class="status-dot" aria-hidden="true"></span><span data-i18n="sites_live_badge">Live · 200</span></span>
+            </div>
+            <div class="site-shot">
+              <img src="assets/sites/nb3.webp" data-i18n-alt="sites_nb3_alt" alt="Nano Banana 3 SVG layering prompt builder and API token cost calculator workbench" width="800" height="500" loading="lazy" decoding="async">
+            </div>
+            <div class="site-card-body">
+              <div class="site-card-top">
+                <span class="cat-pill cat-ai" data-i18n="sites_nb3_tag">Interactive Tool</span>
+                <span class="site-price" data-i18n="sites_free_tag">Free</span>
+              </div>
+              <h3 data-i18n="sites_nb3_title">Nano Banana 3 Workbench</h3>
+              <p class="site-card-summary" data-i18n="sites_nb3_desc">Zero-backend layered SVG builder, 3–6 layer split prompt engine, 1K–8K API cost calculator, and DOMParser inspector.</p>
+              <div class="site-card-links">
+                <a class="demo-link" href="/nano-banana-3" data-i18n="sites_nb3_open">Open Workbench →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="platforms" class="platforms-section reveal-section" aria-labelledby="platforms-title">
+      <div class="container">
+        <div class="sites-section-head">
+          <div>
+            <p class="hero-status-tag" data-i18n="plat_eyebrow">NATIVE APPS &amp; MINI-PROGRAMS</p>
+            <h2 id="platforms-title" data-i18n="plat_title">Shipping Beyond the Browser</h2>
+            <p class="section-lead" data-i18n="plat_lead">
+              6 native HarmonyOS apps (7 AppGallery releases), Windows desktop, Chrome MV3 extensions, WeChat, and Xiaohongshu mini-tools.
+            </p>
+          </div>
+          <a class="btn btn-primary" href="/apps" data-i18n="plat_all_cta">Open /apps Directory (42) →</a>
+        </div>
+
+        <a class="harmony-strip" href="/apps#harmonyos">
+          <div class="harmony-strip-copy">
+            <span class="badge badge-cobalt" data-i18n="plat_hm_badge">Huawei AppGallery</span>
+            <h3 data-i18n="plat_hm_title">6 On-Shelf HarmonyOS Apps (7 Store Releases)</h3>
+            <p class="site-card-summary" data-i18n="plat_hm_desc">
+              Verified releaseState = 0: AiFuPan, Pure2FA (13 markets), DongTaYa (Atomic Service v1.6.1 + App v1.0.0), ShouNaEr Inventory, Daka Self-Discipline, and CiYan Flashcards.
+            </p>
+          </div>
+          <div class="harmony-icon-row" aria-hidden="true">
+            <img src="assets/apps/aifupan-icon.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+            <img src="assets/apps/pure2fa-icon.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+            <img src="assets/apps/dongtaya-icon.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+            <img src="assets/apps/shounaer-icon.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+            <img src="assets/apps/daka-icon.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+            <img src="assets/apps/ciyan-icon.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+          </div>
+        </a>
+
+        <div class="platform-tile-grid">
+          <a class="platform-tile" href="/apps#desktop-extensions">
+            <span class="platform-tile-num tabular-nums">4</span>
+            <strong data-i18n="plat_desk_t">Desktop &amp; Chrome MV3</strong>
+            <span class="site-card-summary" data-i18n="plat_desk_d">QuickNote v0.2.5 (Windows x64) plus GeoScore v1.9.1, BHM v2.2.1 &amp; TTCalc v1.0.1 extensions.</span>
+          </a>
+          <a class="platform-tile" href="/apps#xiaohongshu">
+            <span class="platform-tile-num tabular-nums">5</span>
+            <strong data-i18n="plat_xhs_t">Xiaohongshu Mini-Tools (6 Published)</strong>
+            <span class="site-card-summary" data-i18n="plat_xhs_d">Bouquet dual pack (Free + ¥5.90 Pro), Coffee Lab, Retro Receipt, AI Citation Checkup &amp; 6998 Crystal Quiz.</span>
+          </a>
+          <a class="platform-tile" href="/apps#wechat-mini">
+            <span class="platform-tile-num tabular-nums">1</span>
+            <strong data-i18n="plat_wx_t">WeChat Mini-Program</strong>
+            <span class="site-card-summary" data-i18n="plat_wx_d">Watermark ID Photo Compressor: v1.0.3 currently live (v1.0.6 approved, awaiting manual publish).</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="projects" class="catalog-section reveal-section" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="catalog-header">
+          <div>
+            <h2 id="catalog-title" data-i18n="catalog_title">All 15 Open-Source Projects</h2>
+            <p class="section-lead" data-i18n="catalog_lead">Filter by domain or search by stack, runtime, or workflow keyword.</p>
+          </div>
+        </div>
+
+
+        <div class="projects-spotlight-bar">
+          <div class="projects-spotlight-media">
             <img
               src="assets/hero-banner.webp"
               data-i18n-alt="spotlight_img_alt"
               alt="Hand-drawn technical showcase banner for Antigravity AI Studio v0.2.3 Pure Gemini 4 cloud offloading architecture"
               width="1200"
               height="669"
-              loading="eager"
-              fetchpriority="high"
+              loading="lazy"
+              decoding="async"
             >
           </div>
-          <div class="spotlight-body">
+          <div class="projects-spotlight-copy">
             <div class="spotlight-badges" data-i18n-aria-label="spotlight_badges_aria" aria-label="Flagship highlights">
               <span class="badge badge-cobalt">v0.2.3</span>
               <span class="badge badge-teal" data-i18n="badge_context">Pure Gemini 4 · 1M</span>
               <span class="badge badge-neutral" data-i18n="badge_tests">283/283 Tests</span>
               <span class="badge badge-neutral">Apache 2.0</span>
             </div>
-            <h2 id="spotlight-title">antigravity-aistudio</h2>
-            <p data-i18n-html="spotlight_desc">
+            <h3 id="spotlight-title">antigravity-aistudio</h3>
+            <p class="site-card-summary" data-i18n-html="spotlight_desc">
               Cloud offloading and workflow automation for Google AI Studio via Antigravity's built-in browser subagent. Preserve 100% of your local IDE quota with Pure Gemini 4 (<code>Hydrogen</code>, <code>Argon</code>, <code>Neon</code>, <code>Carbon</code>), enforced <code>Thinking level &gt;= High</code>, draft/session isolation, local diff compaction, and opt-in web fallback.
             </p>
             <p class="install-label" data-i18n="spotlight_install_label">One-click install for Antigravity</p>
@@ -351,34 +703,6 @@
               <a class="btn btn-primary" href="https://github.com/qq136692547-cmyk/antigravity-aistudio" target="_blank" rel="noopener noreferrer" data-i18n="spotlight_repo_btn">View Repository →</a>
               <a class="btn btn-secondary" href="https://github.com/qq136692547-cmyk/antigravity-flow" target="_blank" rel="noopener noreferrer" data-i18n="spotlight_flow_btn">antigravity-flow v0.3.4</a>
             </div>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <section class="gateway-strip" aria-label="Cross-platform directories">
-      <div class="container">
-        <div class="gateway-grid">
-          <a class="gateway-card" href="/apps">
-            <span class="gateway-kicker" data-i18n="gw_apps_kicker">Live Software Directory</span>
-            <strong data-i18n="gw_apps_title">Apps &amp; Cross-Platform Releases →</strong>
-            <span class="gateway-meta tabular-nums" data-i18n="gw_apps_meta">9 Web · 6 HarmonyOS · 1 WeChat · 5 XHS · 15 WorkBuddy · 1 Desktop · 3 Chrome MV3</span>
-          </a>
-          <a class="gateway-card" href="/works">
-            <span class="gateway-kicker" data-i18n="gw_works_kicker">Open Data &amp; Media</span>
-            <strong data-i18n="gw_works_title">Packages, DOIs &amp; Music MVs →</strong>
-            <span class="gateway-meta tabular-nums" data-i18n="gw_works_meta">2 npm / MCP · 2 Zenodo DOIs · 3 Dataset Repos · 5 YouTube MVs + Shorts</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="catalog-section reveal-section" aria-labelledby="catalog-title">
-      <div class="container">
-        <div class="catalog-header">
-          <div>
-            <h2 id="catalog-title" data-i18n="catalog_title">All 15 Open-Source Projects</h2>
-            <p class="section-lead" data-i18n="catalog_lead">Filter by domain or search by stack, runtime, or workflow keyword.</p>
           </div>
         </div>
 
@@ -831,7 +1155,312 @@
       </div>
     </section>
 
-    <section id="skillpay" class="skillpay-section reveal-section" aria-labelledby="skillpay-title">
+    <section id="works-preview" class="works-preview-section reveal-section" aria-labelledby="works-prev-title">
+      <div class="container">
+        <div class="works-preview-card">
+          <div class="works-preview-copy">
+            <p class="hero-status-tag" data-i18n="works_prev_eyebrow">OPEN DATA · PACKAGES · AI MUSIC</p>
+            <h2 id="works-prev-title" data-i18n="works_prev_title">Research DOIs, npm/MCP &amp; Official YouTube MVs</h2>
+            <p class="site-card-summary" data-i18n="works_prev_desc">
+              geoscore &amp; geoscore-mcp-server v1.8.0 (Official MCP Registry), 2 DataCite-indexed Zenodo DOIs (CC BY 4.0), 3 MIT dataset/prompt repos, plus 5 official MVs &amp; 5 Shorts by TsubasaNeko Music.
+            </p>
+            <a class="btn btn-secondary" href="/works" data-i18n="works_prev_cta">Explore /works Directory →</a>
+          </div>
+          <div class="works-preview-thumbs">
+            <a class="works-thumb" href="/works#music-mvs">
+              <img src="assets/works/mv-snow-falls.webp" data-i18n-alt="works_prev_alt1" alt="Snow Falls Half a Beat Late official AI music video thumbnail" width="480" height="270" loading="lazy" decoding="async">
+            </a>
+            <a class="works-thumb" href="/works#music-mvs">
+              <img src="assets/works/mv-evening-breeze.webp" data-i18n-alt="works_prev_alt2" alt="Evening Breeze Across the Coastline official AI music video thumbnail" width="480" height="270" loading="lazy" decoding="async">
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="blog" class="lab-notes-section reveal-section" aria-labelledby="lab-notes-title">
+      <div class="container">
+        <div class="notes-header">
+          <div>
+            <h2 id="lab-notes-title" data-i18n="notes_title">Engineering Blog &amp; Interactive Workbenches</h2>
+            <p class="section-lead" data-i18n="notes_lead">
+              Hands-on zero-backend tools and reproducible technical deep-dives for Nano Banana 3, Google Flow, and AI search (GEO).
+            </p>
+          </div>
+          <a class="btn btn-secondary" href="/blog/" data-i18n="notes_all_cta">Browse All Engineering Notes →</a>
+        </div>
+
+        <div class="notes-grid">
+          <article class="note-card">
+            <div class="note-meta">
+              <span class="cat-pill cat-ai" data-i18n="note1_badge">Interactive Tool</span>
+              <span>gemini-nano-banana-3</span>
+            </div>
+            <h3><a class="card-link" href="/nano-banana-3" data-i18n="note1_title">Nano Banana 3 Developer &amp; Flow Workbench</a></h3>
+            <p data-i18n="note1_desc">
+              4-mode Prompt &amp; Python/Node/cURL code builder (svg_layering, 3-6 layer split, RGBA cutout, Brand HEX), 1K-8K token calculator, and live sanitized SVG layer inspector.
+            </p>
+            <div class="note-foot">
+              <span class="footer-note" data-i18n="note1_foot">Zero Backend · Free</span>
+              <a href="/nano-banana-3" data-i18n="note1_cta">Open Workbench →</a>
+            </div>
+          </article>
+
+          <article class="note-card">
+            <div class="note-meta">
+              <span class="cat-pill cat-dev" data-i18n="note2_badge">Engineering Guide</span>
+              <time datetime="2026-12-09">2026-12-09</time>
+            </div>
+            <h3><a class="card-link" href="/blog/nano-banana-3-developer-guide" data-i18n="post_nb3_card_t">Nano Banana 3 Developer &amp; Flow Guide: Layered SVGs, 3-6 Layer Split &amp; Token Economics</a></h3>
+            <p data-i18n="post_nb3_card_d">
+              Complete engineering breakdown of Google's December 8, 2026 gemini-nano-banana-3 model: svg_layering editable text, 3-6 RGBA PNG layer decomposition, 1K-8K Standard vs Batch ($0.0336 vs $0.0168) pricing, and antigravity-flow v0.3.4 credit guards.
+            </p>
+            <div class="note-foot">
+              <span class="footer-note" data-i18n="note2_foot">8 min read</span>
+              <a href="/blog/nano-banana-3-developer-guide" data-i18n="blog_read_cta">Read Guide →</a>
+            </div>
+          </article>
+
+          <article class="note-card">
+            <div class="note-meta">
+              <span class="cat-pill cat-geo" data-i18n="note3_badge">GEO Case Study</span>
+              <time datetime="2026-12-09">2026-12-09</time>
+            </div>
+            <h3><a class="card-link" href="/blog/geoscore-53-to-100-static-hub-case-study" data-i18n="post_geo_card_t">From 53 to 100 on GeoScore: Engineering a Zero-Dependency Hub for 28 AI Crawlers</a></h3>
+            <p data-i18n="post_geo_card_d">
+              Reproducible postmortem detailing how we lifted a static GitHub Pages hub from 53/100 to 100/100 across 11 visibility dimensions, 9/9 Chinese AI crawlers, SHA-256 CSP, and 86 KB self-hosted variable fonts.
+            </p>
+            <div class="note-foot">
+              <span class="footer-note" data-i18n="note3_foot">7 min read</span>
+              <a href="/blog/geoscore-53-to-100-static-hub-case-study" data-i18n="blog_read_cta">Read Guide →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="comparison" class="geo-section reveal-section" aria-labelledby="comparison-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="comparison-title" data-i18n="cmp_title">Dual-Flagship &amp; Core Tooling Verification Matrix</h2>
+          <p class="section-lead" data-i18n="cmp_lead">
+            Side-by-side comparison of flagship Antigravity plugins, GEO auditing, and local-first utilities across test coverage, quota boundaries, and privacy model.
+          </p>
+        </div>
+
+        <div tabindex="0" role="region" aria-labelledby="comparison-caption" class="table-wrapper">
+          <table class="comparison-table">
+            <caption id="comparison-caption" data-i18n="cmp_caption">Verified specifications for flagship repositories and primary local-first utilities</caption>
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="cmp_col_project">Project</th>
+                <th scope="col" data-i18n="cmp_col_stack">Stack</th>
+                <th scope="col" data-i18n="cmp_col_scope">Primary Scope</th>
+                <th scope="col" data-i18n="cmp_col_tests">Verification</th>
+                <th scope="col" data-i18n="cmp_col_quota">Quota &amp; Privacy</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><a href="https://github.com/qq136692547-cmyk/antigravity-aistudio" target="_blank" rel="noopener noreferrer">antigravity-aistudio</a></th>
+                <td data-i18n="cmp_r1_stack">Python · Browser Subagent</td>
+                <td data-i18n="cmp_r1_scope">Pure Gemini 4 (1M context, Thinking High+) cloud offloading in Google AI Studio</td>
+                <td data-i18n="cmp_r1_tests">v0.2.3 · 283/283 passing</td>
+                <td data-i18n="cmp_r1_quota">0% local IDE quota; 15–30s pacing · Apache 2.0</td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/qq136692547-cmyk/antigravity-flow" target="_blank" rel="noopener noreferrer">antigravity-flow</a></th>
+                <td data-i18n="cmp_r2_stack">Python · Google Flow</td>
+                <td data-i18n="cmp_r2_scope">Storyboards, Nano Banana 3 Ingredients, Veo 3.1 &amp; Omni 1.2 video shots</td>
+                <td data-i18n="cmp_r2_tests">v0.3.4 · 48/48 passing</td>
+                <td data-i18n="cmp_r2_quota">Fail-Closed Credit Sniffer; 60-credit single / 120 session cap</td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">geo-score</a></th>
+                <td data-i18n="cmp_r3_stack">JS · MV3 · CLI · MCP</td>
+                <td data-i18n="cmp_r3_scope">GEO/AEO auditing across AI crawlability, llms.txt, schema, and E-E-A-T</td>
+                <td data-i18n="cmp_r3_tests">CWS v1.9.1 · npm/MCP v1.8.0</td>
+                <td data-i18n="cmp_r3_quota">100% browser-side audits; MIT · zero tracking</td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://bhm.geoscore.help/" target="_blank" rel="noopener noreferrer">bookmark-health-master</a></th>
+                <td data-i18n="cmp_r4_stack">JS · Chrome MV3</td>
+                <td data-i18n="cmp_r4_scope">Anti-WAF dead link detection (Range-GET + DoH) &amp; 16 ecosystem clustering</td>
+                <td data-i18n="cmp_r4_tests">CWS v2.2.1 · DOI v2.2.0</td>
+                <td data-i18n="cmp_r4_quota">100% local-first custody; folder protection &amp; atomic rollback</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="case-study" class="geo-section reveal-section" aria-labelledby="case-study-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="case-study-title" data-i18n="cs_title">GEO Benchmark Case Study: Static Hub Optimization</h2>
+        </div>
+
+        <article class="case-study-card">
+          <div class="byline-row">
+            <strong data-i18n="byline_author">By L.D. Studio</strong>
+            <span aria-hidden="true">&middot;</span>
+            <span data-i18n="byline_published">Published April 10, 2026</span>
+            <span aria-hidden="true">&middot;</span>
+            <span data-i18n-html="cs_byline_updated">Last updated <time datetime="2026-12-30">December 30, 2026</time></span>
+            <span aria-hidden="true">&middot;</span>
+            <span data-i18n="byline_proof">Verified via GeoScore 100/100 audit, Chrome Web Store &amp; 331/331 flagship unit tests</span>
+          </div>
+
+          <p class="dense-prose" data-i18n-html="cs_prose">
+            Generative Engine Optimization (GEO) benchmark analysis demonstrates that clean visual UI alone does not ensure citation by modern AI search systems; indeed, our baseline audit of this static hub on <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> scored 53 out of 100 (53.0%) primarily due to missing machine-readable discovery endpoints and unflattened JSON-LD entities. Therefore, we refactored the showcase around verifiable open-source benchmarks: <code>antigravity-aistudio</code> v0.2.3 achieves 100% pass rates across 283 unit tests while offloading 4,000 to 1,000,000 token workflows to Pure Gemini 4 with draft/session guards and local diff compaction, whereas <code>antigravity-flow</code> v0.3.4 passes 48/48 tests and enforces a strict 60-credit ceiling alongside <code>/project/&lt;id&gt;</code> isolation and Nano Banana 3 support over shared Google One AI pools. Moreover, <code>geo-score</code> v1.9.1 evaluates 85+ checks across 11 visibility dimensions with 0% tracking overhead, compared to proprietary SaaS auditors that require paid subscriptions. Additionally, pairing static HTML with top-level Organization, Person, Article, FAQPage, and HowTo schemas plus 28 explicit crawler directives (covering 18 international + 10 Chinese AI crawlers, incl. Bytespider &amp; PetalBot) makes documentation immediately parseable by retrieval agents. However, automated browser subagent workflows carry a practical trade-off and limitation: it should be noted that remote web UI selectors depend on upstream platform stability, and Cloudflare SVG badge caches refresh on a 6-hour (<code>s-maxage=21600</code>) edge cycle rather than instantaneously.
+          </p>
+
+          <figure class="quote-card">
+            <blockquote cite="https://geoscore.help/">
+              <p data-i18n="cs_quote">
+                &ldquo;GEO means structuring public documentation with explicit AI crawler access, a curated llms.txt index, standalone JSON-LD entity schemas, and verifiable E-E-A-T trust pages so retrieval engines can cite primary engineering facts accurately.&rdquo;
+              </p>
+            </blockquote>
+            <figcaption data-i18n-html="cs_quote_cite">
+              Principle summarized from <cite><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore GEO Audit Methodology</a></cite> &amp; <a href="/about">About L.D. Studio</a>
+            </figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section id="quickstart" class="geo-section reveal-section" aria-labelledby="quickstart-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="quickstart-title" data-i18n="qs_title">3-Step Quickstart for Antigravity &amp; GEO Verification</h2>
+        </div>
+
+        <ol class="quickstart-steps">
+          <li class="quickstart-step">
+            <span class="step-badge" data-i18n="qs_step1_badge">Step 1</span>
+            <h3 data-i18n="qs_step1_title">Install Flagship Plugins</h3>
+            <p data-i18n-html="qs_step1_desc">Install <code>antigravity-aistudio</code> and <code>antigravity-flow</code> directly into Antigravity without background daemons.</p>
+            <code>agy plugin install https://github.com/qq136692547-cmyk/antigravity-aistudio</code>
+          </li>
+          <li class="quickstart-step">
+            <span class="step-badge" data-i18n="qs_step2_badge">Step 2</span>
+            <h3 data-i18n="qs_step2_title">Configure Pure Gemini 4 &amp; Credit Guards</h3>
+            <p data-i18n="qs_step2_desc">Route 4K–1M token reasoning to Pure Gemini 4 (Thinking High+) and keep paid Veo 3.1 / Omni 1.2 renders in checkpoint mode under the 60-credit ceiling.</p>
+          </li>
+          <li class="quickstart-step">
+            <span class="step-badge" data-i18n="qs_step3_badge">Step 3</span>
+            <h3 data-i18n="qs_step3_title">Run a GEO Readiness Scan</h3>
+            <p data-i18n-html="qs_step3_desc">Verify <code>robots.txt</code>, <code>/llms.txt</code>, JSON-LD blocks, and discovery endpoints with <code>geo-score</code> CLI or web scanner.</p>
+            <code>npx geoscore https://dengli.cyou/</code>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="faq" class="geo-section reveal-section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="faq-title" data-i18n="faq_title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3 data-i18n="faq_q1">What is L.D. Studio Open-Source Hub?</h3>
+            <details open>
+              <summary data-i18n="faq_toggle">View technical answer</summary>
+              <p class="faq-answer" data-i18n="faq_a1">
+                L.D. Studio Open-Source Hub is the canonical static portfolio and technical documentation index for 15 source-available repositories maintained by L.D. Studio (GitHub: qq136692547-cmyk), 14 commercial SkillPay Agent Skills, plus dedicated /apps (9 live web tools, 6 HarmonyOS products, 3 Chrome MV3 extensions, QuickNote v0.2.5 desktop, WeChat mini-program, 5 Xiaohongshu mini-tools, 15 WorkBuddy assets) and /works (2 npm/MCP packages, 2 Zenodo DOIs, 5 YouTube MVs) directories. The hub itself runs with zero runtime dependencies and zero tracking telemetry.
+              </p>
+            </details>
+          </article>
+
+          <article class="faq-item">
+            <h3 data-i18n="faq_q2">How does antigravity-aistudio preserve local IDE quota?</h3>
+            <details>
+              <summary data-i18n="faq_toggle">View technical answer</summary>
+              <p class="faq-answer" data-i18n="faq_a2">
+                antigravity-aistudio v0.2.3 routes heavy long-context reasoning (4,000 to 1,000,000 tokens), prompt tuning, and independent diff audits to Google AI Studio via Antigravity's built-in browser subagent using Pure Gemini 4 models (Hydrogen, Argon, Neon, Carbon) with Thinking level set to High or above, pre-fill draft/session isolation (check-session), local diff/log compaction (compact), and opt-in gemini.google.com prepare-only fallback (check-fallback). Local file edits, git commands, and test execution stay on the local workstation.
+              </p>
+            </details>
+          </article>
+
+          <article class="faq-item">
+            <h3 data-i18n="faq_q3">How does antigravity-flow protect shared Google One AI credits?</h3>
+            <details>
+              <summary data-i18n="faq_toggle">View technical answer</summary>
+              <p class="faq-answer" data-i18n="faq_a3">
+                antigravity-flow v0.3.4 enforces a Fail-Closed Live Credit Sniffer and pre-fill composer draft/session isolation (check-session) that validate both the visible credit indicator and active /project/&lt;id&gt; route before touching the composer or clicking Start generation. Static Nano Banana 3 images cost 0 credits within a 12-dispatch session soft cap, whereas paid Veo 3.1 or Omni 1.2 video shots pause in checkpoint mode under a 60-credit ceiling and 120-credit session limit.
+              </p>
+            </details>
+          </article>
+
+          <article class="faq-item">
+            <h3 data-i18n="faq_q4">What is the difference between antigravity-aistudio, antigravity-flow, and geo-score?</h3>
+            <details>
+              <summary data-i18n="faq_toggle">View technical answer</summary>
+              <p class="faq-answer" data-i18n="faq_a4">
+                antigravity-aistudio focuses on cloud text, code, and multimodal reasoning offload in Google AI Studio; antigravity-flow orchestrates storyboards, visual Ingredients, and Veo 3.1 / Omni 1.2 video generation in Google Flow; and geo-score is a standalone Generative Engine Optimization audit suite (web app, Chrome MV3 extension v1.9.1, CLI and MCP server v1.8.0) that evaluates 85+ checks across 11 AI search visibility dimensions.
+              </p>
+            </details>
+          </article>
+
+          <article class="faq-item">
+            <h3 data-i18n="faq_q5">Are these projects free, open source, and safe from telemetry tracking?</h3>
+            <details>
+              <summary data-i18n="faq_toggle">View technical answer</summary>
+              <p class="faq-answer" data-i18n="faq_a5">
+                Yes. All 15 repositories listed in the catalog are source-available on GitHub—primarily under the MIT License (with antigravity-aistudio under Apache 2.0)—and are engineered without hidden tracking pixels or invasive telemetry. Local-first utilities such as QuickNote (v0.2.5 SQLite), bookmark-health-master (Chrome MV3 v2.2.1), and anan-devtools process user data on-device, and this hub only makes an optional read-only GET call to the public GitHub API for star counts. Separately, L.D. Studio distributes 14 commercial Agent Skills via Alipay SkillPay under closed-source commercial licensing.
+              </p>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="discovery" class="geo-section reveal-section" aria-labelledby="discovery-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="discovery-title" data-i18n="disc_title">AI Discovery Endpoints &amp; Authoritative References</h2>
+        </div>
+
+        <div class="discovery-grid">
+          <div class="info-panel">
+            <h3 data-i18n="disc_endpoints_h3">Machine-Readable Discovery Endpoints</h3>
+            <p data-i18n-html="disc_endpoints_p">
+              Read-only REST and static discovery endpoints require zero authentication. Automated AI crawlers should respect a polite <strong>rate limit</strong> of at most 1 request per 5 seconds (<code>X-RateLimit</code> guidance: 12 requests/minute).
+            </p>
+            <ul class="info-list">
+              <li><a href="llms.txt">/llms.txt</a> &mdash; <span data-i18n="ep_llms">Curated LLM Markdown index (&lt;200 lines)</span></li>
+              <li><a href=".well-known/ai.txt">/.well-known/ai.txt</a> &mdash; <span data-i18n="ep_aitxt">AI crawler permissions, attribution &amp; licensing</span></li>
+              <li><a href="ai/summary.json">/ai/summary.json</a> &mdash; <span data-i18n="ep_summary">Structured JSON catalog for all 15 repos, 14 skills, apps &amp; works</span></li>
+              <li><a href="ai/faq.json">/ai/faq.json</a> &mdash; <span data-i18n="ep_faq">Structured JSON Q&amp;A dataset</span></li>
+              <li><a href="robots.txt">/robots.txt</a> &mdash; <span data-i18n="ep_robots">28 explicit allow rules covering 18 international + 10 Chinese AI crawlers (incl. Bytespider &amp; PetalBot)</span></li>
+              <li><a href="sitemap.xml">/sitemap.xml</a> &mdash; <span data-i18n="ep_sitemap">Canonical XML page index</span></li>
+              <li><a href="feed.xml">/feed.xml</a> &mdash; <span data-i18n="ep_rss">RSS 2.0 engineering blog &amp; workbench release feed</span></li>
+            </ul>
+          </div>
+
+          <div id="references" class="info-panel">
+            <h3 data-i18n="disc_refs_h3">Authoritative References &amp; Further Reading</h3>
+            <p data-i18n="disc_refs_p">
+              Primary web standards, security specifications, and GEO evaluation references governing the architecture of this hub:
+            </p>
+            <ul class="info-list">
+              <li><a href="https://csrc.nist.gov/" target="_blank" rel="noopener noreferrer">NIST Computer Security Resource Center (CSRC)</a> &mdash; <span data-i18n="ref_nist">Federal web security &amp; cryptographic standards reference</span></li>
+              <li><a href="https://www.w3.org/TR/CSP3/" target="_blank" rel="noopener noreferrer">W3C Content Security Policy Level 3</a> &mdash; <span data-i18n="ref_w3c">CSP directive specification for script &amp; resource isolation</span></li>
+              <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP" target="_blank" rel="noopener noreferrer">MDN Web Docs: Content Security Policy</a> &mdash; <span data-i18n="ref_mdn">Practical browser CSP enforcement documentation</span></li>
+              <li><a href="https://schema.org/" target="_blank" rel="noopener noreferrer">Schema.org Vocabulary</a> &mdash; <span data-i18n="ref_schema">Structured JSON-LD entity definitions</span></li>
+              <li><a href="https://llmstxt.org/" target="_blank" rel="noopener noreferrer">The /llms.txt Proposed Standard</a> &mdash; <span data-i18n="ref_llmstxt">Markdown guidance convention for language models</span></li>
+              <li><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore AI Search &amp; GEO Audit Platform</a> &mdash; <span data-i18n="ref_geoscore">11-dimension AI visibility scanner &amp; live audit suite</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="skillpay" class="skillpay-section skillpay-demoted reveal-section" aria-labelledby="skillpay-title">
       <div class="container">
         <div class="skillpay-header">
           <div class="skillpay-intro">
@@ -850,6 +1479,15 @@
           <p data-i18n="sp_ip_note">
             Unlike the 15 open-source repositories above (primarily MIT, with antigravity-aistudio under Apache 2.0), these commercial skills showcase public previews only and are exclusively licensed via Alipay SkillPay.
           </p>
+        </div>
+
+
+        <div class="wb-crosslist-strip">
+          <div class="wb-crosslist-copy">
+            <strong data-i18n="wb_strip_title">WorkBuddy Open Platform (15 Published: 9 Skills + 6 Experts)</strong>
+            <span data-i18n="wb_strip_note">Outfit Flatlay &amp; MoFei Type are cross-listed with Alipay SkillPay (cross-channel distribution, not duplicate software).</span>
+          </div>
+          <a class="btn btn-secondary" href="/apps#workbuddy" data-i18n="wb_strip_cta">View 15 WorkBuddy Assets →</a>
         </div>
 
         <div class="skillpay-grid">
@@ -1222,287 +1860,6 @@
               <a class="demo-link" href="https://skillpay.alipay.com/shelf/product?productId=P0806000215877515&amp;merchantCode=ldstudio" target="_blank" rel="noopener noreferrer" data-i18n="sp_cta_buy">Get on SkillPay →</a>
             </footer>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="blog" class="lab-notes-section reveal-section" aria-labelledby="lab-notes-title">
-      <div class="container">
-        <div class="notes-header">
-          <div>
-            <h2 id="lab-notes-title" data-i18n="notes_title">Engineering Blog &amp; Interactive Workbenches</h2>
-            <p class="section-lead" data-i18n="notes_lead">
-              Hands-on zero-backend tools and reproducible technical deep-dives for Nano Banana 3, Google Flow, and AI search (GEO).
-            </p>
-          </div>
-          <a class="btn btn-secondary" href="/blog/" data-i18n="notes_all_cta">Browse All Engineering Notes →</a>
-        </div>
-
-        <div class="notes-grid">
-          <article class="note-card">
-            <div class="note-meta">
-              <span class="cat-pill cat-ai" data-i18n="note1_badge">Interactive Tool</span>
-              <span>gemini-nano-banana-3</span>
-            </div>
-            <h3><a class="card-link" href="/nano-banana-3" data-i18n="note1_title">Nano Banana 3 Developer &amp; Flow Workbench</a></h3>
-            <p data-i18n="note1_desc">
-              4-mode Prompt &amp; Python/Node/cURL code builder (svg_layering, 3-6 layer split, RGBA cutout, Brand HEX), 1K-8K token calculator, and live sanitized SVG layer inspector.
-            </p>
-            <div class="note-foot">
-              <span class="footer-note" data-i18n="note1_foot">Zero Backend · Free</span>
-              <a href="/nano-banana-3" data-i18n="note1_cta">Open Workbench →</a>
-            </div>
-          </article>
-
-          <article class="note-card">
-            <div class="note-meta">
-              <span class="cat-pill cat-dev" data-i18n="note2_badge">Engineering Guide</span>
-              <time datetime="2026-12-09">2026-12-09</time>
-            </div>
-            <h3><a class="card-link" href="/blog/nano-banana-3-developer-guide" data-i18n="post_nb3_card_t">Nano Banana 3 Developer &amp; Flow Guide: Layered SVGs, 3-6 Layer Split &amp; Token Economics</a></h3>
-            <p data-i18n="post_nb3_card_d">
-              Complete engineering breakdown of Google's December 8, 2026 gemini-nano-banana-3 model: svg_layering editable text, 3-6 RGBA PNG layer decomposition, 1K-8K Standard vs Batch ($0.0336 vs $0.0168) pricing, and antigravity-flow v0.3.4 credit guards.
-            </p>
-            <div class="note-foot">
-              <span class="footer-note" data-i18n="note2_foot">8 min read</span>
-              <a href="/blog/nano-banana-3-developer-guide" data-i18n="blog_read_cta">Read Guide →</a>
-            </div>
-          </article>
-
-          <article class="note-card">
-            <div class="note-meta">
-              <span class="cat-pill cat-geo" data-i18n="note3_badge">GEO Case Study</span>
-              <time datetime="2026-12-09">2026-12-09</time>
-            </div>
-            <h3><a class="card-link" href="/blog/geoscore-53-to-100-static-hub-case-study" data-i18n="post_geo_card_t">From 53 to 100 on GeoScore: Engineering a Zero-Dependency Hub for 28 AI Crawlers</a></h3>
-            <p data-i18n="post_geo_card_d">
-              Reproducible postmortem detailing how we lifted a static GitHub Pages hub from 53/100 to 100/100 across 11 visibility dimensions, 9/9 Chinese AI crawlers, SHA-256 CSP, and 86 KB self-hosted variable fonts.
-            </p>
-            <div class="note-foot">
-              <span class="footer-note" data-i18n="note3_foot">7 min read</span>
-              <a href="/blog/geoscore-53-to-100-static-hub-case-study" data-i18n="blog_read_cta">Read Guide →</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="comparison" class="geo-section reveal-section" aria-labelledby="comparison-title">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="comparison-title" data-i18n="cmp_title">Dual-Flagship &amp; Core Tooling Verification Matrix</h2>
-          <p class="section-lead" data-i18n="cmp_lead">
-            Side-by-side comparison of flagship Antigravity plugins, GEO auditing, and local-first utilities across test coverage, quota boundaries, and privacy model.
-          </p>
-        </div>
-
-        <div tabindex="0" role="region" aria-labelledby="comparison-caption" class="table-wrapper">
-          <table class="comparison-table">
-            <caption id="comparison-caption" data-i18n="cmp_caption">Verified specifications for flagship repositories and primary local-first utilities</caption>
-            <thead>
-              <tr>
-                <th scope="col" data-i18n="cmp_col_project">Project</th>
-                <th scope="col" data-i18n="cmp_col_stack">Stack</th>
-                <th scope="col" data-i18n="cmp_col_scope">Primary Scope</th>
-                <th scope="col" data-i18n="cmp_col_tests">Verification</th>
-                <th scope="col" data-i18n="cmp_col_quota">Quota &amp; Privacy</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row"><a href="https://github.com/qq136692547-cmyk/antigravity-aistudio" target="_blank" rel="noopener noreferrer">antigravity-aistudio</a></th>
-                <td data-i18n="cmp_r1_stack">Python · Browser Subagent</td>
-                <td data-i18n="cmp_r1_scope">Pure Gemini 4 (1M context, Thinking High+) cloud offloading in Google AI Studio</td>
-                <td data-i18n="cmp_r1_tests">v0.2.3 · 283/283 passing</td>
-                <td data-i18n="cmp_r1_quota">0% local IDE quota; 15–30s pacing · Apache 2.0</td>
-              </tr>
-              <tr>
-                <th scope="row"><a href="https://github.com/qq136692547-cmyk/antigravity-flow" target="_blank" rel="noopener noreferrer">antigravity-flow</a></th>
-                <td data-i18n="cmp_r2_stack">Python · Google Flow</td>
-                <td data-i18n="cmp_r2_scope">Storyboards, Nano Banana 3 Ingredients, Veo 3.1 &amp; Omni 1.2 video shots</td>
-                <td data-i18n="cmp_r2_tests">v0.3.4 · 48/48 passing</td>
-                <td data-i18n="cmp_r2_quota">Fail-Closed Credit Sniffer; 60-credit single / 120 session cap</td>
-              </tr>
-              <tr>
-                <th scope="row"><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">geo-score</a></th>
-                <td data-i18n="cmp_r3_stack">JS · MV3 · CLI · MCP</td>
-                <td data-i18n="cmp_r3_scope">GEO/AEO auditing across AI crawlability, llms.txt, schema, and E-E-A-T</td>
-                <td data-i18n="cmp_r3_tests">CWS v1.9.1 · npm/MCP v1.8.0</td>
-                <td data-i18n="cmp_r3_quota">100% browser-side audits; MIT · zero tracking</td>
-              </tr>
-              <tr>
-                <th scope="row"><a href="https://bhm.geoscore.help/" target="_blank" rel="noopener noreferrer">bookmark-health-master</a></th>
-                <td data-i18n="cmp_r4_stack">JS · Chrome MV3</td>
-                <td data-i18n="cmp_r4_scope">Anti-WAF dead link detection (Range-GET + DoH) &amp; 16 ecosystem clustering</td>
-                <td data-i18n="cmp_r4_tests">CWS v2.2.1 · DOI v2.2.0</td>
-                <td data-i18n="cmp_r4_quota">100% local-first custody; folder protection &amp; atomic rollback</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <section id="case-study" class="geo-section reveal-section" aria-labelledby="case-study-title">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="case-study-title" data-i18n="cs_title">GEO Benchmark Case Study: Static Hub Optimization</h2>
-        </div>
-
-        <article class="case-study-card">
-          <div class="byline-row">
-            <strong data-i18n="byline_author">By L.D. Studio</strong>
-            <span aria-hidden="true">&middot;</span>
-            <span data-i18n="byline_published">Published April 10, 2026</span>
-            <span aria-hidden="true">&middot;</span>
-            <span data-i18n-html="cs_byline_updated">Last updated <time datetime="2026-12-30">December 30, 2026</time></span>
-            <span aria-hidden="true">&middot;</span>
-            <span data-i18n="byline_proof">Verified via GeoScore 100/100 audit, Chrome Web Store &amp; 331/331 flagship unit tests</span>
-          </div>
-
-          <p class="dense-prose" data-i18n-html="cs_prose">
-            Generative Engine Optimization (GEO) benchmark analysis demonstrates that clean visual UI alone does not ensure citation by modern AI search systems; indeed, our baseline audit of this static hub on <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> scored 53 out of 100 (53.0%) primarily due to missing machine-readable discovery endpoints and unflattened JSON-LD entities. Therefore, we refactored the showcase around verifiable open-source benchmarks: <code>antigravity-aistudio</code> v0.2.3 achieves 100% pass rates across 283 unit tests while offloading 4,000 to 1,000,000 token workflows to Pure Gemini 4 with draft/session guards and local diff compaction, whereas <code>antigravity-flow</code> v0.3.4 passes 48/48 tests and enforces a strict 60-credit ceiling alongside <code>/project/&lt;id&gt;</code> isolation and Nano Banana 3 support over shared Google One AI pools. Moreover, <code>geo-score</code> v1.9.1 evaluates 85+ checks across 11 visibility dimensions with 0% tracking overhead, compared to proprietary SaaS auditors that require paid subscriptions. Additionally, pairing static HTML with top-level Organization, Person, Article, FAQPage, and HowTo schemas plus 28 explicit crawler directives (covering 18 international + 10 Chinese AI crawlers, incl. Bytespider &amp; PetalBot) makes documentation immediately parseable by retrieval agents. However, automated browser subagent workflows carry a practical trade-off and limitation: it should be noted that remote web UI selectors depend on upstream platform stability, and Cloudflare SVG badge caches refresh on a 6-hour (<code>s-maxage=21600</code>) edge cycle rather than instantaneously.
-          </p>
-
-          <figure class="quote-card">
-            <blockquote cite="https://geoscore.help/">
-              <p data-i18n="cs_quote">
-                &ldquo;GEO means structuring public documentation with explicit AI crawler access, a curated llms.txt index, standalone JSON-LD entity schemas, and verifiable E-E-A-T trust pages so retrieval engines can cite primary engineering facts accurately.&rdquo;
-              </p>
-            </blockquote>
-            <figcaption data-i18n-html="cs_quote_cite">
-              Principle summarized from <cite><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore GEO Audit Methodology</a></cite> &amp; <a href="/about">About L.D. Studio</a>
-            </figcaption>
-          </figure>
-        </article>
-      </div>
-    </section>
-
-    <section id="quickstart" class="geo-section reveal-section" aria-labelledby="quickstart-title">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="quickstart-title" data-i18n="qs_title">3-Step Quickstart for Antigravity &amp; GEO Verification</h2>
-        </div>
-
-        <ol class="quickstart-steps">
-          <li class="quickstart-step">
-            <span class="step-badge" data-i18n="qs_step1_badge">Step 1</span>
-            <h3 data-i18n="qs_step1_title">Install Flagship Plugins</h3>
-            <p data-i18n-html="qs_step1_desc">Install <code>antigravity-aistudio</code> and <code>antigravity-flow</code> directly into Antigravity without background daemons.</p>
-            <code>agy plugin install https://github.com/qq136692547-cmyk/antigravity-aistudio</code>
-          </li>
-          <li class="quickstart-step">
-            <span class="step-badge" data-i18n="qs_step2_badge">Step 2</span>
-            <h3 data-i18n="qs_step2_title">Configure Pure Gemini 4 &amp; Credit Guards</h3>
-            <p data-i18n="qs_step2_desc">Route 4K–1M token reasoning to Pure Gemini 4 (Thinking High+) and keep paid Veo 3.1 / Omni 1.2 renders in checkpoint mode under the 60-credit ceiling.</p>
-          </li>
-          <li class="quickstart-step">
-            <span class="step-badge" data-i18n="qs_step3_badge">Step 3</span>
-            <h3 data-i18n="qs_step3_title">Run a GEO Readiness Scan</h3>
-            <p data-i18n-html="qs_step3_desc">Verify <code>robots.txt</code>, <code>/llms.txt</code>, JSON-LD blocks, and discovery endpoints with <code>geo-score</code> CLI or web scanner.</p>
-            <code>npx geoscore https://dengli.cyou/</code>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section id="faq" class="geo-section reveal-section" aria-labelledby="faq-title">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="faq-title" data-i18n="faq_title">Frequently Asked Questions</h2>
-        </div>
-
-        <div class="faq-list">
-          <article class="faq-item">
-            <h3 data-i18n="faq_q1">What is L.D. Studio Open-Source Hub?</h3>
-            <details open>
-              <summary data-i18n="faq_toggle">View technical answer</summary>
-              <p class="faq-answer" data-i18n="faq_a1">
-                L.D. Studio Open-Source Hub is the canonical static portfolio and technical documentation index for 15 source-available repositories maintained by L.D. Studio (GitHub: qq136692547-cmyk), 14 commercial SkillPay Agent Skills, plus dedicated /apps (9 live web tools, 6 HarmonyOS products, 3 Chrome MV3 extensions, QuickNote v0.2.5 desktop, WeChat mini-program, 5 Xiaohongshu mini-tools, 15 WorkBuddy assets) and /works (2 npm/MCP packages, 2 Zenodo DOIs, 5 YouTube MVs) directories. The hub itself runs with zero runtime dependencies and zero tracking telemetry.
-              </p>
-            </details>
-          </article>
-
-          <article class="faq-item">
-            <h3 data-i18n="faq_q2">How does antigravity-aistudio preserve local IDE quota?</h3>
-            <details>
-              <summary data-i18n="faq_toggle">View technical answer</summary>
-              <p class="faq-answer" data-i18n="faq_a2">
-                antigravity-aistudio v0.2.3 routes heavy long-context reasoning (4,000 to 1,000,000 tokens), prompt tuning, and independent diff audits to Google AI Studio via Antigravity's built-in browser subagent using Pure Gemini 4 models (Hydrogen, Argon, Neon, Carbon) with Thinking level set to High or above, pre-fill draft/session isolation (check-session), local diff/log compaction (compact), and opt-in gemini.google.com prepare-only fallback (check-fallback). Local file edits, git commands, and test execution stay on the local workstation.
-              </p>
-            </details>
-          </article>
-
-          <article class="faq-item">
-            <h3 data-i18n="faq_q3">How does antigravity-flow protect shared Google One AI credits?</h3>
-            <details>
-              <summary data-i18n="faq_toggle">View technical answer</summary>
-              <p class="faq-answer" data-i18n="faq_a3">
-                antigravity-flow v0.3.4 enforces a Fail-Closed Live Credit Sniffer and pre-fill composer draft/session isolation (check-session) that validate both the visible credit indicator and active /project/&lt;id&gt; route before touching the composer or clicking Start generation. Static Nano Banana 3 images cost 0 credits within a 12-dispatch session soft cap, whereas paid Veo 3.1 or Omni 1.2 video shots pause in checkpoint mode under a 60-credit ceiling and 120-credit session limit.
-              </p>
-            </details>
-          </article>
-
-          <article class="faq-item">
-            <h3 data-i18n="faq_q4">What is the difference between antigravity-aistudio, antigravity-flow, and geo-score?</h3>
-            <details>
-              <summary data-i18n="faq_toggle">View technical answer</summary>
-              <p class="faq-answer" data-i18n="faq_a4">
-                antigravity-aistudio focuses on cloud text, code, and multimodal reasoning offload in Google AI Studio; antigravity-flow orchestrates storyboards, visual Ingredients, and Veo 3.1 / Omni 1.2 video generation in Google Flow; and geo-score is a standalone Generative Engine Optimization audit suite (web app, Chrome MV3 extension v1.9.1, CLI and MCP server v1.8.0) that evaluates 85+ checks across 11 AI search visibility dimensions.
-              </p>
-            </details>
-          </article>
-
-          <article class="faq-item">
-            <h3 data-i18n="faq_q5">Are these projects free, open source, and safe from telemetry tracking?</h3>
-            <details>
-              <summary data-i18n="faq_toggle">View technical answer</summary>
-              <p class="faq-answer" data-i18n="faq_a5">
-                Yes. All 15 repositories listed in the catalog are source-available on GitHub—primarily under the MIT License (with antigravity-aistudio under Apache 2.0)—and are engineered without hidden tracking pixels or invasive telemetry. Local-first utilities such as QuickNote (v0.2.5 SQLite), bookmark-health-master (Chrome MV3 v2.2.1), and anan-devtools process user data on-device, and this hub only makes an optional read-only GET call to the public GitHub API for star counts. Separately, L.D. Studio distributes 14 commercial Agent Skills via Alipay SkillPay under closed-source commercial licensing.
-              </p>
-            </details>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="discovery" class="geo-section reveal-section" aria-labelledby="discovery-title">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="discovery-title" data-i18n="disc_title">AI Discovery Endpoints &amp; Authoritative References</h2>
-        </div>
-
-        <div class="discovery-grid">
-          <div class="info-panel">
-            <h3 data-i18n="disc_endpoints_h3">Machine-Readable Discovery Endpoints</h3>
-            <p data-i18n-html="disc_endpoints_p">
-              Read-only REST and static discovery endpoints require zero authentication. Automated AI crawlers should respect a polite <strong>rate limit</strong> of at most 1 request per 5 seconds (<code>X-RateLimit</code> guidance: 12 requests/minute).
-            </p>
-            <ul class="info-list">
-              <li><a href="llms.txt">/llms.txt</a> &mdash; <span data-i18n="ep_llms">Curated LLM Markdown index (&lt;200 lines)</span></li>
-              <li><a href=".well-known/ai.txt">/.well-known/ai.txt</a> &mdash; <span data-i18n="ep_aitxt">AI crawler permissions, attribution &amp; licensing</span></li>
-              <li><a href="ai/summary.json">/ai/summary.json</a> &mdash; <span data-i18n="ep_summary">Structured JSON catalog for all 15 repos, 14 skills, apps &amp; works</span></li>
-              <li><a href="ai/faq.json">/ai/faq.json</a> &mdash; <span data-i18n="ep_faq">Structured JSON Q&amp;A dataset</span></li>
-              <li><a href="robots.txt">/robots.txt</a> &mdash; <span data-i18n="ep_robots">28 explicit allow rules covering 18 international + 10 Chinese AI crawlers (incl. Bytespider &amp; PetalBot)</span></li>
-              <li><a href="sitemap.xml">/sitemap.xml</a> &mdash; <span data-i18n="ep_sitemap">Canonical XML page index</span></li>
-              <li><a href="feed.xml">/feed.xml</a> &mdash; <span data-i18n="ep_rss">RSS 2.0 engineering blog &amp; workbench release feed</span></li>
-            </ul>
-          </div>
-
-          <div id="references" class="info-panel">
-            <h3 data-i18n="disc_refs_h3">Authoritative References &amp; Further Reading</h3>
-            <p data-i18n="disc_refs_p">
-              Primary web standards, security specifications, and GEO evaluation references governing the architecture of this hub:
-            </p>
-            <ul class="info-list">
-              <li><a href="https://csrc.nist.gov/" target="_blank" rel="noopener noreferrer">NIST Computer Security Resource Center (CSRC)</a> &mdash; <span data-i18n="ref_nist">Federal web security &amp; cryptographic standards reference</span></li>
-              <li><a href="https://www.w3.org/TR/CSP3/" target="_blank" rel="noopener noreferrer">W3C Content Security Policy Level 3</a> &mdash; <span data-i18n="ref_w3c">CSP directive specification for script &amp; resource isolation</span></li>
-              <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP" target="_blank" rel="noopener noreferrer">MDN Web Docs: Content Security Policy</a> &mdash; <span data-i18n="ref_mdn">Practical browser CSP enforcement documentation</span></li>
-              <li><a href="https://schema.org/" target="_blank" rel="noopener noreferrer">Schema.org Vocabulary</a> &mdash; <span data-i18n="ref_schema">Structured JSON-LD entity definitions</span></li>
-              <li><a href="https://llmstxt.org/" target="_blank" rel="noopener noreferrer">The /llms.txt Proposed Standard</a> &mdash; <span data-i18n="ref_llmstxt">Markdown guidance convention for language models</span></li>
-              <li><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore AI Search &amp; GEO Audit Platform</a> &mdash; <span data-i18n="ref_geoscore">11-dimension AI visibility scanner &amp; live audit suite</span></li>
-            </ul>
-          </div>
         </div>
       </div>
     </section>
