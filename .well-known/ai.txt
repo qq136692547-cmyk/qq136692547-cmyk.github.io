@@ -1,5 +1,5 @@
 # AI Crawler Policy — L.D. Studio Open-Source Hub (dengli.cyou)
-# Last-Updated: 2026-12-16
+# Last-Updated: 2026-12-30
 # This file declares how AI crawlers and agents may discover, index, and cite this site.
 
 # ============================================================
@@ -29,14 +29,22 @@ You may NOT:
   - Exceed a polite crawl rate limit of 1 request per 5 seconds (12 requests/minute)
 
 # ============================================================
-# 4. AI Discovery Endpoints
+# 4. Canonical Pages & AI Discovery Endpoints
 # ============================================================
+Human & AI-readable routes:
+  - /                  — Open-Source Hub (15 repos, 14 SkillPay skills)
+  - /apps              — Live apps directory (9 web, 6 HarmonyOS, desktop, 3 Chrome MV3, WeChat)
+  - /works             — npm/MCP packages, 2 Zenodo DOIs, dataset repos & 5 YouTube MVs
+  - /nano-banana-3     — Zero-backend Nano Banana 3 SVG & token workbench
+  - /blog/             — Engineering blog & benchmarks
+  - /about             — Maintainer profile & verified Google for Education credential
+
 Structured machine-readable endpoints available without authentication:
   - /llms.txt          — Curated Markdown overview for LLMs
   - /ai/summary.json   — Structured JSON project & endpoint catalog
   - /ai/faq.json       — Structured JSON FAQ dataset
   - /sitemap.xml       — Canonical XML sitemap
-  - /feed.xml          — RSS 2.0 engineering blog & workbench feed
+  - /feed.xml          — RSS 2.0 engineering blog & directory release feed
   - /robots.txt        — Explicit AI crawler permissions
 
 # ============================================================

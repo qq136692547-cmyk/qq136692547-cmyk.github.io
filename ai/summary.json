@@ -1,16 +1,16 @@
 {
   "$schema": "https://geoscore.help/ai/schema/summary.v1.json",
-  "version": "1.2.0",
+  "version": "2.0.0",
   "site": {
     "name": "L.D. Studio Open-Source Hub",
     "url": "https://dengli.cyou/",
-    "tagline": "Pragmatic AI plugins, local-first developer tools, AI Search (GEO) auditing, and commerce utilities.",
-    "description": "Official open-source engineering hub by L.D. Studio (GitHub: qq136692547-cmyk) featuring 12 source-available projects with zero runtime dependencies, zero tracking telemetry, and production-tested workflows including antigravity-aistudio v0.2.3, antigravity-flow v0.3.4 (Nano Banana 3), and geo-score v1.9, plus a Nano Banana 3 Workbench and Engineering Blog.",
-    "category": "Open-Source Developer Hub / AI Workflow Engineering",
+    "tagline": "Pragmatic AI plugins, local-first tools, cross-platform apps, AI Search (GEO) auditing, and open creative works.",
+    "description": "Official hub by L.D. Studio (GitHub: qq136692547-cmyk) featuring 15 open-source repositories, 14 commercial SkillPay skills, 9 live web tools, 6 HarmonyOS products (7 releases), QuickNote v0.2.5 desktop, 3 Chrome MV3 extensions, 1 WeChat mini-program, 2 npm/MCP packages, 2 Zenodo DOIs, and 5 official YouTube MVs & Shorts.",
+    "category": "Open-Source Developer Hub / Cross-Platform Software Studio",
     "audience": "Software engineers, AI workflow architects, technical founders, GEO/SEO practitioners, and online commerce operators",
     "language": "en",
     "languages": ["en", "zh-CN"],
-    "license": "MIT / Apache-2.0 (code) / CC BY-SA 4.0 (documentation)"
+    "license": "MIT / Apache-2.0 (code) / CC BY-SA 4.0 (documentation) / CC BY 4.0 (Zenodo DOIs)"
   },
   "publisher": {
     "name": "L.D. Studio",
@@ -19,7 +19,9 @@
     "url": "https://dengli.cyou/",
     "about_url": "https://dengli.cyou/about",
     "github": "https://github.com/qq136692547-cmyk",
+    "youtube": "https://www.youtube.com/channel/UCmkfmdO61qwfnIW_plYQP_g",
     "skillpay_storefront": "https://skillpay.alipay.com/public/ldstudio",
+    "gumroad_storefront": "https://dengli.gumroad.com/",
     "credentials": [
       {
         "name": "Gemini Certified University Student",
@@ -36,201 +38,111 @@
     "name": "L.D. Studio｜AI Skill 工坊",
     "platform": "Alipay SkillPay",
     "url": "https://skillpay.alipay.com/public/ldstudio",
-    "ip_policy": "Closed-source commercial Agent Skills exclusively licensed and delivered via Alipay SkillPay (core prompts, rulebases, and scripts are not published in open-source repositories).",
+    "live_count": 14,
+    "ip_policy": "Closed-source commercial Agent Skills exclusively licensed and delivered via Alipay SkillPay.",
     "products": [
-      {
-        "id": "P0806000216809882",
-        "name": "公众号一键排版台｜12套主题无损导出",
-        "model": "buyout",
-        "price_cny": 6.9,
-        "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000216809882&merchantCode=ldstudio"
-      },
-      {
-        "id": "P0806000216809893",
-        "name": "小红书公众号视觉导演｜分镜封面提示词",
-        "model": "buyout",
-        "price_cny": 39.9,
-        "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000216809893&merchantCode=ldstudio"
-      },
-      {
-        "id": "P0806000216809935",
-        "name": "爆款图文总编终审｜去AI味+标题门禁",
-        "model": "subscription_monthly",
-        "price_cny": 29.9,
-        "free_trials": 5,
-        "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000216809935&merchantCode=ldstudio"
-      },
-      {
-        "id": "P0806000215879631",
-        "name": "AI搜索收录GEO｜大模型引文体检修复",
-        "model": "buyout",
-        "price_cny": 29.9,
-        "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000215879631&merchantCode=ldstudio"
-      },
-      {
-        "id": "P0806000215873155",
-        "name": "墨扉字影 v2.0｜人像花字封面生成器",
-        "model": "buyout",
-        "price_cny": 9.9,
-        "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000215873155&merchantCode=ldstudio"
-      },
-      {
-        "id": "P0806000215877515",
-        "name": "穿搭衣影",
-        "model": "buyout",
-        "price_cny": 2.9,
-        "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000215877515&merchantCode=ldstudio"
-      }
+      { "id": "P0806000216809882", "name": "公众号一键排版台｜12套主题免手调导出", "model": "buyout", "price_cny": 6.9, "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000216809882&merchantCode=ldstudio" },
+      { "id": "P0806000216809893", "name": "小红书公众号视觉导演｜分镜封面提示词", "model": "buyout", "price_cny": 39.9, "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000216809893&merchantCode=ldstudio" },
+      { "id": "P0806000216809935", "name": "爆款图文总编终审｜去AI味+标题门禁", "model": "subscription_monthly", "price_cny": 29.9, "free_trials": 5, "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000216809935&merchantCode=ldstudio" },
+      { "id": "P0806000215879631", "name": "AI搜索收录GEO｜大模型引文体检修复", "model": "buyout", "price_cny": 29.9, "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000215879631&merchantCode=ldstudio" },
+      { "id": "P0806000215873155", "name": "墨扉字影 v2.0｜人像花字封面生成器", "model": "buyout", "price_cny": 9.9, "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000215873155&merchantCode=ldstudio" },
+      { "id": "P0806000215877515", "name": "穿搭衣影", "model": "buyout", "price_cny": 2.9, "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000215877515&merchantCode=ldstudio" },
+      { "id": "P0806000216815863", "name": "商业演示信息图工坊｜一键直出PPT", "model": "buyout", "price_cny": 49.9, "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000216815863&merchantCode=ldstudio" },
+      { "id": "P0806000216815867", "name": "出海双语精翻｜母语级技术长文工坊", "model": "subscription_monthly", "price_cny": 19.9, "free_trials": 5, "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000216815867&merchantCode=ldstudio" },
+      { "id": "P0806000216810328", "name": "全栈代码洁癖守卫｜命名与重构审查", "model": "buyout", "price_cny": 9.9, "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000216810328&merchantCode=ldstudio" },
+      { "id": "P0806000216831361", "name": "商业合同红线审查｜风险批注谈判话术台", "model": "subscription_monthly", "price_cny": 29.9, "free_trials": 5, "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000216831361&merchantCode=ldstudio" },
+      { "id": "P0806000216831362", "name": "求职简历定投精修｜ATS匹配面试攻防", "model": "buyout", "price_cny": 19.9, "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000216831362&merchantCode=ldstudio" },
+      { "id": "P0806000216829645", "name": "AI编程需求架构台｜PRD门禁上线清单", "model": "buyout", "price_cny": 39.9, "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000216829645&merchantCode=ldstudio" },
+      { "id": "P0806000216831363", "name": "招投标废标体检台｜扫标行号溯源响应矩阵", "model": "buyout", "price_cny": 49.9, "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000216831363&merchantCode=ldstudio" },
+      { "id": "P0806000216888089", "name": "NanoBanana3电商商拍技能", "model": "buyout", "price_cny": 29.9, "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000216888089&merchantCode=ldstudio" }
     ]
   },
-  "flagship_projects": [
-    {
-      "name": "antigravity-aistudio",
-      "version": "0.2.3",
-      "stack": "Python / Antigravity Plugin",
-      "tests": "283/283 passing",
-      "summary": "Pure Gemini 4 cloud offloading and workflow automation for Google AI Studio via Antigravity browser subagent with 1M context, Thinking High+, pre-fill draft/session isolation, local diff compaction, and opt-in web fallback.",
-      "url": "https://github.com/qq136692547-cmyk/antigravity-aistudio"
-    },
-    {
-      "name": "antigravity-flow",
-      "version": "0.3.4",
-      "stack": "Python / Antigravity Plugin",
-      "tests": "48/48 passing",
-      "summary": "Production-grade AI filmmaking and multimodal generation plugin for Google Flow featuring Nano Banana 3 support, a Fail-Closed Credit Sniffer, composer draft and /project/<id> session isolation, Veo 3.1 and Omni 1.2 grammar, and a 60-credit single-action pool ceiling.",
-      "url": "https://github.com/qq136692547-cmyk/antigravity-flow"
-    },
-    {
-      "name": "geo-score",
-      "version": "1.9",
-      "stack": "JavaScript / Astro / Chrome MV3 / CLI / MCP",
-      "tests": "85+ checks across 11 dimensions",
-      "summary": "Open-source Generative Engine Optimization (GEO/AEO) audit suite with live web scanner, Chrome Extension v1.9, CLI, and MCP server.",
-      "url": "https://github.com/qq136692547-cmyk/geo-score",
-      "live_url": "https://geoscore.help/"
-    }
+  "web_tools": [
+    { "name": "L.D. Studio Hub", "url": "https://dengli.cyou/" },
+    { "name": "GeoScore", "url": "https://geoscore.help/", "privacy": "https://geoscore.help/privacy/" },
+    { "name": "TTCalc", "url": "https://ttcalc.shop/", "privacy": "https://ttcalc.shop/privacy/" },
+    { "name": "QuickNote", "url": "https://anan.lat/", "privacy": "https://anan.lat/#privacy" },
+    { "name": "Bookmark Health Master", "url": "https://bhm.geoscore.help/", "privacy": "https://bhm.geoscore.help/privacy" },
+    { "name": "AiKanPan", "url": "https://aikanpan.top/", "privacy": "https://aikanpan.top/privacy/" },
+    { "name": "AnAn DevTools", "url": "https://anan.zh.kg/", "privacy": "https://anan.zh.kg/privacy/" },
+    { "name": "FBATools", "url": "https://fbatools.zh.kg/", "privacy": "https://fbatools.zh.kg/privacy/" },
+    { "name": "Footage Retention Sentinel", "url": "https://sentinel.dengli.cyou/", "free_tool": "https://sentinel.dengli.cyou/generator/", "gumroad_clause_pack": "https://dengli.gumroad.com/l/awlbzb" }
   ],
+  "chrome_extensions": [
+    { "name": "GeoScore", "version": "1.9.1", "url": "https://chromewebstore.google.com/detail/geoscore-free-geo-aeo-llm/cboppgehhkhaamcgfcikhekkdaelichn" },
+    { "name": "Bookmark Health Master", "version": "2.2.1", "url": "https://chromewebstore.google.com/detail/nomieaphhhhhikklfhmhhjcdgicaikgn" },
+    { "name": "TTCalc", "version": "1.0.1", "url": "https://chromewebstore.google.com/detail/kgjmleonecndbgdebgdfkjjdeacjncip" }
+  ],
+  "desktop_apps": [
+    { "name": "QuickNote", "version": "0.2.5", "platform": "Windows x64", "release_url": "https://github.com/qq136692547-cmyk/QuickNote/releases/tag/v0.2.5" }
+  ],
+  "harmonyos_products": [
+    { "name": "AiFuPan", "bundle": "com.aikanpan.app", "version": "1.0.17", "form": "app" },
+    { "name": "Pure2FA", "bundle": "com.auth.pure2fa", "version": "1.3.0", "form": "app", "markets": 13 },
+    { "name": "DongTaYa", "bundle": "com.atomicservice.6917612530164859483", "version": "1.6.1", "secondary_bundle": "com.dongtaya.app", "secondary_version": "1.0.0", "form": "atomic_service_and_app" },
+    { "name": "ShouNaEr Inventory", "bundle": "com.shounaer.inventory", "version": "1.1.0", "form": "app" },
+    { "name": "Daka Self-Discipline", "bundle": "com.daka.selfdiscipline", "version": "1.2.8", "form": "app" },
+    { "name": "CiYan Flashcards", "bundle": "com.flashcard.recall", "version": "1.0.7", "form": "app" }
+  ],
+  "wechat_miniprograms": [
+    { "name": "Watermark ID Photo Compressor", "appid": "wx2278de68e22ae670", "version": "1.0.3", "entry": "pages/home/home" }
+  ],
+  "npm_packages": [
+    { "name": "geoscore", "version": "1.8.0", "url": "https://www.npmjs.com/package/geoscore" },
+    { "name": "geoscore-mcp-server", "version": "1.8.0", "url": "https://www.npmjs.com/package/geoscore-mcp-server", "glama": "https://glama.ai/mcp/servers/qq136692547-cmyk/geo-score" }
+  ],
+  "zenodo_dois": [
+    { "doi": "10.5281/zenodo.25676779", "version": "1.0.0", "title": "GeoScore Open AI-Search Technical Readiness Benchmark Dataset (2026)", "license": "CC BY 4.0" },
+    { "doi": "10.5281/zenodo.25151191", "version": "2.2.0", "title": "Eliminating WAF 403/429 False Positives in Browser-Based Bookmark Dead-Link Verification via Dual-Stage Range-GET and Cloudflare JSON DoH", "license": "CC BY 4.0" }
+  ],
+  "youtube_mvs": [
+    { "title": "Gou Ai (Japanese Wagakki Rock Cover)", "type": "cover", "mv": "https://youtu.be/ZRb1yqvOCyQ", "short": "https://youtube.com/shorts/l6VJuhX4vnc" },
+    { "title": "Let Her Go (Neo-Soul Cover)", "type": "cover", "mv": "https://youtu.be/HOqKaZwqCpk", "short": "https://youtube.com/shorts/CLttbFcqbbo" },
+    { "title": "Starwish (Japanese Rock Cover)", "type": "cover", "mv": "https://youtu.be/uNWPwbm9-xE", "short": "https://youtube.com/shorts/1QzbhOPeaCM" },
+    { "title": "Evening Breeze Across the Coastline", "type": "original", "mv": "https://youtu.be/OMyCkWA67Y8", "short": "https://youtube.com/shorts/h8vqYFdnKbQ" },
+    { "title": "Snow Falls Half a Beat Late", "type": "original", "mv": "https://youtu.be/wp4UIWvCQ8I", "short": "https://youtube.com/shorts/gfuuHg0_vME" }
+  ],
+  "gumroad_catalog": {
+    "verified_commercial_links": 12,
+    "standalone_kits": 2,
+    "product_checkout_links": 10,
+    "excluded_art_prints": 2
+  },
   "projects": [
-    {
-      "name": "antigravity-flow",
-      "category": "AI & Gemini Plugins",
-      "url": "https://github.com/qq136692547-cmyk/antigravity-flow"
-    },
-    {
-      "name": "antigravity-aistudio",
-      "category": "AI & Gemini Plugins",
-      "url": "https://github.com/qq136692547-cmyk/antigravity-aistudio"
-    },
-    {
-      "name": "magpie-gemini-media-tools",
-      "category": "AI & Gemini Plugins",
-      "url": "https://github.com/qq136692547-cmyk/magpie-gemini-media-tools"
-    },
-    {
-      "name": "magpie-google-aistudio",
-      "category": "AI & Gemini Plugins",
-      "url": "https://github.com/qq136692547-cmyk/magpie-google-aistudio"
-    },
-    {
-      "name": "magpie-gemini-search",
-      "category": "AI & Gemini Plugins",
-      "url": "https://github.com/qq136692547-cmyk/magpie-gemini-search"
-    },
-    {
-      "name": "QuickNote",
-      "category": "Local-First Tools",
-      "url": "https://github.com/qq136692547-cmyk/QuickNote",
-      "live_url": "https://anan.lat/"
-    },
-    {
-      "name": "bookmark-health-master",
-      "category": "Local-First Tools",
-      "url": "https://github.com/qq136692547-cmyk/bookmark-health-master",
-      "live_url": "https://bhm.geoscore.help/",
-      "chrome_web_store": "https://chromewebstore.google.com/detail/nomieaphhhhhikklfhmhhjcdgicaikgn"
-    },
-    {
-      "name": "anan-devtools",
-      "category": "Local-First Tools",
-      "url": "https://github.com/qq136692547-cmyk/anan-devtools",
-      "live_url": "https://anan.zh.kg"
-    },
-    {
-      "name": "geo-score",
-      "category": "AI Search (GEO)",
-      "url": "https://github.com/qq136692547-cmyk/geo-score",
-      "live_url": "https://geoscore.help/"
-    },
-    {
-      "name": "deng-tts-tools",
-      "category": "Commerce & Finance",
-      "url": "https://github.com/qq136692547-cmyk/deng-tts-tools",
-      "live_url": "https://ttcalc.shop/"
-    },
-    {
-      "name": "fbatools-site",
-      "category": "Commerce & Finance",
-      "url": "https://github.com/qq136692547-cmyk/fbatools-site"
-    },
-    {
-      "name": "aikanpan-web",
-      "category": "Commerce & Finance",
-      "url": "https://github.com/qq136692547-cmyk/aikanpan-web",
-      "live_url": "https://aikanpan.top"
-    }
+    { "name": "antigravity-flow", "category": "AI & Gemini Plugins", "url": "https://github.com/qq136692547-cmyk/antigravity-flow" },
+    { "name": "antigravity-aistudio", "category": "AI & Gemini Plugins", "url": "https://github.com/qq136692547-cmyk/antigravity-aistudio" },
+    { "name": "magpie-gemini-media-tools", "category": "AI & Gemini Plugins", "url": "https://github.com/qq136692547-cmyk/magpie-gemini-media-tools" },
+    { "name": "magpie-google-aistudio", "category": "AI & Gemini Plugins", "url": "https://github.com/qq136692547-cmyk/magpie-google-aistudio" },
+    { "name": "magpie-gemini-search", "category": "AI & Gemini Plugins", "url": "https://github.com/qq136692547-cmyk/magpie-gemini-search" },
+    { "name": "QuickNote", "category": "Local-First Tools", "url": "https://github.com/qq136692547-cmyk/QuickNote", "live_url": "https://anan.lat/" },
+    { "name": "bookmark-health-master", "category": "Local-First Tools", "url": "https://github.com/qq136692547-cmyk/bookmark-health-master", "live_url": "https://bhm.geoscore.help/", "chrome_web_store": "https://chromewebstore.google.com/detail/nomieaphhhhhikklfhmhhjcdgicaikgn" },
+    { "name": "anan-devtools", "category": "Local-First Tools", "url": "https://github.com/qq136692547-cmyk/anan-devtools", "live_url": "https://anan.zh.kg" },
+    { "name": "geo-score", "category": "AI Search (GEO)", "url": "https://github.com/qq136692547-cmyk/geo-score", "live_url": "https://geoscore.help/", "chrome_web_store": "https://chromewebstore.google.com/detail/geoscore-free-geo-aeo-llm/cboppgehhkhaamcgfcikhekkdaelichn" },
+    { "name": "deng-tts-tools", "category": "Commerce & Finance", "url": "https://github.com/qq136692547-cmyk/deng-tts-tools", "live_url": "https://ttcalc.shop/", "chrome_web_store": "https://chromewebstore.google.com/detail/kgjmleonecndbgdebgdfkjjdeacjncip" },
+    { "name": "fbatools-site", "category": "Commerce & Finance", "url": "https://github.com/qq136692547-cmyk/fbatools-site", "live_url": "https://fbatools.zh.kg/" },
+    { "name": "aikanpan-web", "category": "Commerce & Finance", "url": "https://github.com/qq136692547-cmyk/aikanpan-web", "live_url": "https://aikanpan.top" },
+    { "name": "tiktok-shop-fee-data-2026", "category": "Commerce & Finance", "url": "https://github.com/qq136692547-cmyk/tiktok-shop-fee-data-2026", "live_url": "https://ttcalc.shop/" },
+    { "name": "awesome-nano-banana-3-ecommerce-svg", "category": "AI & Gemini Plugins", "url": "https://github.com/qq136692547-cmyk/awesome-nano-banana-3-ecommerce-svg", "live_url": "https://dengli.cyou/nano-banana-3" },
+    { "name": "sn-u15-image-prompt", "category": "AI & Gemini Plugins", "url": "https://github.com/qq136692547-cmyk/sn-u15-image-prompt" }
   ],
   "key_pages": [
-    {
-      "priority": 1.0,
-      "title": "L.D. Studio Open-Source Hub",
-      "url": "https://dengli.cyou/"
-    },
-    {
-      "priority": 0.9,
-      "title": "Nano Banana 3 Developer & Flow Workbench",
-      "url": "https://dengli.cyou/nano-banana-3"
-    },
-    {
-      "priority": 0.9,
-      "title": "Engineering Blog & Technical Case Studies",
-      "url": "https://dengli.cyou/blog/"
-    },
-    {
-      "priority": 0.9,
-      "title": "AI Coding Workflows from Cloud to Local: 2026 Engineering Benchmarks",
-      "url": "https://dengli.cyou/blog/cloud-to-local-ai-coding-workflow-benchmarks"
-    },
-    {
-      "priority": 0.9,
-      "title": "Nano Banana 3 Developer & Flow Engineering Guide",
-      "url": "https://dengli.cyou/blog/nano-banana-3-developer-guide"
-    },
-    {
-      "priority": 0.8,
-      "title": "GeoScore 53 to 100 Static Hub Case Study",
-      "url": "https://dengli.cyou/blog/geoscore-53-to-100-static-hub-case-study"
-    },
-    {
-      "priority": 0.8,
-      "title": "About & Author Credentials",
-      "url": "https://dengli.cyou/about"
-    },
-    {
-      "priority": 0.6,
-      "title": "Privacy Policy",
-      "url": "https://dengli.cyou/privacy"
-    },
-    {
-      "priority": 0.6,
-      "title": "Terms of Use",
-      "url": "https://dengli.cyou/terms"
-    }
+    { "priority": 1.0, "title": "L.D. Studio Open-Source Hub", "url": "https://dengli.cyou/" },
+    { "priority": 0.9, "title": "Apps & Cross-Platform Tools", "url": "https://dengli.cyou/apps" },
+    { "priority": 0.9, "title": "Research, Packages & Music MVs", "url": "https://dengli.cyou/works" },
+    { "priority": 0.9, "title": "Nano Banana 3 Developer & Flow Workbench", "url": "https://dengli.cyou/nano-banana-3" },
+    { "priority": 0.9, "title": "Engineering Blog & Technical Case Studies", "url": "https://dengli.cyou/blog/" },
+    { "priority": 0.9, "title": "AI Coding Workflows from Cloud to Local: 2026 Engineering Benchmarks", "url": "https://dengli.cyou/blog/cloud-to-local-ai-coding-workflow-benchmarks" },
+    { "priority": 0.9, "title": "Nano Banana 3 Developer & Flow Engineering Guide", "url": "https://dengli.cyou/blog/nano-banana-3-developer-guide" },
+    { "priority": 0.8, "title": "GeoScore 53 to 100 Static Hub Case Study", "url": "https://dengli.cyou/blog/geoscore-53-to-100-static-hub-case-study" },
+    { "priority": 0.8, "title": "About & Author Credentials", "url": "https://dengli.cyou/about" },
+    { "priority": 0.6, "title": "Privacy Policy", "url": "https://dengli.cyou/privacy" },
+    { "priority": 0.6, "title": "Terms of Use", "url": "https://dengli.cyou/terms" }
   ],
   "rate_limit": {
     "policy": "1 request per 5 seconds (12 requests per minute)",
     "x_ratelimit_guidance": "Respect upstream GitHub API X-RateLimit headers; static JSON/Markdown endpoints require no auth"
   },
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "endpoints": {
     "llms_txt": "https://dengli.cyou/llms.txt",
     "ai_txt": "https://dengli.cyou/.well-known/ai.txt",

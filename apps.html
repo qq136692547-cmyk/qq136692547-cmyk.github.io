@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>try{document.querySelector('meta[name="color-scheme"]').content=localStorage.getItem("color-scheme")??"light dark"}catch{}try{var p=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("site-lang"),n=(navigator.language||"").toLowerCase(),l=p==="zh"||p==="en"?p:s==="zh"||s==="en"?s:n.startsWith("zh")?"zh":"en";document.documentElement.lang=l==="zh"?"zh-CN":"en";document.documentElement.dataset.lang=l}catch{}</script>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-R361j0I7HgIYn5H5MlvS3bzQ+ypXg27M39gyW3tumgU='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>Apps &amp; Cross-Platform Tools | L.D. Studio</title>
+  <meta name="description" content="Explore L.D. Studio's 9 live web tools, 6 HarmonyOS apps (7 releases), QuickNote v0.2.5 desktop, 3 Chrome MV3 extensions, WeChat tool, and Gumroad kits.">
+  <meta name="author" content="L.D. Studio">
+  <meta name="last-modified" content="2026-12-30">
+  <link rel="canonical" href="https://dengli.cyou/apps">
+  <link rel="alternate" type="application/rss+xml" title="L.D. Studio Engineering Blog RSS" href="feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="L.D. Studio">
+  <meta property="og:title" content="Apps &amp; Cross-Platform Tools | L.D. Studio">
+  <meta property="og:description" content="Explore L.D. Studio's 9 live web tools, 6 HarmonyOS apps (7 releases), QuickNote v0.2.5 desktop, 3 Chrome MV3 extensions, WeChat tool, and Gumroad kits.">
+  <meta property="og:url" content="https://dengli.cyou/apps">
+  <meta property="og:image" content="https://dengli.cyou/assets/hero-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Apps &amp; Cross-Platform Tools | L.D. Studio">
+  <meta name="twitter:description" content="9 live web tools, 6 HarmonyOS apps, QuickNote v0.2.5 desktop, 3 Chrome MV3 extensions, WeChat mini-program, and verified Gumroad kits.">
+  <meta name="twitter:image" content="https://dengli.cyou/assets/hero-banner.png">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="512x512" href="assets/brand-icon-512.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Apps & Cross-Platform Tools | L.D. Studio",
+    "url": "https://dengli.cyou/apps",
+    "description": "Verified directory of 9 live web tools, 6 HarmonyOS products (7 releases), QuickNote v0.2.5 Windows desktop, 3 Chrome MV3 extensions, 1 WeChat mini-program, and 2 standalone Gumroad kits.",
+    "inLanguage": ["en", "zh-CN"],
+    "dateModified": "2026-12-30",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "L.D. Studio Open-Source Hub",
+      "url": "https://dengli.cyou/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "L.D. Studio",
+    "alternateName": ["qq136692547-cmyk", "Li Deng"],
+    "url": "https://dengli.cyou/about",
+    "sameAs": [
+      "https://github.com/qq136692547-cmyk",
+      "https://geoscore.help/",
+      "https://skillpay.alipay.com/public/ldstudio"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "L.D. Studio Hub", "item": "https://dengli.cyou/" },
+      { "@type": "ListItem", "position": 2, "name": "Apps & Platforms", "item": "https://dengli.cyou/apps" }
+    ]
+  }
+  </script>
+</head>
+<body data-page="apps">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#apps-directory" data-i18n="apps_skip">Skip to app directory</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" data-i18n-aria-label="brand_aria" aria-label="L.D. Studio Open-Source Hub home">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="assets/brand-icon-128.png" alt="" width="34" height="34" decoding="async" fetchpriority="high">
+        </span>
+        <span class="brand-text">
+          <strong>L.D. Studio</strong>
+          <span data-i18n="brand_subtitle">Open-Source Engineering Workbench</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" data-i18n-aria-label="nav_aria" aria-label="Primary navigation">
+        <a href="/" data-i18n="nav_home">Hub Home</a>
+        <a href="/apps" aria-current="page" data-i18n="nav_apps">Apps</a>
+        <a href="/works" data-i18n="nav_works">Works</a>
+        <a href="/nano-banana-3" data-i18n="nav_nb3">NB3</a>
+        <a href="/blog/" data-i18n="nav_blog">Blog</a>
+        <a href="https://github.com/qq136692547-cmyk" target="_blank" rel="noopener noreferrer" data-i18n="nav_github">GitHub</a>
+        <button type="button" id="lang-toggle" class="lang-toggle" aria-label="切换为中文">中文</button>
+        <button type="button" id="theme-toggle" class="theme-toggle">
+          <span class="theme-icon-to-dark">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+            </svg>
+            <span class="sr-only" data-i18n="theme_to_dark">Switch to dark theme</span>
+          </span>
+          <span class="theme-icon-to-light">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <span class="sr-only" data-i18n="theme_to_light">Switch to light theme</span>
+          </span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="apps-directory" class="page-main">
+    <section class="page-masthead">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/" data-i18n="nav_home">Hub Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page" data-i18n="apps_crumb">Apps &amp; Platforms</span>
+        </nav>
+
+        <div class="masthead-split">
+          <div class="masthead-copy">
+            <p class="hero-status-tag" data-i18n="apps_eyebrow">CROSS-PLATFORM SOFTWARE DIRECTORY · VERIFIED LIVE</p>
+            <h1 data-i18n="apps_h1">Live Apps, Extensions, Desktop &amp; Web Tools</h1>
+            <p class="hero-lead" data-i18n="apps_lead">
+              Every actively running release maintained by L.D. Studio across the web, HarmonyOS AppGallery, Chrome Web Store, Windows desktop, and WeChat — deduplicated by parent product with verified privacy links.
+            </p>
+            <p class="byline-row">
+              <span data-i18n-html="apps_updated">Verified <time datetime="2026-12-30">December 30, 2026</time></span>
+              <span aria-hidden="true">&middot;</span>
+              <a href="/works" data-i18n="apps_jump_works">Browse Research &amp; MVs →</a>
+            </p>
+          </div>
+
+          <dl class="hero-stats masthead-stats tabular-nums">
+            <div class="stat-item">
+              <dt data-i18n="apps_stat_web">Live Web Tools</dt>
+              <dd>9</dd>
+            </div>
+            <div class="stat-item">
+              <dt data-i18n="apps_stat_harmony">HarmonyOS Products</dt>
+              <dd>6</dd>
+            </div>
+            <div class="stat-item">
+              <dt data-i18n="apps_stat_ext">Desktop &amp; Chrome Ext</dt>
+              <dd>4</dd>
+            </div>
+            <div class="stat-item">
+              <dt data-i18n="apps_stat_desktop">WeChat &amp; Gumroad Kits</dt>
+              <dd>3</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="catalog-controls directory-controls">
+          <div class="filter-bar" role="group" data-filter-scope="apps" data-target-selector=".app-item" data-status-id="apps-status" data-status-key="apps_results_status" data-empty-id="apps-empty" data-i18n-aria-label="apps_filter_aria" aria-label="Filter live apps by platform">
+            <span class="filter-indicator" aria-hidden="true"></span>
+            <button type="button" class="filter-btn" data-category="all" aria-pressed="true" data-i18n="apps_filter_all">All (22)</button>
+            <button type="button" class="filter-btn" data-category="web" aria-pressed="false" data-i18n="apps_filter_web">Web (9)</button>
+            <button type="button" class="filter-btn" data-category="harmony" aria-pressed="false" data-i18n="apps_filter_harmony">HarmonyOS (6)</button>
+            <button type="button" class="filter-btn" data-category="desktop" aria-pressed="false" data-i18n="apps_filter_desktop">Desktop &amp; Ext (4)</button>
+            <button type="button" class="filter-btn" data-category="mini" aria-pressed="false" data-i18n="apps_filter_mini">WeChat (1)</button>
+            <button type="button" class="filter-btn" data-category="kits" aria-pressed="false" data-i18n="apps_filter_kits">Gumroad Kits (2)</button>
+          </div>
+          <p id="apps-status" class="results-status tabular-nums" aria-live="polite">Showing 22 of 22 live platform entries.</p>
+          <p id="apps-copy-status" class="copy-status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="web-tools" class="directory-section reveal-section" data-section-cat="web" aria-labelledby="web-tools-h2">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="web-tools-h2" data-i18n="apps_web_h2">Live Web Tools &amp; Services (9)</h2>
+          <p class="section-lead" data-i18n="apps_web_lead">
+            All nine domains responded HTTP 200 on December 30, 2026. One product can span web, desktop, extension, and open-source channels without being double-counted as separate software.
+          </p>
+        </div>
+
+        <div tabindex="0" role="region" aria-labelledby="apps-web-caption" class="table-wrapper tabular-nums">
+          <table class="comparison-table">
+            <caption id="apps-web-caption" data-i18n="apps_tbl_caption">Verified live web tools operated by L.D. Studio</caption>
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="apps_th_name">Product</th>
+                <th scope="col" data-i18n="apps_th_focus">Purpose</th>
+                <th scope="col" data-i18n="apps_th_model">Pricing</th>
+                <th scope="col" data-i18n="apps_th_links">Links</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="app-item" data-category="web">
+                <th scope="row"><a href="https://dengli.cyou/" data-i18n="apps_w_hub_name">L.D. Studio Hub</a></th>
+                <td data-i18n="apps_w_hub_focus">Bilingual engineering directory, NB3 workbench, and blog</td>
+                <td data-i18n="apps_w_hub_model">Free · Zero telemetry</td>
+                <td><a href="/privacy" data-i18n="apps_privacy_link">Privacy Policy</a></td>
+              </tr>
+              <tr class="app-item" data-category="web">
+                <th scope="row"><a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer" data-i18n="apps_w_geo_name">GeoScore</a></th>
+                <td data-i18n="apps_w_geo_focus">11-dimension AI search (GEO/AEO) audit scanner</td>
+                <td data-i18n="apps_w_geo_model">Free + Pro tiers</td>
+                <td><a href="https://geoscore.help/privacy/" target="_blank" rel="noopener noreferrer" data-i18n="apps_privacy_link">Privacy Policy</a></td>
+              </tr>
+              <tr class="app-item" data-category="web">
+                <th scope="row"><a href="https://ttcalc.shop/" target="_blank" rel="noopener noreferrer" data-i18n="apps_w_ttc_name">TTCalc</a></th>
+                <td data-i18n="apps_w_ttc_focus">TikTok Shop fee, FBT, and margin calculator</td>
+                <td data-i18n="apps_w_ttc_model">Free calculator</td>
+                <td><a href="https://ttcalc.shop/privacy/" target="_blank" rel="noopener noreferrer" data-i18n="apps_privacy_link">Privacy Policy</a></td>
+              </tr>
+              <tr class="app-item" data-category="web">
+                <th scope="row"><a href="https://anan.lat/" target="_blank" rel="noopener noreferrer" data-i18n="apps_w_qn_name">QuickNote</a></th>
+                <td data-i18n="apps_w_qn_focus">Offline AES-256-GCM Windows AI scratchpad landing site</td>
+                <td data-i18n="apps_w_qn_model">Free (50 notes) / $29 Pro</td>
+                <td><a href="https://anan.lat/#privacy" target="_blank" rel="noopener noreferrer" data-i18n="apps_privacy_link">Privacy Policy</a></td>
+              </tr>
+              <tr class="app-item" data-category="web">
+                <th scope="row"><a href="https://bhm.geoscore.help/" target="_blank" rel="noopener noreferrer" data-i18n="apps_w_bhm_name">Bookmark Health Master</a></th>
+                <td data-i18n="apps_w_bhm_focus">Local-first dead-link &amp; WAF-safe bookmark cleaner</td>
+                <td data-i18n="apps_w_bhm_model">Free + $4.90–$39 Pro</td>
+                <td><a href="https://bhm.geoscore.help/privacy" target="_blank" rel="noopener noreferrer" data-i18n="apps_privacy_link">Privacy Policy</a></td>
+              </tr>
+              <tr class="app-item" data-category="web">
+                <th scope="row"><a href="https://aikanpan.top/" target="_blank" rel="noopener noreferrer" data-i18n="apps_w_akp_name">AiKanPan</a></th>
+                <td data-i18n="apps_w_akp_focus">AI-assisted A-share daily review &amp; market analytics web app</td>
+                <td data-i18n="apps_w_akp_model">Free web access</td>
+                <td><a href="https://aikanpan.top/privacy/" target="_blank" rel="noopener noreferrer" data-i18n="apps_privacy_link">Privacy Policy</a></td>
+              </tr>
+              <tr class="app-item" data-category="web">
+                <th scope="row"><a href="https://anan.zh.kg/" target="_blank" rel="noopener noreferrer" data-i18n="apps_w_dev_name">AnAn DevTools</a></th>
+                <td data-i18n="apps_w_dev_focus">Client-side developer utilities (JSON, JWT, hash, UUID)</td>
+                <td data-i18n="apps_w_dev_model">Free · No login</td>
+                <td><a href="https://anan.zh.kg/privacy/" target="_blank" rel="noopener noreferrer" data-i18n="apps_privacy_link">Privacy Policy</a></td>
+              </tr>
+              <tr class="app-item" data-category="web">
+                <th scope="row"><a href="https://fbatools.zh.kg/" target="_blank" rel="noopener noreferrer" data-i18n="apps_w_fba_name">FBATools</a></th>
+                <td data-i18n="apps_w_fba_focus">Amazon FBA fee, profit, and fulfillment comparison tool</td>
+                <td data-i18n="apps_w_fba_model">Free · No login</td>
+                <td><a href="https://fbatools.zh.kg/privacy/" target="_blank" rel="noopener noreferrer" data-i18n="apps_privacy_link">Privacy Policy</a></td>
+              </tr>
+              <tr class="app-item" data-category="web">
+                <th scope="row"><a href="https://sentinel.dengli.cyou/" target="_blank" rel="noopener noreferrer" data-i18n="apps_w_sen_name">Footage Retention Sentinel</a></th>
+                <td data-i18n="apps_w_sen_focus">Raw-footage retention deadlines, alerts &amp; clause generator</td>
+                <td data-i18n="apps_w_sen_model">Free (3 projects) / $19 pack</td>
+                <td class="table-inline-links"><a href="https://sentinel.dengli.cyou/generator/" target="_blank" rel="noopener noreferrer" data-i18n="apps_w_sen_gen">Free Generator</a> &middot; <a href="https://dengli.gumroad.com/l/awlbzb" target="_blank" rel="noopener noreferrer" data-i18n="apps_w_sen_pack">Clause Pack $19</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="harmonyos" class="directory-section reveal-section" data-section-cat="harmony" aria-labelledby="harmonyos-h2">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="harmonyos-h2" data-i18n="apps_hm_h2">HarmonyOS Native Releases (6 Products / 7 Store Releases)</h2>
+          <p class="section-lead" data-i18n="apps_hm_lead">
+            Confirmed on-shelf in Huawei AppGallery Connect (releaseState = 0). No shareLink is returned by the API, so each card provides a verified one-click AppGallery search term instead of guessed URLs.
+          </p>
+        </div>
+
+        <div class="app-cards-grid">
+          <article class="app-card app-item has-shot" data-category="harmony">
+            <div class="app-card-main">
+              <header class="app-card-head">
+                <img class="app-icon" src="assets/apps/aifupan-icon.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+                <div class="app-head-meta">
+                  <div class="skillpay-pills">
+                    <span class="cat-pill cat-commerce" data-i18n="apps_hm_badge_app">HarmonyOS App</span>
+                  </div>
+                  <h3 data-i18n="apps_hm_aifupan_title">AiFuPan</h3>
+                </div>
+              </header>
+              <p class="card-body" data-i18n="apps_hm_aifupan_body">
+                Native ArkTS daily market review companion distinct from the AiKanPan web app: tracks index snapshots, watchlist intraday curves, floating monitor toggle, and next-day review plans synced with the calendar.
+              </p>
+              <p class="app-meta tabular-nums" data-i18n="apps_hm_aifupan_meta">v1.0.17 · Phone, Tablet, PC · CN · Free</p>
+              <p class="app-bundle"><code>com.aikanpan.app</code></p>
+              <footer class="app-card-foot">
+                <button type="button" class="copy-inline-btn" data-copy-key="hm_aifupan" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button>
+                <a class="demo-link" href="https://aikanpan.top/aifupan-privacy.html" target="_blank" rel="noopener noreferrer" data-i18n="apps_privacy_link">Privacy Policy</a>
+              </footer>
+            </div>
+            <div class="app-shot-wrap">
+              <img src="assets/apps/aifupan-shot.webp" data-i18n-alt="apps_hm_aifupan_alt" alt="AiFuPan HarmonyOS v1.0.17 app screenshot showing daily review workspace" width="360" height="640" loading="lazy" decoding="async">
+            </div>
+          </article>
+
+          <article class="app-card app-item has-shot" data-category="harmony">
+            <div class="app-card-main">
+              <header class="app-card-head">
+                <img class="app-icon" src="assets/apps/pure2fa-icon.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+                <div class="app-head-meta">
+                  <div class="skillpay-pills">
+                    <span class="cat-pill cat-dev" data-i18n="apps_hm_badge_app">HarmonyOS App</span>
+                  </div>
+                  <h3 data-i18n="apps_hm_pure2fa_title">Pure2FA</h3>
+                </div>
+              </header>
+              <p class="card-body" data-i18n="apps_hm_pure2fa_body">
+                Pure offline, ad-free, IAP-free 2FA authenticator with zero INTERNET/CAMERA/READ_PASTEBOARD permissions. Supports TOTP, HOTP, Steam Guard, 2FAS/Aegis/Bitwarden import, paginated offline QR export, and HUKS AES-256-GCM storage.
+              </p>
+              <p class="app-meta tabular-nums" data-i18n="apps_hm_pure2fa_meta">v1.3.0 · Phone, Tablet, PC · 13 Markets · EN/ZH · Free</p>
+              <p class="app-bundle"><code>com.auth.pure2fa</code></p>
+              <footer class="app-card-foot">
+                <button type="button" class="copy-inline-btn" data-copy-key="hm_pure2fa" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button>
+                <a class="demo-link" href="https://agreement-drcn.hispace.dbankcloud.cn/index.html?lang=zh&amp;agreementId=2106947496721834432" target="_blank" rel="noopener noreferrer" data-i18n="apps_privacy_link">Privacy Policy</a>
+              </footer>
+            </div>
+            <div class="app-shot-wrap">
+              <img src="assets/apps/pure2fa-security-en.webp" data-i18n-alt="apps_hm_pure2fa_alt" alt="Pure2FA HarmonyOS security settings poster highlighting offline privacy shield" width="360" height="640" loading="lazy" decoding="async">
+            </div>
+          </article>
+
+          <article class="app-card app-item has-shot" data-category="harmony">
+            <div class="app-card-main">
+              <header class="app-card-head">
+                <img class="app-icon" src="assets/apps/dongtaya-icon.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+                <div class="app-head-meta">
+                  <div class="skillpay-pills">
+                    <span class="cat-pill cat-ai" data-i18n="apps_hm_badge_atomic">Atomic Service + App</span>
+                  </div>
+                  <h3 data-i18n="apps_hm_dongtaya_title">DongTaYa (Pet Behavior &amp; Care Log)</h3>
+                </div>
+              </header>
+              <p class="card-body" data-i18n="apps_hm_dongtaya_body">
+                One merged product card covering two HarmonyOS releases: Atomic Service v1.6.1 (primary: behavior lookup, 30-day insights, weight tracking, desktop cards, local-only zero-permission design) and standalone App v1.0.0 (secondary baseline build; newer 1.6.1 features apply to the Atomic Service).
+              </p>
+              <p class="app-meta tabular-nums" data-i18n="apps_hm_dongtaya_meta">Atomic v1.6.1 / App v1.0.0 · Phone, Tablet · CN · Free</p>
+              <p class="app-bundle"><code>com.atomicservice.6917612530164859483</code> &middot; <code>com.dongtaya.app</code></p>
+              <footer class="app-card-foot">
+                <button type="button" class="copy-inline-btn" data-copy-key="hm_dongtaya" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button>
+                <a class="demo-link" href="https://agreement-drcn.hispace.dbankcloud.cn/index.html?lang=zh&amp;agreementId=2010607100522166656" target="_blank" rel="noopener noreferrer" data-i18n="apps_privacy_link">Privacy Policy</a>
+              </footer>
+            </div>
+            <div class="app-shot-wrap">
+              <img src="assets/apps/dongtaya-shot.webp" data-i18n-alt="apps_hm_dongtaya_alt" alt="DongTaYa HarmonyOS Atomic Service home screen showing cat and dog behavior lookup" width="360" height="640" loading="lazy" decoding="async">
+            </div>
+          </article>
+
+          <article class="app-card app-item has-shot" data-category="harmony">
+            <div class="app-card-main">
+              <header class="app-card-head">
+                <img class="app-icon" src="assets/apps/shounaer-icon.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+                <div class="app-head-meta">
+                  <div class="skillpay-pills">
+                    <span class="cat-pill cat-geo" data-i18n="apps_hm_badge_app">HarmonyOS App</span>
+                  </div>
+                  <h3 data-i18n="apps_hm_shounaer_title">ShouNaEr Inventory</h3>
+                </div>
+              </header>
+              <p class="card-body" data-i18n="apps_hm_shounaer_body">
+                Local-first home inventory archive tracking storage locations, expiry and warranty countdowns, loan-out records, and idle-item analysis using system PhotoViewPicker with zero cloud uploads.
+              </p>
+              <p class="app-meta tabular-nums" data-i18n="apps_hm_shounaer_meta">v1.1.0 · Phone, Tablet · CN · Free</p>
+              <p class="app-bundle"><code>com.shounaer.inventory</code></p>
+              <footer class="app-card-foot">
+                <button type="button" class="copy-inline-btn" data-copy-key="hm_shounaer" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button>
+                <a class="demo-link" href="https://agreement-drcn.hispace.dbankcloud.cn/index.html?lang=zh&amp;agreementId=2043187623723332672" target="_blank" rel="noopener noreferrer" data-i18n="apps_privacy_link">Privacy Policy</a>
+              </footer>
+            </div>
+            <div class="app-shot-wrap">
+              <img src="assets/apps/shounaer-shot.webp" data-i18n-alt="apps_hm_shounaer_alt" alt="ShouNaEr Inventory HarmonyOS v1.1.0 archive screen" width="360" height="640" loading="lazy" decoding="async">
+            </div>
+          </article>
+
+          <article class="app-card app-item" data-category="harmony">
+            <div class="app-card-main">
+              <header class="app-card-head">
+                <img class="app-icon" src="assets/apps/daka-icon.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+                <div class="app-head-meta">
+                  <div class="skillpay-pills">
+                    <span class="cat-pill cat-dev" data-i18n="apps_hm_badge_app">HarmonyOS App</span>
+                  </div>
+                  <h3 data-i18n="apps_hm_daka_title">Daka Self-Discipline</h3>
+                </div>
+              </header>
+              <p class="card-body" data-i18n="apps_hm_daka_body">
+                Minimalist habit check-in and alarm reminder app for HarmonyOS. Privacy policy is currently hosted via a plain-text Gitee mirror; icon reflects the verified v1.2.8 release branch.
+              </p>
+              <p class="app-meta tabular-nums" data-i18n="apps_hm_daka_meta">v1.2.8 · Phone &amp; Tablet · CN · Free</p>
+              <p class="app-bundle"><code>com.daka.selfdiscipline</code></p>
+              <footer class="app-card-foot">
+                <button type="button" class="copy-inline-btn" data-copy-key="hm_daka" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button>
+                <a class="demo-link" href="https://gitee.com/denglio0/privacy-hosting/raw/master/privacy.html" target="_blank" rel="noopener noreferrer" data-i18n="apps_privacy_plain">Privacy (Plain Text)</a>
+              </footer>
+            </div>
+          </article>
+
+          <article class="app-card app-item" data-category="harmony">
+            <div class="app-card-main">
+              <header class="app-card-head">
+                <img class="app-icon" src="assets/apps/ciyan-icon.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+                <div class="app-head-meta">
+                  <div class="skillpay-pills">
+                    <span class="cat-pill cat-geo" data-i18n="apps_hm_badge_app">HarmonyOS App</span>
+                  </div>
+                  <h3 data-i18n="apps_hm_ciyan_title">CiYan Flashcards</h3>
+                </div>
+              </header>
+              <p class="card-body" data-i18n="apps_hm_ciyan_body">
+                Offline vocabulary alarm clock built around a 2-minute 'Today 5 Words' flow, 9 built-in EN/JP/KR wordlists, spaced repetition, CSV backup, custom cards, and optional local-only Huawei account sign-in.
+              </p>
+              <p class="app-meta tabular-nums" data-i18n="apps_hm_ciyan_meta">v1.0.7 · Phone, Tablet, PC · CN · Free</p>
+              <p class="app-bundle"><code>com.flashcard.recall</code></p>
+              <footer class="app-card-foot">
+                <button type="button" class="copy-inline-btn" data-copy-key="hm_ciyan" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button>
+                <a class="demo-link" href="https://agreement-drcn.hispace.dbankcloud.cn/index.html?lang=zh&amp;agreementId=1993965899643629440" target="_blank" rel="noopener noreferrer" data-i18n="apps_privacy_link">Privacy Policy</a>
+              </footer>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="desktop-extensions" class="directory-section reveal-section" data-section-cat="desktop" aria-labelledby="desk-h2">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="desk-h2" data-i18n="apps_desk_h2">Windows Desktop &amp; Chrome MV3 Extensions (4)</h2>
+          <p class="section-lead" data-i18n="apps_desk_lead">
+            Version numbers reflect the newest live distribution channel. Upstream parity differences are noted transparently.
+          </p>
+        </div>
+
+        <div class="compact-cards-grid">
+          <article class="app-card app-item" data-category="desktop">
+            <header class="app-card-head">
+              <img class="app-icon" src="assets/apps/quicknote-icon.webp" alt="" width="48" height="48" loading="lazy" decoding="async">
+              <div class="app-head-meta">
+                <h3 data-i18n="apps_qn_title">QuickNote (Windows x64 Desktop)</h3>
+              </div>
+            </header>
+            <p class="card-body" data-i18n="apps_qn_body">
+              Local-first Rust + Tauri v2 scratchpad and AES-256-GCM encrypted SQLite vault (v0.2.5 Installer, Portable ZIP, and SHA256SUMS.txt on GitHub; note anan.lat still displays v0.2.4). Free up to 50 notes; $29 one-time Pro license.
+            </p>
+            <p class="app-meta tabular-nums" data-i18n="apps_qn_meta">v0.2.5 · Windows x64 · Free / $29 Pro</p>
+            <footer class="app-card-foot">
+              <a class="demo-link" href="https://github.com/qq136692547-cmyk/QuickNote/releases/tag/v0.2.5" target="_blank" rel="noopener noreferrer" data-i18n="apps_open_release">GitHub Release →</a>
+              <a class="demo-link" href="https://github.com/qq136692547-cmyk/QuickNote/releases/download/v0.2.5/QuickNote_v0.2.5_x64_Portable.zip" target="_blank" rel="noopener noreferrer" data-i18n="apps_qn_portable">Portable ZIP</a>
+              <a class="demo-link" href="https://github.com/qq136692547-cmyk/QuickNote/releases/download/v0.2.5/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer" data-i18n="apps_qn_sums">SHA256SUMS</a>
+              <a class="demo-link" href="https://dengli.gumroad.com/l/quicknote-pro" target="_blank" rel="noopener noreferrer" data-i18n="apps_open_kit">Get on Gumroad →</a>
+            </footer>
+          </article>
+
+          <article class="app-card app-item" data-category="desktop">
+            <header class="app-card-head">
+              <span class="sp-badge-box" aria-hidden="true">GEO</span>
+              <div class="app-head-meta">
+                <h3 data-i18n="apps_ext_geo_title">GeoScore Chrome Extension</h3>
+              </div>
+            </header>
+            <p class="card-body" data-i18n="apps_ext_geo_body">
+              One-click 11-dimension AI search visibility &amp; GEO/AEO page auditor directly inside Chrome (companion to geoscore.help; npm CLI and MCP server currently ship at v1.8.0).
+            </p>
+            <p class="app-meta tabular-nums" data-i18n="apps_ext_geo_meta">v1.9.1 · Chrome MV3 · Free + Pro</p>
+            <footer class="app-card-foot">
+              <a class="demo-link" href="https://chromewebstore.google.com/detail/geoscore-free-geo-aeo-llm/cboppgehhkhaamcgfcikhekkdaelichn" target="_blank" rel="noopener noreferrer" data-i18n="apps_open_store">Chrome Web Store →</a>
+              <a class="demo-link" href="https://geoscore.help/pricing/" target="_blank" rel="noopener noreferrer" data-i18n="apps_open_site">Open Live Site →</a>
+            </footer>
+          </article>
+
+          <article class="app-card app-item" data-category="desktop">
+            <header class="app-card-head">
+              <span class="sp-badge-box" aria-hidden="true">BHM</span>
+              <div class="app-head-meta">
+                <h3 data-i18n="apps_ext_bhm_title">Bookmark Health Master</h3>
+              </div>
+            </header>
+            <p class="card-body" data-i18n="apps_ext_bhm_body">
+              100% local-first Chrome MV3 bookmark auditor using Range-GET + Cloudflare DoH to cut WAF 403/429 false positives. Store version v2.2.1 (landing page &amp; Zenodo paper cite v2.2.0).
+            </p>
+            <p class="app-meta tabular-nums" data-i18n="apps_ext_bhm_meta">v2.2.1 · Chrome MV3 · Free / $4.90–$39</p>
+            <footer class="app-card-foot">
+              <a class="demo-link" href="https://chromewebstore.google.com/detail/nomieaphhhhhikklfhmhhjcdgicaikgn" target="_blank" rel="noopener noreferrer" data-i18n="apps_open_store">Chrome Web Store →</a>
+              <a class="demo-link" href="https://bhm.geoscore.help/" target="_blank" rel="noopener noreferrer" data-i18n="apps_open_site">Open Live Site →</a>
+            </footer>
+          </article>
+
+          <article class="app-card app-item" data-category="desktop">
+            <header class="app-card-head">
+              <img class="app-icon" src="assets/apps/ttcalc-icon.webp" alt="" width="48" height="48" loading="lazy" decoding="async">
+              <div class="app-head-meta">
+                <h3 data-i18n="apps_ext_ttc_title">TTCalc Chrome Extension</h3>
+              </div>
+            </header>
+            <p class="card-body" data-i18n="apps_ext_ttc_body">
+              Quick TikTok Shop seller fee, FBT fulfillment, and margin calculator synced with ttcalc.shop inside the browser toolbar.
+            </p>
+            <p class="app-meta tabular-nums" data-i18n="apps_ext_ttc_meta">v1.0.1 · Chrome MV3 · Free</p>
+            <footer class="app-card-foot">
+              <a class="demo-link" href="https://chromewebstore.google.com/detail/kgjmleonecndbgdebgdfkjjdeacjncip" target="_blank" rel="noopener noreferrer" data-i18n="apps_open_store">Chrome Web Store →</a>
+              <a class="demo-link" href="https://ttcalc.shop/" target="_blank" rel="noopener noreferrer" data-i18n="apps_open_site">Open Live Site →</a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="wechat-mini" class="directory-section reveal-section" data-section-cat="mini" aria-labelledby="mini-h2">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="mini-h2" data-i18n="apps_mini_h2">WeChat Mini-Program (1 Confirmed Live)</h2>
+          <p class="section-lead" data-i18n="apps_mini_lead">
+            Only independently verified production releases are listed. Search the short name inside WeChat (no preview QR codes are published).
+          </p>
+        </div>
+
+        <article class="app-card app-item" data-category="mini">
+          <header class="app-card-head">
+            <img class="app-icon" src="assets/apps/watermark-icon.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+            <div class="app-head-meta">
+              <h3 data-i18n="apps_wm_title">Watermark ID Photo Compressor</h3>
+            </div>
+          </header>
+          <p class="card-body" data-i18n="apps_wm_body">
+            ID photo cropping (1-inch/2-inch presets), file compression, anti-theft text watermarks, and A4 print tiling. Original images stay on-device; preview checks and entitlements sync with backend. Last verified live release v1.0.3 (v1.0.6 review pending).
+          </p>
+          <p class="app-meta tabular-nums" data-i18n="apps_wm_meta">v1.0.3 live · AppID wx2278de68e22ae670 · Ads / ¥1.90 / ¥6.90</p>
+          <p class="app-bundle"><code>pages/home/home</code></p>
+          <footer class="app-card-foot">
+            <button type="button" class="copy-inline-btn" data-copy-key="wx_watermark" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <section id="gumroad-kits" class="directory-section reveal-section" data-section-cat="kits" aria-labelledby="kits-h2">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="kits-h2" data-i18n="apps_kits_h2">Standalone Gumroad Commercial Kits (2)</h2>
+          <p class="section-lead" data-i18n="apps_kits_lead">
+            Verified HTTP 200 Gumroad packages. Parent software pricing tiers stay linked from their product pages (two retired 404 subscriptions are excluded).
+          </p>
+        </div>
+
+        <div class="compact-cards-grid two-col">
+          <article class="app-card app-item" data-category="kits">
+            <header class="app-card-head">
+              <span class="sp-badge-box" aria-hidden="true">NB3</span>
+              <div class="app-head-meta">
+                <h3 data-i18n="apps_kit_nb3_title">Nano Banana 3 E-Commerce &amp; Layered SVG Kit</h3>
+              </div>
+            </header>
+            <p class="card-body" data-i18n="apps_kit_nb3_body">
+              Commercial prompt templates, layered SVG starter specs, and 1K–8K cost benchmarks for e-commerce product imagery and editable vector graphics.
+            </p>
+            <p class="app-meta tabular-nums" data-i18n="apps_kit_nb3_meta">$12 one-time · Gumroad</p>
+            <footer class="app-card-foot">
+              <a class="demo-link" href="https://dengli.gumroad.com/l/skudvt" target="_blank" rel="noopener noreferrer" data-i18n="apps_open_kit">Get on Gumroad →</a>
+              <a class="demo-link" href="/nano-banana-3" data-i18n="note1_cta">Open Workbench →</a>
+            </footer>
+          </article>
+
+          <article class="app-card app-item" data-category="kits">
+            <header class="app-card-head">
+              <span class="sp-badge-box" aria-hidden="true">FRS</span>
+              <div class="app-head-meta">
+                <h3 data-i18n="apps_kit_clause_title">Raw Footage Retention Clause Pack</h3>
+              </div>
+            </header>
+            <p class="card-body" data-i18n="apps_kit_clause_body">
+              Contract clauses, client notice templates, and renewal-fee wording paired with Footage Retention Sentinel for video production studios.
+            </p>
+            <p class="app-meta tabular-nums" data-i18n="apps_kit_clause_meta">$19 one-time · Gumroad</p>
+            <footer class="app-card-foot">
+              <a class="demo-link" href="https://dengli.gumroad.com/l/awlbzb" target="_blank" rel="noopener noreferrer" data-i18n="apps_open_kit">Get on Gumroad →</a>
+              <a class="demo-link" href="https://sentinel.dengli.cyou/" target="_blank" rel="noopener noreferrer" data-i18n="apps_open_site">Open Live Site →</a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div id="apps-empty" class="empty-state" hidden>
+        <p data-i18n="apps_empty_text">No live platform entries matched this filter.</p>
+        <button type="button" class="btn btn-secondary filter-reset-btn" data-filter-scope="apps" data-i18n="apps_empty_reset">Show All Platforms</button>
+      </div>
+    </div>
+
+    <section class="hub-crosslinks-band" aria-label="Hub directory">
+      <div class="container">
+        <div class="hub-crosslinks">
+          <span class="hub-crosslinks-label" data-i18n="hub_xlinks_label">Explore Hub &amp; Policies:</span>
+          <a href="/" data-i18n="nav_home">Hub Home</a>
+          <a href="/works" data-i18n="works_crumb">Research &amp; MVs</a>
+          <a href="/nano-banana-3" data-i18n="nb3_crumb">Nano Banana 3 Workbench</a>
+          <a href="/blog/" data-i18n="nav_blog">Blog</a>
+          <a href="/about" data-i18n="footer_about_link">About &amp; Contact</a>
+          <a href="/privacy" data-i18n="footer_privacy_link">Privacy Policy</a>
+          <a href="/terms" data-i18n="footer_terms_link">Terms of Use</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <div class="footer-links">
+        <a href="/" data-i18n="nav_home">Hub Home</a>
+        <a href="/apps" data-i18n="nav_apps">Apps</a>
+        <a href="/works" data-i18n="nav_works">Works</a>
+        <a href="/nano-banana-3" data-i18n="nav_nb3">NB3</a>
+        <a href="/blog/" data-i18n="nav_blog">Blog</a>
+        <a href="feed.xml">RSS</a>
+        <a href="/about" data-i18n="footer_about_link">About &amp; Contact</a>
+        <a href="/privacy" data-i18n="footer_privacy_link">Privacy Policy</a>
+        <a href="/terms" data-i18n="footer_terms_link">Terms of Use</a>
+      </div>
+      <p data-i18n-html="footer_bottom">&copy; 2026 L.D. Studio. Built with zero dependencies, native CSS <code>light-dark()</code>, subgrid, and container queries.</p>
+    </div>
+  </footer>
+
+  <script src="apps-i18n.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

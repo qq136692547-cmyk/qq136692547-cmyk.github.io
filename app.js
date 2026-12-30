@@ -11,7 +11,7 @@
     en: {
       page_title_home: "L.D. Studio | Open-Source Hub & Antigravity AI Studio",
       meta_desc_home:
-        "Official hub for L.D. Studio: 12 open-source projects across Antigravity AI plugins, local-first tools, GeoScore, plus 6 commercial SkillPay skills.",
+        "L.D. Studio hub: 15 open-source repos, 14 SkillPay skills, 9 live web tools, 6 HarmonyOS apps, 3 Chrome MV3 extensions, QuickNote v0.2.5, and 5 MVs.",
       page_title_about: "About & Author Profile | L.D. Studio Open-Source Hub",
       meta_desc_about:
         "About L.D. Studio Open-Source Lab: maintainer credentials, engineering principles, test verification standards, and public GitHub contact channels.",
@@ -38,7 +38,7 @@
         "Empirical cloud-to-local AI coding workflow benchmarks: Gemini 4 1M offload, Google Flow credit guards, local SQLite vaults, and GeoScore 100/100 hubs.",
       page_title_not_found: "Page Not Found (404) | L.D. Studio Open-Source Hub",
       meta_desc_not_found:
-        "The requested page could not be found on dengli.cyou. Browse L.D. Studio's 12 open-source projects, Nano Banana 3 workbench, or engineering blog.",
+        "The requested page could not be found on dengli.cyou. Browse L.D. Studio's 15 open-source repos, /apps directory, /works, or engineering blog.",
       lang_toggle_text: "中文",
       lang_toggle_aria: "切换为中文",
       skip_link: "Skip to projects",
@@ -46,9 +46,13 @@
       brand_aria: "L.D. Studio Open-Source Hub home",
       brand_subtitle: "Open-Source Engineering Workbench",
       nav_aria: "Primary navigation",
-      nav_projects: "Projects (12)",
-      nav_skillpay: "SkillPay (6)",
-      nav_nb3: "NB3 Tool",
+      nav_projects: "Projects (15)",
+      nav_apps: "Apps",
+      nav_works: "Works",
+      apps_crumb: "Apps & Platforms",
+      works_crumb: "Research & MVs",
+      nav_skillpay: "SkillPay (14)",
+      nav_nb3: "NB3",
       nav_blog: "Blog",
       nav_comparison: "Matrix",
       nav_case_study: "Case Study",
@@ -64,29 +68,35 @@
       hero_status_tag: "ZERO-TELEMETRY · PRODUCTION BENCHMARKED",
       hero_title: "Pragmatic AI Plugins, Local-First Tools & Web Utilities",
       hero_lead:
-        "12 source-available repositories and 6 commercial Agent Skills engineered with zero runtime bloat, strict safety boundaries, and transparent architecture.",
+        "15 source-available repositories, 14 commercial Agent Skills, 9 live web tools, 6 HarmonyOS apps, 3 Chrome extensions, and 5 YouTube MVs — zero runtime bloat or tracking.",
       hero_stats_aria: "Portfolio summary",
       stat_repos: "Open-Source Repos",
       stat_skills: "SkillPay Live Skills",
       stat_tests: "Flagship Unit Tests",
       stat_telemetry: "Runtime Telemetry",
-      hero_cta_primary: "Search 12 Projects ↓",
-      hero_cta_skillpay: "L.D. Studio SkillPay (6)",
+      hero_cta_primary: "Search 15 Projects ↓",
+      hero_cta_skillpay: "L.D. Studio SkillPay (14)",
       hero_cta_secondary: "GitHub Profile →",
-      sp_title: "L.D. Studio — Alipay SkillPay Storefront (6 Live)",
+      gw_apps_kicker: "Live Software Directory",
+      gw_apps_title: "Apps & Cross-Platform Releases →",
+      gw_apps_meta: "9 Web · 6 HarmonyOS (7 releases) · 1 WeChat · 1 Desktop · 3 Chrome MV3",
+      gw_works_kicker: "Open Data & Media",
+      gw_works_title: "Packages, DOIs & Music MVs →",
+      gw_works_meta: "2 npm / MCP · 2 Zenodo DOIs · 3 Dataset Repos · 5 YouTube MVs + Shorts",
+      sp_title: "L.D. Studio — Alipay SkillPay Storefront (14 Live)",
       sp_lead:
-        "6 production commercial Agent Skills verified by Alipay AI Pay security scan — zero Bun dependency, zero hidden telemetry, compatible with WorkBuddy, Doubao Work, Qwen Office, Cursor, Codex, and Claude Code.",
-      sp_store_cta: "Visit SkillPay Storefront (6 Live) →",
+        "14 production commercial Agent Skills verified ON_SHELF via Alipay AI Pay public catalog — zero Bun dependency, zero hidden telemetry, compatible with WorkBuddy, Doubao Work, Qwen Office, Cursor, Codex, and Claude Code.",
+      sp_store_cta: "Visit SkillPay Storefront (14 Live) →",
       sp_ip_badge: "Commercial IP Notice",
       sp_ip_note:
-        "Unlike the 12 open-source repositories above (primarily MIT, with antigravity-aistudio under Apache 2.0), these commercial skills showcase public previews only and are exclusively licensed via Alipay SkillPay.",
+        "Unlike the 15 open-source repositories above (primarily MIT, with antigravity-aistudio under Apache 2.0), these commercial skills showcase public previews only and are exclusively licensed via Alipay SkillPay.",
       sp_badge_new: "NEW",
       sp_badge_live: "Live on Shelf",
       sp_cta_buy: "Get on SkillPay →",
-      sp_cta_trial: "Try Free / Subscribe →",
+      sp_cta_trial: "Try Free →",
       sp_c1_alt: "WeChat Article Formatter commercial Agent Skill showcase banner with 12 inline themes",
       sp_c1_price: "Buyout · ¥6.90",
-      sp_c1_title: "WeChat Article Formatter · 12 Themes",
+      sp_c1_title: "WeChat Article Formatter · Zero-Tweak Export",
       sp_c1_desc:
         "Turn Markdown or notes into WeChat-ready inline HTML in 30 seconds with 12 original themes, smart CJK spacing guardrails, one-click browser copy shell, and pure Node.js ESM (zero Bun/npm).",
       sp_c2_alt: "Visual Storyboard Director commercial Agent Skill banner for Xiaohongshu and WeChat covers",
@@ -112,6 +122,37 @@
       sp_c6_title: "Shadow Outfit Flatlay · 3:4 First-Person Photo",
       sp_c6_desc:
         "Converts single or multi-person outfit references into realistic 3:4 sunlight wood-floor flatlay photography prompts with Nano Banana 3 multi-turn consistency and natural human shadows.",
+      sp_c7_alt: "Slide Infographic Studio banner for interactive 16:9 HTML decks",
+      sp_c7_price: "Buyout · ¥49.90",
+      sp_c7_title: "Slide Infographic Studio · Instant HTML PPT",
+      sp_c7_desc: "Zero-dependency vector presentation engine producing keyboard-navigable 16:9 HTML slides with speaker notes and inline text editing.",
+      sp_c8_alt: "Bilingual Tech Transcreator banner for native EN/ZH technical localization",
+      sp_c8_price: "Sub · ¥19.90/mo",
+      sp_c8_title: "Bilingual Tech Transcreator · Native Long-Form",
+      sp_c8_desc: "3-stage de-translationese editing workflow with AI/SaaS/commerce glossary matrices and 5 free trials (no auto-renewal).",
+      sp_c9_alt: "Code Clean Reviewer banner covering TS, JS, Python, Java, Go, and Rust",
+      sp_c9_price: "Buyout · ¥9.90",
+      sp_c9_title: "Code Clean Reviewer · Naming & Refactor Guard",
+      sp_c9_desc: "Multi-language naming idioms, dead-comment cleanup, complexity refactor targets, and PR pre-merge checklists.",
+      sp_c10_alt: "Contract Risk Auditor banner for commercial redlines and negotiation scripts",
+      sp_c10_price: "Sub · ¥29.90/mo",
+      sp_c10_title: "Contract Risk Auditor · Redlines & Scripts",
+      sp_c10_desc: "Deterministic pre-check engine for 6 Chinese commercial contract playbooks with 36 risk scans and 5 free trials.",
+      sp_c11_alt: "Resume Interview Coach banner for deterministic ATS scoring",
+      sp_c11_price: "Buyout · ¥19.90",
+      sp_c11_title: "Resume Interview Coach · ATS & Defense",
+      sp_c11_desc: "5-dimension JD breakdown, deterministic ATS gap scoring, anti-fabrication STAR rewriting, and 3 single-column A4 templates.",
+      sp_c12_alt: "Vibe PRD Launch Gate banner showing 4-stage SDD workflow",
+      sp_c12_price: "Buyout · ¥39.90",
+      sp_c12_title: "AI Coding PRD Architect · Launch Gate",
+      sp_c12_desc: "4-stage SDD gatekeeper producing scope non-goals, OWASP checks, SPEC/TASKS handoff docs, and a 36-item launch board.",
+      sp_c13_price: "Buyout · ¥49.90",
+      sp_c13_title: "Bid Compliance Copilot · Line-Number Matrix",
+      sp_c13_desc: "Offline tender auditor generating 1-based line-number risk facts, integer-cent price checks, and blind-bid leak scans.",
+      sp_c14_alt: "Nano Banana 3 E-Commerce Studio Skill banner showing layered SVG workflow",
+      sp_c14_price: "Buyout · ¥29.90",
+      sp_c14_title: "Nano Banana 3 E-Commerce Shoot Engine",
+      sp_c14_desc: "50 cross-border e-commerce prompts, offline SVG recoloring, Batch .jsonl export, and 1K–8K SKU ROI math.",
       footer_skillpay_link: "L.D. Studio (Alipay SkillPay)",
       spotlight_img_alt:
         "Hand-drawn technical showcase banner for Antigravity AI Studio v0.2.3 Pure Gemini 4 cloud offloading architecture",
@@ -125,12 +166,12 @@
       copy_cmd_aria: "Copy Antigravity AI Studio install command",
       spotlight_repo_btn: "View Repository →",
       spotlight_flow_btn: "antigravity-flow v0.3.4",
-      catalog_title: "All 12 Open-Source Projects",
+      catalog_title: "All 15 Open-Source Projects",
       catalog_lead: "Filter by domain or search by stack, runtime, or workflow keyword.",
       search_label: "Search projects by name, stack, or keyword",
       search_placeholder: "Filter by name, stack, or keyword...",
       filter_bar_aria: "Filter projects by category",
-      filter_all: "All (12)",
+      filter_all: "All (15)",
       filter_ai: "AI & Gemini Plugins",
       filter_dev: "Local-First Tools",
       filter_geo: "AI Search (GEO)",
@@ -144,6 +185,7 @@
       stars_total_label: "Total GitHub Stars:",
       action_source: "GitHub →",
       action_live_site: "Live Site",
+      action_release: "Release",
       action_live_demo: "Live Demo",
       action_chrome_ext: "Chrome Ext",
       card_flow_desc:
@@ -162,26 +204,35 @@
         "Web search API plugin for Magpie powered by Google Gemini Search Grounding.",
       card_04_note: "Search Grounding",
       card_05_desc:
-        "Blazing-fast offline-first AI scratchpad for developers with a 100% local SQLite vault and native DeepSeek integration.",
-      card_05_note: "Desktop Vault",
+        "Blazing-fast offline-first AI scratchpad for developers with a 100% local SQLite vault and native DeepSeek integration (GH Release v0.2.5).",
+      card_05_note: "v0.2.5 · Desktop Vault",
       card_06_desc:
         "100% local-first Chrome MV3 extension with anti-WAF dead link detection (Range-GET + Cloudflare DoH), 16 Cloud & Dev Ecosystems clustering, folder protection, and atomic rollback.",
-      card_06_note: "v2.2.0 · Chrome MV3",
+      card_06_note: "v2.2.1 · Chrome MV3",
       card_07_desc:
         "Free client-side developer tools (UUID, Base64, JSON, JWT, hashes, regex, cron, timezone and 13 more) with zero tracking.",
       card_07_note: "21 Web Utilities",
       card_08_desc:
-        "All-in-one GEO/AEO audit platform (11 dimensions, 85 checks) with Chrome Extension v1.9, CLI, MCP server, and open GEO handbook.",
-      card_08_note: "v1.9 · 85 Checks",
+        "All-in-one GEO/AEO audit platform (11 dimensions, 85 checks) with Chrome Extension v1.9.1, npm CLI & MCP v1.8.0, and Zenodo dataset v1.0.0.",
+      card_08_note: "v1.9.1 · 85 Checks",
       card_10_desc:
         "Free TikTok Shop seller suite featuring fee calculator, profit calculator, and Amazon vs TikTok Shop comparison.",
-      card_10_note: "Seller Calculator",
+      card_10_note: "v1.0.1 Ext · Web Suite",
       card_11_desc:
         "Free Amazon FBA calculator and seller tools for fee breakdowns, profit margins, and ROI analysis.",
       card_11_note: "Margin & ROI",
       card_12_desc:
         "AI-powered equity market review and daily trading analytics web application.",
       card_12_note: "Market Analytics",
+      card_13_desc:
+        "Verified 2026 TikTok Shop US fee dataset (24 FBT tiers, referral fees, daily storage, returns) and zero-dependency Node CLI by TTCalc.",
+      card_13_note: "MIT · Fee Dataset",
+      card_14_desc:
+        "Verified gemini-nano-banana-3 e-commerce prompts, cost benchmarks, and live-editable layered SVG (svg_layering) examples.",
+      card_14_note: "MIT · NB3 Prompts",
+      card_15_desc:
+        "SenseNova U1.5 Lite image prompt studio featuring a public Codex skill, workflow methodology, and poster/infographic samples.",
+      card_15_note: "MIT · Codex Skill",
       empty_text: "No projects matched your current filter or search query.",
       empty_reset: "Reset Filters",
       cmp_title: "Dual-Flagship & Core Tooling Verification Matrix",
@@ -203,19 +254,20 @@
       cmp_r2_quota: "Fail-Closed Credit Sniffer; 60-credit single / 120 session cap",
       cmp_r3_stack: "JS · MV3 · CLI · MCP",
       cmp_r3_scope: "GEO/AEO auditing across AI crawlability, llms.txt, schema, and E-E-A-T",
-      cmp_r3_tests: "v1.9 · 85+ checks / 11 dims",
+      cmp_r3_tests: "CWS v1.9.1 · npm/MCP v1.8.0",
       cmp_r3_quota: "100% browser-side audits; MIT · zero tracking",
       cmp_r4_stack: "JS · Chrome MV3",
       cmp_r4_scope: "Anti-WAF dead link detection (Range-GET + DoH) & 16 ecosystem clustering",
-      cmp_r4_tests: "v2.2.0 · Chrome Web Store",
+      cmp_r4_tests: "CWS v2.2.1 · DOI v2.2.0",
       cmp_r4_quota: "100% local-first custody; folder protection & atomic rollback",
       cs_title: "GEO Benchmark Case Study: Static Hub Optimization",
       byline_author: "By L.D. Studio",
       byline_published: "Published April 10, 2026",
       byline_updated: 'Last updated <time datetime="2026-12-16">December 16, 2026</time>',
+      cs_byline_updated: 'Last updated <time datetime="2026-12-30">December 30, 2026</time>',
       byline_proof: "Verified via GeoScore 100/100 audit, Chrome Web Store & 331/331 flagship unit tests",
       cs_prose:
-        'Generative Engine Optimization (GEO) benchmark analysis demonstrates that clean visual UI alone does not ensure citation by modern AI search systems; indeed, our baseline audit of this static hub on <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> scored 53 out of 100 (53.0%) primarily due to missing machine-readable discovery endpoints and unflattened JSON-LD entities. Therefore, we refactored the showcase around verifiable open-source benchmarks: <code>antigravity-aistudio</code> v0.2.3 achieves 100% pass rates across 283 unit tests while offloading 4,000 to 1,000,000 token workflows to Pure Gemini 4 with draft/session guards and local diff compaction, whereas <code>antigravity-flow</code> v0.3.4 passes 48/48 tests and enforces a strict 60-credit ceiling alongside <code>/project/&lt;id&gt;</code> isolation and Nano Banana 3 support over shared Google One AI pools. Moreover, <code>geo-score</code> v1.9 evaluates 85+ checks across 11 visibility dimensions with 0% tracking overhead, compared to proprietary SaaS auditors that require paid subscriptions. Additionally, pairing static HTML with top-level Organization, Person, Article, FAQPage, and HowTo schemas plus 28 explicit crawler directives (covering 18 international + 10 Chinese AI crawlers, incl. Bytespider &amp; PetalBot) makes documentation immediately parseable by retrieval agents. However, automated browser subagent workflows carry a practical trade-off and limitation: it should be noted that remote web UI selectors depend on upstream platform stability, and Cloudflare SVG badge caches refresh on a 6-hour (<code>s-maxage=21600</code>) edge cycle rather than instantaneously.',
+        'Generative Engine Optimization (GEO) benchmark analysis demonstrates that clean visual UI alone does not ensure citation by modern AI search systems; indeed, our baseline audit of this static hub on <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> scored 53 out of 100 (53.0%) primarily due to missing machine-readable discovery endpoints and unflattened JSON-LD entities. Therefore, we refactored the showcase around verifiable open-source benchmarks: <code>antigravity-aistudio</code> v0.2.3 achieves 100% pass rates across 283 unit tests while offloading 4,000 to 1,000,000 token workflows to Pure Gemini 4 with draft/session guards and local diff compaction, whereas <code>antigravity-flow</code> v0.3.4 passes 48/48 tests and enforces a strict 60-credit ceiling alongside <code>/project/&lt;id&gt;</code> isolation and Nano Banana 3 support over shared Google One AI pools. Moreover, <code>geo-score</code> v1.9.1 evaluates 85+ checks across 11 visibility dimensions with 0% tracking overhead, compared to proprietary SaaS auditors that require paid subscriptions. Additionally, pairing static HTML with top-level Organization, Person, Article, FAQPage, and HowTo schemas plus 28 explicit crawler directives (covering 18 international + 10 Chinese AI crawlers, incl. Bytespider &amp; PetalBot) makes documentation immediately parseable by retrieval agents. However, automated browser subagent workflows carry a practical trade-off and limitation: it should be noted that remote web UI selectors depend on upstream platform stability, and Cloudflare SVG badge caches refresh on a 6-hour (<code>s-maxage=21600</code>) edge cycle rather than instantaneously.',
       cs_quote:
         '“GEO means structuring public documentation with explicit AI crawler access, a curated llms.txt index, standalone JSON-LD entity schemas, and verifiable E-E-A-T trust pages so retrieval engines can cite primary engineering facts accurately.”',
       cs_quote_cite:
@@ -237,7 +289,7 @@
       faq_toggle: "View technical answer",
       faq_q1: "What is L.D. Studio Open-Source Hub?",
       faq_a1:
-        "L.D. Studio Open-Source Hub is the canonical static portfolio and technical documentation index for 12 source-available projects maintained by L.D. Studio (GitHub: qq136692547-cmyk) across four domains, alongside 6 commercial SkillPay Agent Skills. The hub itself runs with zero runtime dependencies and zero tracking telemetry.",
+        "L.D. Studio Open-Source Hub is the canonical static portfolio and technical documentation index for 15 source-available repositories maintained by L.D. Studio (GitHub: qq136692547-cmyk), 14 commercial SkillPay Agent Skills, plus dedicated /apps (9 live web tools, 6 HarmonyOS products, 3 Chrome MV3 extensions, QuickNote v0.2.5 desktop, WeChat mini-program) and /works (2 npm/MCP packages, 2 Zenodo DOIs, 5 YouTube MVs) directories. The hub itself runs with zero runtime dependencies and zero tracking telemetry.",
       faq_q2: "How does antigravity-aistudio preserve local IDE quota?",
       faq_a2:
         "antigravity-aistudio v0.2.3 routes heavy long-context reasoning (4,000 to 1,000,000 tokens), prompt tuning, and independent diff audits to Google AI Studio via Antigravity's built-in browser subagent using Pure Gemini 4 models (Hydrogen, Argon, Neon, Carbon) with Thinking level set to High or above, pre-fill draft/session isolation (check-session), local diff/log compaction (compact), and opt-in gemini.google.com prepare-only fallback (check-fallback). Local file edits, git commands, and test execution stay on the local workstation.",
@@ -246,17 +298,17 @@
         "antigravity-flow v0.3.4 enforces a Fail-Closed Live Credit Sniffer and pre-fill composer draft/session isolation (check-session) that validate both the visible credit indicator and active /project/<id> route before touching the composer or clicking Start generation. Static Nano Banana 3 images cost 0 credits within a 12-dispatch session soft cap, whereas paid Veo 3.1 or Omni 1.2 video shots pause in checkpoint mode under a 60-credit ceiling and 120-credit session limit.",
       faq_q4: "What is the difference between antigravity-aistudio, antigravity-flow, and geo-score?",
       faq_a4:
-        "antigravity-aistudio focuses on cloud text, code, and multimodal reasoning offload in Google AI Studio; antigravity-flow orchestrates storyboards, visual Ingredients, and Veo 3.1 / Omni 1.2 video generation in Google Flow; and geo-score is a standalone Generative Engine Optimization audit suite (web app, Chrome MV3 extension v1.9, CLI, and MCP server) that evaluates 85+ checks across 11 AI search visibility dimensions.",
+        "antigravity-aistudio focuses on cloud text, code, and multimodal reasoning offload in Google AI Studio; antigravity-flow orchestrates storyboards, visual Ingredients, and Veo 3.1 / Omni 1.2 video generation in Google Flow; and geo-score is a standalone Generative Engine Optimization audit suite (web app, Chrome MV3 extension v1.9.1, CLI and MCP server v1.8.0) that evaluates 85+ checks across 11 AI search visibility dimensions.",
       faq_q5: "Are these projects free, open source, and safe from telemetry tracking?",
       faq_a5:
-        "Yes. All 12 repositories listed in the catalog are source-available on GitHub—primarily under the MIT License (with antigravity-aistudio under Apache 2.0)—and are engineered without hidden tracking pixels or invasive telemetry. Local-first utilities such as QuickNote (SQLite), bookmark-health-master (Chrome MV3 v2.2.0), and anan-devtools process user data on-device, and this hub only makes an optional read-only GET call to the public GitHub API for star counts. Separately, L.D. Studio distributes 6 commercial Agent Skills via Alipay SkillPay under closed-source commercial licensing.",
+        "Yes. All 15 repositories listed in the catalog are source-available on GitHub—primarily under the MIT License (with antigravity-aistudio under Apache 2.0)—and are engineered without hidden tracking pixels or invasive telemetry. Local-first utilities such as QuickNote (v0.2.5 SQLite), bookmark-health-master (Chrome MV3 v2.2.1), and anan-devtools process user data on-device, and this hub only makes an optional read-only GET call to the public GitHub API for star counts. Separately, L.D. Studio distributes 14 commercial Agent Skills via Alipay SkillPay under closed-source commercial licensing.",
       disc_title: "AI Discovery Endpoints & Authoritative References",
       disc_endpoints_h3: "Machine-Readable Discovery Endpoints",
       disc_endpoints_p:
         "Read-only REST and static discovery endpoints require zero authentication. Automated AI crawlers should respect a polite <strong>rate limit</strong> of at most 1 request per 5 seconds (<code>X-RateLimit</code> guidance: 12 requests/minute).",
       ep_llms: "Curated LLM Markdown index (<200 lines)",
       ep_aitxt: "AI crawler permissions, attribution & licensing",
-      ep_summary: "Structured JSON catalog for all 12 projects",
+      ep_summary: "Structured JSON catalog for all 15 repos, 14 skills, apps & works",
       ep_faq: "Structured JSON Q&A dataset",
       ep_robots: "28 explicit allow rules covering 18 international + 10 Chinese AI crawlers (incl. Bytespider & PetalBot)",
       ep_sitemap: "Canonical XML page index",
@@ -290,14 +342,14 @@
       about_eyebrow: "Maintainer & Trust Profile",
       about_title: "About L.D. Studio Open-Source Lab",
       about_intro:
-        "L.D. Studio Open-Source Lab is an independent engineering initiative focused on pragmatic AI workflow plugins, local-first desktop and browser utilities, Generative Engine Optimization (GEO) tooling, and transparent e-commerce calculators. All 12 cataloged projects are published as source-available repositories on GitHub alongside 6 commercial Agent Skills on Alipay SkillPay.",
+        "L.D. Studio Open-Source Lab is an independent engineering initiative focused on pragmatic AI workflow plugins, local-first desktop and browser utilities, cross-platform HarmonyOS apps, Generative Engine Optimization (GEO) tooling, and transparent e-commerce calculators. All 15 cataloged open-source repositories live on GitHub alongside 14 commercial Agent Skills on Alipay SkillPay, 9 live web tools, 6 HarmonyOS products, and 5 YouTube music videos.",
       about_h2_principles: "Engineering & Verification Principles",
       about_li_1:
         "Fail-closed safety boundaries: flagship plugins (antigravity-aistudio v0.2.3 under Apache 2.0 with 283/283 passing tests, and antigravity-flow v0.3.4 with 48/48 passing tests) enforce strict zero-retry gates, composer draft/session isolation, and explicit credit ceilings before executing remote actions.",
       about_li_2:
-        "Local-first data custody: developer tools such as QuickNote (SQLite), bookmark-health-master (Chrome MV3 v2.2.0), and anan-devtools keep user data on-device by default.",
+        "Local-first data custody: developer tools such as QuickNote (v0.2.5 SQLite), bookmark-health-master (Chrome MV3 v2.2.1), and anan-devtools keep user data on-device by default.",
       about_li_3:
-        "Open benchmarking: geo-score v1.9 evaluates 85+ checks across 11 AI search dimensions transparently in the browser, CLI, and MCP server.",
+        "Open benchmarking: geo-score (Chrome MV3 v1.9.1, npm/MCP v1.8.0, Zenodo dataset v1.0.0) evaluates 85+ checks across 11 AI search dimensions transparently.",
       about_h2_contact: "Public Contact & Verification Channels",
       about_contact_p:
         "For technical questions, security disclosures, or repository feedback, open an issue or review commit history through the verified public channels below:",
@@ -305,8 +357,8 @@
       about_link_issues: "antigravity-aistudio Issue Tracker",
       about_link_geoscore: "GeoScore Live Scanner (geoscore.help)",
       about_link_skillpay: "L.D. Studio Commercial Storefront (Alipay SkillPay)",
-      about_link_home: "Return to 12-Project Open-Source Hub",
-      about_byline_updated: 'Last updated <time datetime="2026-12-29">December 29, 2026</time>',
+      about_link_home: "Return to 15-Repository Open-Source Hub",
+      about_byline_updated: 'Last updated <time datetime="2026-12-30">December 30, 2026</time>',
       about_h2_credentials: "Verified Credentials & Certifications",
       about_cred_issuer: "Google for Education",
       about_cred_status: "Verified · 3-Year Term",
@@ -326,7 +378,11 @@
       nf_cta_nb3: "Open NB3 Workbench",
       nf_dir_title: "Direct Hub Destinations",
       nf_r1_title: "Open-Source Hub",
-      nf_r1_note: "12 repositories & 6 SkillPay skills",
+      nf_r1_note: "15 repositories & 14 SkillPay skills",
+      nf_r5_title: "Apps & Platforms",
+      nf_r5_note: "9 web, 6 HarmonyOS, desktop & extensions",
+      nf_r6_title: "Research & MVs",
+      nf_r6_note: "2 npm/MCP, 2 Zenodo DOIs & 5 YouTube MVs",
       nf_r2_title: "Nano Banana 3 Workbench",
       nf_r2_note: "SVG layering, token calculator & editor",
       nf_r3_title: "Engineering Blog",
@@ -440,7 +496,7 @@
       nb3_eco_sp_more: "MoFei Portrait Cover v2.0 & Shadow Outfit Flatlay",
       nb3_eco_sp_desc:
         "Pre-built Chinese portrait typography covers (¥9.90) and 3:4 sunlight wood-floor flatlay prompt skills (¥2.90), exclusively licensed on Alipay SkillPay for creators using Nano Banana 3.",
-      nb3_eco_store: "All 6 Skills →",
+      nb3_eco_store: "All 14 Skills →",
       nb3_arch_title: "Why Does Nano Banana 3 Change Static Web & Creator Workflows?",
       nb3_arch_prose:
         "Architectural analysis of Google's December 8, 2026 Nano Banana 3 (<code>gemini-nano-banana-3</code>) release shows a clear shift from flat raster generation toward structured, layer-aware visual production; therefore, developer and creator tooling must evolve beyond single-box text wrappers. Specifically, <dfn>svg_layering</dfn> refers to outputting grouped vector SVG layers with live editable typography rather than flattened pixels. For example, unlike earlier diffusion pipelines that force full-image regeneration whenever a single headline typo or color swatch changes, Nano Banana 3 supports 3 to 6 full-canvas PNG layer decomposition with automatic occluded-background infill and native RGBA alpha transparency. Moreover, token-based pricing stays predictable across production scales: standard output bills $0.0336 per 1K image (1,120 tokens) and $0.0504 per 2K image (1,680 tokens), while the Batch API reduces every resolution tier by exactly 50% down to $0.0168 at 1K and $0.1701 at 8K (8192 × 8192px). Additionally, every generated asset embeds SynthID watermarking and C2PA Content Credentials for verifiable provenance, and our open-source <code>antigravity-flow</code> v0.3.4 plugin passes 48/48 unit tests (331/331 combined flagship tests across our verified GitHub portfolio, backed by independent cross-vendor code review and public GitHub stars) to guard shared Google Flow credit pools. However, engineers should evaluate an important trade-off and limitation: it should be noted that <code>gemini-nano-banana-3</code> offers no free tier in the Gemini Developer API, requiring paid AI Studio or Vertex AI billing, whereas zero-cost exploration relies on the Gemini app or Google Flow's 50 non-rollover daily credits.",
@@ -764,7 +820,7 @@
     zh: {
       page_title_home: "L.D. Studio | 开源工程工作台 & Antigravity AI Studio",
       meta_desc_home:
-        "L.D. Studio 官方开源导航：涵盖 Antigravity AI 插件、本地优先工具、GeoScore 诊断等 12 个开源项目，及 6 款支付宝 SkillPay 商业技能。",
+        "L.D. Studio 官方导航：涵盖 15 个开源仓库、14 款支付宝 SkillPay 商业技能、9 个在线 Web 工具、6 款鸿蒙应用、3 款 Chrome 扩展与 5 首音乐 MV。",
       page_title_about: "关于与作者资质 | L.D. Studio 开源实验室",
       meta_desc_about:
         "关于 L.D. Studio 开源实验室：维护者工程原则、测试验证标准、SkillPay 商业货架与公开 GitHub 联系渠道。",
@@ -791,7 +847,7 @@
         "云端到本地 AI 编程工作流实证基准：对比 1M Token Gemini 4 云端卸载、Google Flow 积分防线、本地 SQLite 笔记库与 GeoScore 100/100 静态站架构。",
       page_title_not_found: "页面未找到 (404) | L.D. Studio 开源实验室",
       meta_desc_not_found:
-        "您访问的页面在 dengli.cyou 上不存在。可返回 L.D. Studio 开源导航首页浏览 12 个开源项目、Nano Banana 3 工作台或技术实战专栏。",
+        "您访问的页面在 dengli.cyou 上不存在。可返回首页浏览 15 个开源仓库、/apps 全平台应用目录、/works 作品与研究页或技术实战专栏。",
       lang_toggle_text: "EN",
       lang_toggle_aria: "Switch to English",
       skip_link: "跳过导航直达项目",
@@ -799,9 +855,13 @@
       brand_aria: "L.D. Studio 开源工作台首页",
       brand_subtitle: "开源工程工作台",
       nav_aria: "主导航",
-      nav_projects: "开源项目 (12)",
-      nav_skillpay: "SkillPay (6)",
-      nav_nb3: "NB3 工作台",
+      nav_projects: "开源项目 (15)",
+      nav_apps: "应用",
+      nav_works: "作品",
+      apps_crumb: "应用与全平台",
+      works_crumb: "研究与 MV",
+      nav_skillpay: "SkillPay (14)",
+      nav_nb3: "NB3",
       nav_blog: "技术专栏",
       nav_comparison: "验证矩阵",
       nav_case_study: "GEO 实证",
@@ -817,29 +877,35 @@
       hero_status_tag: "零遥测 · 生产级单元测试实证",
       hero_title: "务实的 AI 插件、本地优先工具与 Web 效率套件",
       hero_lead:
-        "精选 12 个源码公开仓库与 6 款在售商业 Agent Skill——零运行时冗余、严格安全边界与可验证工程架构。",
+        "精选 15 个源码公开仓库、14 款在售商业 Agent Skill、9 个在线 Web 工具、6 款鸿蒙应用、3 款 Chrome 扩展与 5 首 YouTube MV——零运行时冗余与埋点。",
       hero_stats_aria: "开源项目核心指标",
       stat_repos: "开源仓库",
       stat_skills: "SkillPay 在售技能",
       stat_tests: "旗舰单元测试通过",
       stat_telemetry: "运行时追踪埋点",
-      hero_cta_primary: "检索 12 个开源项目 ↓",
-      hero_cta_skillpay: "L.D. Studio 商业工坊 (6)",
+      hero_cta_primary: "检索 15 个开源项目 ↓",
+      hero_cta_skillpay: "L.D. Studio 商业工坊 (14)",
       hero_cta_secondary: "GitHub 主页 →",
-      sp_title: "L.D. Studio｜支付宝 SkillPay 商业货架（6 款在售）",
+      gw_apps_kicker: "全平台在线软件目录",
+      gw_apps_title: "全平台应用与发行版 →",
+      gw_apps_meta: "9 Web · 6 鸿蒙（7 形态）· 1 微信 · 1 桌面 · 3 Chrome MV3",
+      gw_works_kicker: "开源数据与音视频",
+      gw_works_title: "开发包、DOI 与音乐 MV →",
+      gw_works_meta: "2 npm / MCP · 2 Zenodo DOI · 3 数据仓库 · 5 YouTube MV + Shorts",
+      sp_title: "L.D. Studio｜支付宝 SkillPay 商业货架（14 款在售）",
       sp_lead:
-        "全部 6 款商业 Agent Skill 均通过支付宝 AI 付安全扫描——零 Bun 依赖、零隐私外传，兼容 WorkBuddy、豆包工作、千问办公、Cursor、Codex 与 Claude Code。",
-      sp_store_cta: "前往 SkillPay 公开货架（6 款在售）→",
+        "全部 14 款商业 Agent Skill 均经公开货架 API 实时核验为 ON_SHELF——零 Bun 依赖、零隐私外传，兼容 WorkBuddy、豆包工作、千问办公、Cursor、Codex 与 Claude Code。",
+      sp_store_cta: "前往 SkillPay 公开货架（14 款在售）→",
       sp_ip_badge: "商业版权说明",
       sp_ip_note:
-        "与上方 12 个开源项目（主要采用 MIT 协议，其中 antigravity-aistudio 为 Apache 2.0）不同，本区商业 Skill 仅展示公开预览，核心提示词与脚本均通过支付宝 SkillPay 正版授权交付。",
+        "与上方 15 个开源项目（主要采用 MIT 协议，其中 antigravity-aistudio 为 Apache 2.0）不同，本区商业 Skill 仅展示公开预览，核心提示词与脚本均通过支付宝 SkillPay 正版授权交付。",
       sp_badge_new: "上新",
       sp_badge_live: "货架在售",
       sp_cta_buy: "前往 SkillPay 获取 →",
-      sp_cta_trial: "免费试用 5 次 / 订阅 →",
+      sp_cta_trial: "免费试用 →",
       sp_c1_alt: "公众号一键排版台商业 Skill 展示横幅（12 套原创微信内联主题）",
       sp_c1_price: "买断制 · ¥6.90",
-      sp_c1_title: "公众号一键排版台｜12套主题无损导出",
+      sp_c1_title: "公众号一键排版台｜12套主题免手调导出",
       sp_c1_desc:
         "30 秒将 Markdown 或纯文本草稿转为带绝对内联样式的微信兼容 HTML，含 12 套原创商业主题、智能中英排版纠偏、一键复制预览壳与纯 Node ESM 零依赖引擎。",
       sp_c2_alt: "小红书公众号视觉导演商业 Skill 展示横幅（组图分镜与中文字形协议）",
@@ -865,6 +931,37 @@
       sp_c6_title: "穿搭衣影｜3:4 第一人称光影平铺",
       sp_c6_desc:
         "将单人或多人穿搭参考照转换为 3:4 竖幅午后阳光木地板俯拍写实平铺图提示词，适配 Nano Banana 3 多轮一致性与自然光影人影。",
+      sp_c7_alt: "商业演示信息图工坊横幅（16:9 交互式 HTML 演示）",
+      sp_c7_price: "买断制 · ¥49.90",
+      sp_c7_title: "商业演示信息图工坊｜一键直出PPT",
+      sp_c7_desc: "零依赖矢量演示引擎，输入文稿直出支持键盘翻页、演讲者备注与就地改字的 16:9 交互式 HTML 幻灯片。",
+      sp_c8_alt: "出海双语精翻母语级技术长文工坊横幅",
+      sp_c8_price: "订阅制 · ¥19.90/月",
+      sp_c8_title: "出海双语精翻｜母语级技术长文工坊",
+      sp_c8_desc: "三阶反机翻校对流与 AI/SaaS/跨境术语矩阵，支持 5 次免费试用且到期不自动续费。",
+      sp_c9_alt: "全栈代码洁癖守卫横幅（覆盖多语言命名与重构审查）",
+      sp_c9_price: "买断制 · ¥9.90",
+      sp_c9_title: "全栈代码洁癖守卫｜命名与重构审查",
+      sp_c9_desc: "覆盖 TS/JS/Python/Java/Go/Rust 命名惯用法、废话注释清理、复杂度重构热点与 PR 提交红线清单。",
+      sp_c10_alt: "商业合同红线审查横幅（风险批注与谈判话术）",
+      sp_c10_price: "订阅制 · ¥29.90/月",
+      sp_c10_title: "商业合同红线审查｜风险批注谈判话术台",
+      sp_c10_desc: "确定性预检引擎覆盖 6 大商业合同剧本与 36 条风险扫描，输出离线 HTML 报告，含 5 次免费试用。",
+      sp_c11_alt: "求职简历定投精修横幅（ATS 体检与面试攻防）",
+      sp_c11_price: "买断制 · ¥19.90",
+      sp_c11_title: "求职简历定投精修｜ATS匹配面试攻防",
+      sp_c11_desc: "5 维 JD 拆解与确定性 ATS 得分、反造假 STAR 精修（缺数据标待补）及 3 套单栏 A4 模板。",
+      sp_c12_alt: "AI 编程需求架构台横幅（4 阶段 SDD 门禁）",
+      sp_c12_price: "买断制 · ¥39.90",
+      sp_c12_title: "AI编程需求架构台｜PRD门禁上线清单",
+      sp_c12_desc: "4 阶段 SDD 硬门禁，产出 Non-Goals、OWASP 必检、SPEC/TASKS 交接文档与 36 项上线看板。",
+      sp_c13_price: "买断制 · ¥49.90",
+      sp_c13_title: "招投标废标体检台｜扫标行号溯源响应矩阵",
+      sp_c13_desc: "纯本地零依赖审标台，输出 1-based 行号废标风险事实、分位报价校验与暗标防泄密扫描。",
+      sp_c14_alt: "NanoBanana3 电商商拍技能横幅（分层 SVG 工作流）",
+      sp_c14_price: "买断制 · ¥29.90",
+      sp_c14_title: "NanoBanana3电商商拍技能",
+      sp_c14_desc: "50 套跨境商拍提示词矩阵、离线 SVG 换肤、Batch .jsonl 导出与 1K–8K SKU ROI 测算。",
       footer_skillpay_link: "L.D. Studio（支付宝 SkillPay 货架）",
       spotlight_img_alt:
         "Antigravity AI Studio v0.2.3 Pure Gemini 4 云端卸载架构手绘技术展示横幅",
@@ -878,12 +975,12 @@
       copy_cmd_aria: "复制 Antigravity AI Studio 安装命令",
       spotlight_repo_btn: "查看仓库 →",
       spotlight_flow_btn: "antigravity-flow v0.3.4",
-      catalog_title: "全部 12 个开源项目",
+      catalog_title: "全部 15 个开源项目",
       catalog_lead: "按领域筛选或输入技术栈、运行时、工作流关键词实时检索。",
       search_label: "按名称、技术栈或功能关键词搜索项目",
       search_placeholder: "按名称、技术栈或功能搜索项目...",
       filter_bar_aria: "按技术领域筛选项目",
-      filter_all: "全部 (12)",
+      filter_all: "全部 (15)",
       filter_ai: "AI 与 Gemini 插件",
       filter_dev: "本地优先工具",
       filter_geo: "AI 搜索 (GEO)",
@@ -897,6 +994,7 @@
       stars_total_label: "GitHub 仓库总 Stars：",
       action_source: "查看源码 →",
       action_live_site: "在线体验",
+      action_release: "发行版",
       action_live_demo: "在线体验",
       action_chrome_ext: "Chrome 扩展",
       card_flow_desc:
@@ -915,26 +1013,35 @@
         "基于 Google Gemini Search Grounding 驱动的 Magpie 实时联网搜索 API 插件。",
       card_04_note: "实时联网搜索",
       card_05_desc:
-        "基于 Rust + Tauri 打造的极速离线优先 AI 开发者便签，内置 100% 本地 SQLite 数据保险库与原生 DeepSeek 集成。",
-      card_05_note: "本地桌面保险库",
+        "基于 Rust + Tauri 打造的极速离线优先 AI 开发者便签，内置 100% 本地 SQLite 数据保险库与原生 DeepSeek 集成（GitHub Release v0.2.5）。",
+      card_05_note: "v0.2.5 · 本地桌面保险库",
       card_06_desc:
-        "100% 本地优先的 Chrome MV3 书签体检扩展（v2.2.0），支持 Range-GET 防 403 护盾与 Cloudflare DoH 死链诊断、16 大云与开发生态聚类、受保护文件夹及原子级一键回滚。",
-      card_06_note: "v2.2.0 · Chrome MV3 扩展",
+        "100% 本地优先的 Chrome MV3 书签体检扩展（商店版 v2.2.1），支持 Range-GET 防 403 护盾与 Cloudflare DoH 死链诊断、16 大云与开发生态聚类、受保护文件夹及原子级一键回滚。",
+      card_06_note: "v2.2.1 · Chrome MV3 扩展",
       card_07_desc:
         "免费纯前端在线开发者工具箱（UUID、Base64、JSON、JWT、哈希、正则、Cron、时区等 21 款工具），零追踪完全开源。",
       card_07_note: "21 款在线工具",
       card_08_desc:
-        "一站式生成式引擎优化（GEO/AEO）审计平台（11 维度 85 项检测），集成 Chrome 扩展 v1.9、终端 CLI、MCP 服务与开源实战手册。",
-      card_08_note: "v1.9 · 85 项检测",
+        "一站式生成式引擎优化（GEO/AEO）审计平台（11 维度 85 项检测），集成 Chrome 扩展 v1.9.1、npm CLI 与 MCP v1.8.0 及 Zenodo 开放数据集 v1.0.0。",
+      card_08_note: "v1.9.1 · 85 项检测",
       card_10_desc:
         "免费 TikTok Shop 卖家工具集，包含佣金/费用计算器、利润测算及 Amazon 与 TikTok Shop 对比分析。",
-      card_10_note: "卖家测算套件",
+      card_10_note: "v1.0.1 扩展 · 网页套件",
       card_11_desc:
         "免费 Amazon FBA 费用与利润计算器，清晰拆解各项成本、毛利率与投资回报率（ROI）。",
       card_11_note: "利润与 ROI 测算",
       card_12_desc:
         "爱看盘 — AI 驱动的 A 股市场智能复盘与日常交易分析 Web 应用。",
       card_12_note: "AI 盘后复盘",
+      card_13_desc:
+        "2026 美国 TikTok Shop 实测费率数据集（24 档 FBT 履约费、佣金、仓储、退货）与零依赖 Node CLI（联动 ttcalc.shop）。",
+      card_13_note: "MIT · 费率数据集",
+      card_14_desc:
+        "经验证的 gemini-nano-banana-3 电商商拍提示词、成本测算与实时可编辑分层 SVG 示例。",
+      card_14_note: "MIT · NB3 提示词库",
+      card_15_desc:
+        "SenseNova U1.5 Lite 生图提示词工作室，含公开 Codex Skill、提示词工程方法论与海报/信息图示例。",
+      card_15_note: "MIT · Codex Skill",
       empty_text: "没有找到匹配当前筛选条件或关键词的开源项目。",
       empty_reset: "重置筛选条件",
       cmp_title: "旗舰插件与核心工具验证矩阵",
@@ -956,19 +1063,20 @@
       cmp_r2_quota: "防穿透积分嗅探器；60 积分单次 / 120 积分会话上限",
       cmp_r3_stack: "JS · MV3 · CLI · MCP",
       cmp_r3_scope: "面向 AI 抓取、llms.txt、Schema 与 E-E-A-T 的 GEO/AEO 审计",
-      cmp_r3_tests: "v1.9 · 11 维度 85+ 项检测",
+      cmp_r3_tests: "商店 v1.9.1 · npm/MCP v1.8.0",
       cmp_r3_quota: "100% 浏览器端免费审计；MIT · 零埋点",
       cmp_r4_stack: "JS · Chrome MV3",
       cmp_r4_scope: "抗 WAF 死链探测（Range-GET + DoH）与 16 大生态聚类",
-      cmp_r4_tests: "v2.2.0 · Chrome 商店版",
+      cmp_r4_tests: "商店 v2.2.1 · 论文 v2.2.0",
       cmp_r4_quota: "100% 本地托管；目录保护与原子级回滚",
       cs_title: "GEO 基准实证案例：静态开源主页全栈优化",
       byline_author: "作者：L.D. Studio",
       byline_published: "发布于 2026 年 4 月 10 日",
       byline_updated: '最近更新 <time datetime="2026-12-16">2026-12-16</time>',
+      cs_byline_updated: '最近更新 <time datetime="2026-12-30">2026-12-30</time>',
       byline_proof: "已通过 GeoScore 100/100 审计、Chrome 商店验证及 331/331 旗舰单元测试",
       cs_prose:
-        '生成式引擎优化（GEO）的基准测试分析表明，仅靠简洁的前端视觉界面并不足以让 AI 搜索引擎稳定引用你的站点；事实上，本开源导航站在 <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> 上的基线审计得分为 53 / 100（53.0%），核心短板在于缺少机器可读的发现端点以及独立顶层的 JSON-LD 实体描述。因此，我们围绕可验证的开源工程基准对主页进行了系统性重构：<code>antigravity-aistudio</code> v0.2.3 在 283 项单元测试中保持 100% 通过率，在将 4,000 至 1,000,000 Token 的重度推理任务卸载至纯 Gemini 4 的同时提供草稿/会话隔离、本地 Diff 压缩与可选网页兜底；与此同时，<code>antigravity-flow</code> v0.3.4 通过了全部 48 项测试，在 <code>/project/&lt;id&gt;</code> 会话隔离与 Nano Banana 3 支持之上对共享 Google One AI 积分池强制执行 60 积分单次硬顶保护。此外，<code>geo-score</code> v1.9 以 0% 遥测追踪开销在浏览器端执行 11 个维度 85 项透明检测，显著优于依赖付费订阅的闭源工具。同时，在静态 HTML 中显式配置顶层 Organization、Person、Article、FAQPage 与 HowTo 结构化数据以及 28 条显式爬虫放行规则（覆盖 18 国际 + 10 国产 AI 与搜索爬虫，含 Bytespider 与 PetalBot）后，检索智能体可以直接解析所有工程事实。然而，这类浏览器子智能体工作流也存在客观的权衡与局限性：需要注意的是，自动化交互依赖上游网页界面稳定度，而且 Cloudflare 对外暴露的评分徽章边缘缓存周期为 6 小时（<code>s-maxage=21600</code>），代码推送后不会在徽章图像上立即生效，这一点在实际运维与社区反馈中均需如实说明。',
+        '生成式引擎优化（GEO）的基准测试分析表明，仅靠简洁的前端视觉界面并不足以让 AI 搜索引擎稳定引用你的站点；事实上，本开源导航站在 <a href="https://geoscore.help/" target="_blank" rel="noopener noreferrer">GeoScore</a> 上的基线审计得分为 53 / 100（53.0%），核心短板在于缺少机器可读的发现端点以及独立顶层的 JSON-LD 实体描述。因此，我们围绕可验证的开源工程基准对主页进行了系统性重构：<code>antigravity-aistudio</code> v0.2.3 在 283 项单元测试中保持 100% 通过率，在将 4,000 至 1,000,000 Token 的重度推理任务卸载至纯 Gemini 4 的同时提供草稿/会话隔离、本地 Diff 压缩与可选网页兜底；与此同时，<code>antigravity-flow</code> v0.3.4 通过了全部 48 项测试，在 <code>/project/&lt;id&gt;</code> 会话隔离与 Nano Banana 3 支持之上对共享 Google One AI 积分池强制执行 60 积分单次硬顶保护。此外，<code>geo-score</code> v1.9.1 以 0% 遥测追踪开销在浏览器端执行 11 个维度 85 项透明检测，显著优于依赖付费订阅的闭源工具。同时，在静态 HTML 中显式配置顶层 Organization、Person、Article、FAQPage 与 HowTo 结构化数据以及 28 条显式爬虫放行规则（覆盖 18 国际 + 10 国产 AI 与搜索爬虫，含 Bytespider 与 PetalBot）后，检索智能体可以直接解析所有工程事实。然而，这类浏览器子智能体工作流也存在客观的权衡与局限性：需要注意的是，自动化交互依赖上游网页界面稳定度，而且 Cloudflare 对外暴露的评分徽章边缘缓存周期为 6 小时（<code>s-maxage=21600</code>），代码推送后不会在徽章图像上立即生效，这一点在实际运维与社区反馈中均需如实说明。',
       cs_quote:
         "“GEO 的核心在于为公开技术文档提供清晰的 AI 爬虫放行策略、规范化的 llms.txt 索引、独立顶层 JSON-LD 实体以及可验证的 E-E-A-T 信任页面，从而让生成式检索系统准确引用一手工程事实。”",
       cs_quote_cite:
@@ -990,7 +1098,7 @@
       faq_toggle: "展开查看技术解答",
       faq_q1: "什么是 L.D. Studio 开源导航官网？",
       faq_a1:
-        "L.D. Studio 开源导航官网是团队维护的 12 个原创开源项目（GitHub: qq136692547-cmyk）的权威静态索引与技术文档中心，同时展示在支付宝 SkillPay 上架的 6 款商业 Agent Skill。站点本身零运行时依赖、零追踪埋点。",
+        "L.D. Studio 开源导航官网是团队维护的 15 个原创开源仓库（GitHub: qq136692547-cmyk）、14 款支付宝 SkillPay 商业技能的权威静态索引，并设独立 /apps（9 个在线工具站、6 款鸿蒙产品、3 款 Chrome 扩展、QuickNote v0.2.5 桌面端与微信小程序）与 /works（2 个 npm/MCP 包、2 项 Zenodo DOI、5 首 YouTube MV）目录。站点本身零运行时依赖、零追踪埋点。",
       faq_q2: "antigravity-aistudio 如何实现零消耗本地 IDE 配额？",
       faq_a2:
         "antigravity-aistudio v0.2.3 通过 Antigravity 内置浏览器子智能体，将 4,000 至 1,000,000 Token 的长上下文推理、Prompt 调优与独立 Diff 终审卸载至 Google AI Studio 纯 Gemini 4（Hydrogen、Argon、Neon、Carbon，强制 Thinking High+），同时内置草稿保护与跨会话隔离（check-session）、上传前本地 Diff/日志压缩（compact）与可选 gemini.google.com 仅备稿兜底通道（check-fallback），而本地文件改写、Git 操作与单元测试留在本地执行。",
@@ -999,17 +1107,17 @@
         "antigravity-flow v0.3.4 内置防穿透实时积分嗅探器与写稿前草稿/跨项目会话隔离（check-session），在写入提示词或点击生成前同步校验可见积分提示与 /project/<id> 路由；0 积分静态 Nano Banana 3 生图在单会话 12 次软上限内自动执行，而付费 Veo 3.1 或 Omni 1.2 视频任务默认进入检查点确认模式，受单次 60 积分硬顶与单会话 120 积分上限约束。",
       faq_q4: "antigravity-aistudio、antigravity-flow 与 geo-score 的定位有何区别？",
       faq_a4:
-        "antigravity-aistudio 专注于 Google AI Studio 中的云端文本、代码与多模态重度推理卸载；antigravity-flow 专注于 Google Flow 影视分镜、资产管理与 Veo 3.1 / Omni 1.2 视频渲染编排；geo-score 则是独立的 GEO/AEO AI 搜索诊断平台（含 Web 应用、Chrome MV3 扩展 v1.9、CLI 与 MCP 服务），覆盖 11 个维度 85+ 项检测。",
+        "antigravity-aistudio 专注于 Google AI Studio 中的云端文本、代码与多模态重度推理卸载；antigravity-flow 专注于 Google Flow 影视分镜、资产管理与 Veo 3.1 / Omni 1.2 视频渲染编排；geo-score 则是独立的 GEO/AEO AI 搜索诊断平台（含 Web 应用、Chrome MV3 扩展 v1.9.1、CLI 与 MCP 服务 v1.8.0），覆盖 11 个维度 85+ 项检测。",
       faq_q5: "这些项目是否免费开源且无任何隐私追踪？",
       faq_a5:
-        "是的。目录收录的全部 12 个仓库均在 GitHub 公开源码（主要采用 MIT 协议，其中 antigravity-aistudio 采用 Apache 2.0），绝不含隐藏追踪像素或侵入式埋点。QuickNote（SQLite）、bookmark-health-master（Chrome MV3 v2.2.0）与 anan-devtools 等本地优先工具均在用户本地处理数据；本导航站仅向公开 GitHub REST API 发起一次可选只读请求刷新 Star 数。此外，L.D. Studio 在支付宝 SkillPay 提供 6 款闭源商业授权技能。",
+        "是的。目录收录的全部 15 个仓库均在 GitHub 公开源码（主要采用 MIT 协议，其中 antigravity-aistudio 采用 Apache 2.0），绝不含隐藏追踪像素或侵入式埋点。QuickNote（v0.2.5 SQLite）、bookmark-health-master（Chrome MV3 v2.2.1）与 anan-devtools 等本地优先工具均在用户本地处理数据；本导航站仅向公开 GitHub REST API 发起一次可选只读请求刷新 Star 数。此外，L.D. Studio 在支付宝 SkillPay 提供 14 款闭源商业授权技能。",
       disc_title: "AI 发现端点与权威参考资料",
       disc_endpoints_h3: "机器可读发现端点",
       disc_endpoints_p:
         "以下只读静态发现端点与 REST 资源无需鉴权即可访问。请自动化 AI 爬虫遵守礼貌抓取<strong>速率限制（rate limit）</strong>：每秒不超过 0.2 次请求，即每 5 秒最多 1 次请求（<code>X-RateLimit</code> 建议：12 次/分钟）。",
       ep_llms: "面向大模型的精选 Markdown 站点索引（<200 行）",
       ep_aitxt: "AI 爬虫授权范围、署名规范与开源协议声明",
-      ep_summary: "覆盖全部 12 个项目的结构化 JSON 摘要",
+      ep_summary: "覆盖 15 个仓库、14 款技能、应用与作品的结构化 JSON 摘要",
       ep_faq: "结构化 JSON 常见问题数据集",
       ep_robots: "显式配置 28 条放行规则（覆盖 18 国际 + 10 国产 AI 与搜索爬虫，含 Bytespider 与 PetalBot）",
       ep_sitemap: "规范 XML 站点页面索引",
@@ -1042,14 +1150,14 @@
       about_eyebrow: "维护者与信任档案",
       about_title: "关于 L.D. Studio 开源实验室",
       about_intro:
-        "L.D. Studio 开源实验室专注于务实的 AI 工作流插件、本地优先桌面与浏览器效率工具、生成式引擎优化（GEO）诊断工具以及透明的跨境电商/金融计算器。收录的 12 个项目均在 GitHub 公开源码，同时在支付宝 SkillPay 上架 6 款原创商业 Agent Skill。",
+        "L.D. Studio 开源实验室专注于务实的 AI 工作流插件、本地优先桌面与浏览器效率工具、跨平台鸿蒙应用、生成式引擎优化（GEO）诊断工具以及透明的跨境电商/金融计算器。收录的 15 个开源仓库均在 GitHub 公开源码，同时在支付宝 SkillPay 上架 14 款原创商业 Agent Skill、9 个在线 Web 工具、6 款鸿蒙产品与 5 首 YouTube 音乐 MV。",
       about_h2_principles: "工程原则与验证标准",
       about_li_1:
         "防穿透安全边界：旗舰插件（antigravity-aistudio v0.2.3 采用 Apache 2.0 且 283/283 项测试全通、antigravity-flow v0.3.4 含 48/48 项测试全通）在远程动作前强制执行零重试核验熔断、草稿/跨会话隔离与积分上限控制。",
       about_li_2:
-        "本地优先数据托管：QuickNote（SQLite）、bookmark-health-master（Chrome MV3 v2.2.0）与 anan-devtools 默认将用户数据完全保存在本地设备。",
+        "本地优先数据托管：QuickNote（v0.2.5 SQLite）、bookmark-health-master（Chrome MV3 v2.2.1）与 anan-devtools 默认将用户数据完全保存在本地设备。",
       about_li_3:
-        "透明基准评测：geo-score v1.9 在浏览器端、CLI 与 MCP 服务中公开执行 11 个维度 85+ 项 AI 搜索可见度检测。",
+        "透明基准评测：geo-score（Chrome MV3 v1.9.1、npm/MCP v1.8.0、Zenodo 数据集 v1.0.0）公开执行 11 个维度 85+ 项 AI 搜索可见度检测。",
       about_h2_contact: "公开联系与核验渠道",
       about_contact_p:
         "如需技术交流、安全反馈或提交功能建议，请通过以下经验证的公开渠道提交 Issue 或查阅提交记录：",
@@ -1057,8 +1165,8 @@
       about_link_issues: "antigravity-aistudio Issue 反馈入口",
       about_link_geoscore: "GeoScore 在线扫描器（geoscore.help）",
       about_link_skillpay: "L.D. Studio 商业技能货架（支付宝 SkillPay）",
-      about_link_home: "返回 12 个开源项目导航首页",
-      about_byline_updated: '最近更新 <time datetime="2026-12-29">2026-12-29</time>',
+      about_link_home: "返回 15 个开源仓库导航首页",
+      about_byline_updated: '最近更新 <time datetime="2026-12-30">2026-12-30</time>',
       about_h2_credentials: "已验证官方认证与资质",
       about_cred_issuer: "Google for Education",
       about_cred_status: "官方可验真 · 有效期 3 年",
@@ -1078,7 +1186,11 @@
       nf_cta_nb3: "打开 NB3 工作台",
       nf_dir_title: "常用核心入口",
       nf_r1_title: "开源导航首页",
-      nf_r1_note: "12 个开源仓库与 6 款 SkillPay 技能",
+      nf_r1_note: "15 个开源仓库与 14 款 SkillPay 技能",
+      nf_r5_title: "应用与全平台",
+      nf_r5_note: "9 个 Web、6 款鸿蒙、桌面端与扩展",
+      nf_r6_title: "研究与 MV",
+      nf_r6_note: "2 个 npm/MCP、2 项 DOI 与 5 首 MV",
       nf_r2_title: "Nano Banana 3 工作台",
       nf_r2_note: "分层 SVG、Token 成本精算与编辑器",
       nf_r3_title: "技术实战专栏",
@@ -1111,7 +1223,7 @@
       terms_li_1:
         "本站链接的开源仓库均适用其各自发布的许可证（主要为 MIT 协议，其中 antigravity-aistudio 采用 Apache 2.0 协议）；除非另有说明，站点文档采用 CC BY-SA 4.0 协议。",
       terms_li_2:
-        "L.D. Studio 板块展示的 6 款商业 Agent Skill 属于闭源商业产品，仅通过支付宝 SkillPay（skillpay.alipay.com/public/ldstudio）正版授权交付；本站公开预览不授予再分发权限。",
+        "L.D. Studio 板块展示的商业 Agent Skill 属于闭源商业产品，仅通过支付宝 SkillPay（skillpay.alipay.com/public/ldstudio）正版授权交付；本站公开预览不授予再分发权限。",
       terms_li_3:
         "所有工具、计算器与工作流插件均按“现状”提供，不附带任何明示或暗示担保；金融复盘与跨境电商测算工具仅作信息辅助参考，不构成投资或法律建议。",
       terms_h2_agents: "自动化爬虫与第三方商标声明",
@@ -1191,7 +1303,7 @@
       nb3_eco_sp_more: "墨扉字影 v2.0 与 穿搭衣影（SkillPay 现成视觉提示词）",
       nb3_eco_sp_desc:
         "专为小红书/公众号打造的中文人像花字封面（¥9.90）与 3:4 阳光木地板穿搭平铺（¥2.90），已适配 Nano Banana 3 并通过支付宝 SkillPay 正版交付。",
-      nb3_eco_store: "浏览全部 6 款技能 →",
+      nb3_eco_store: "浏览全部 14 款技能 →",
       nb3_arch_title: "为什么 Nano Banana 3 正在改写静态 Web 与创作者视觉工作流？",
       nb3_arch_prose:
         "对 Google 于 2026 年 12 月 8 日发布的 Nano Banana 3（<code>gemini-nano-banana-3</code>）进行架构剖析可以发现，AI 生图正从单层位图全面转向结构化、图层可编辑的生产资产；因此，开发者与创作者工具也必须超越单一输入框的浅层套壳。具体而言，<dfn>svg_layering</dfn> 是指直接输出结构化分组矢量 SVG 与实时可编辑文字图层，而非扁平像素。例如，相比早期扩散模型改一个标题错字就必须整图重绘，Nano Banana 3 支持 3 至 6 层全画幅 PNG 图层拆解与遮挡背景自动补全以及原生 RGBA 透明通道抠图。此外，其按输出 Token 计费的结构高度透明：标准调用 1K 为 $0.0336/张（1,120 Token）、2K 为 $0.0504/张（1,680 Token），而 Batch 批处理 API 全档位直降 50%（1K 低至 $0.0168，8K 低至 $0.1701）。同时，所有产物内置 SynthID 水印与 C2PA 溯源凭证，而我们的开源插件 <code>antigravity-flow</code> v0.3.4 已通过 48/48 项测试（旗舰总计 331/331 项全通，经跨厂商独立代码审查并公开 GitHub Star 记录）守住共享积分池。需要注意的是，这套能力也存在明确边界与局限性：<code>gemini-nano-banana-3</code> 在 Gemini Developer API 中不提供免费层，开发者需将零成本试错（Gemini App 或 Google Flow 每日 50 免费积分）与付费 API 批处理清晰分流。",
@@ -1508,14 +1620,27 @@
   const metaDescription = document.querySelector('meta[name="description"]');
   const themeToggle = document.getElementById("theme-toggle");
   const langToggle = document.getElementById("lang-toggle");
-  const filterBar = document.querySelector(".filter-bar");
-  const filterIndicator = document.querySelector(".filter-indicator");
-  const filterButtons = Array.from(document.querySelectorAll(".filter-btn"));
   const searchInput = document.getElementById("project-search");
-  const cards = Array.from(document.querySelectorAll("#projects-grid .card"));
-  const statusEl = document.getElementById("results-status");
-  const emptyStateEl = document.getElementById("empty-state");
-  const resetBtn = document.getElementById("reset-filters");
+  const pageI18n = globalThis.PAGE_I18N;
+  if (pageI18n && pageI18n.en && pageI18n.zh) {
+    Object.assign(I18N.en, pageI18n.en);
+    Object.assign(I18N.zh, pageI18n.zh);
+  }
+  const COPY_TEXT_MAP = (pageI18n && pageI18n.copyMap) || {};
+
+  const filterBar = document.querySelector(".filter-bar");
+  const filterScope = filterBar ? filterBar.dataset.filterScope || "home" : "home";
+  const filterTargetSelector = filterBar ? filterBar.dataset.targetSelector || "#projects-grid .card" : "#projects-grid .card";
+  const filterStatusId = filterBar ? filterBar.dataset.statusId || "results-status" : "results-status";
+  const filterStatusKey = filterBar ? filterBar.dataset.statusKey || "results_status" : "results_status";
+  const filterEmptyId = filterBar ? filterBar.dataset.emptyId || "empty-state" : "empty-state";
+  const filterButtons = filterBar ? Array.from(filterBar.querySelectorAll(".filter-btn")) : [];
+  const filterIndicator = filterBar ? filterBar.querySelector(".filter-indicator") : null;
+  const cards = Array.from(document.querySelectorAll(filterTargetSelector));
+  const statusEl = document.getElementById(filterStatusId);
+  const emptyStateEl = document.getElementById(filterEmptyId);
+  const resetBtn = document.getElementById("reset-filters") || document.querySelector(".filter-reset-btn");
+  const sectionedGroups = Array.from(document.querySelectorAll("[data-section-cat]"));
   const totalStarsEl = document.getElementById("total-stars");
   const copyStatusEl = document.getElementById("copy-status");
   const currentPage = (document.body && document.body.dataset.page) || "home";
@@ -1609,7 +1734,10 @@
   function updateStatusText(visibleCount) {
     if (!statusEl) return;
     const dict = I18N[currentLang];
-    statusEl.textContent = dict.results_status(visibleCount, cards.length);
+    const fn = dict[filterStatusKey];
+    if (typeof fn === "function") {
+      statusEl.textContent = fn(visibleCount, cards.length);
+    }
   }
 
   function applyLanguage(lang) {
@@ -1664,13 +1792,29 @@
       }
     }
 
+    for (const img of document.querySelectorAll("img[data-src-en], img[data-src-zh]")) {
+      if (!img.dataset.srcEn) {
+        img.dataset.srcEn = img.getAttribute("src") || "";
+      }
+      const nextSrc = currentLang === "zh" ? img.dataset.srcZh || img.dataset.srcEn : img.dataset.srcEn;
+      if (nextSrc && img.getAttribute("src") !== nextSrc) {
+        img.setAttribute("src", nextSrc);
+      }
+    }
+
     if (langToggle) {
       langToggle.textContent = dict.lang_toggle_text;
       langToggle.setAttribute("aria-label", dict.lang_toggle_aria);
     }
 
-    if (copyStatusEl && copyStatusEl.dataset.copied === "true") {
-      copyStatusEl.textContent = dict.usdt_copied_status;
+    for (const st of document.querySelectorAll(".copy-status[data-copied='true']")) {
+      if (st.dataset.copiedType === "key" && st.dataset.copiedVal && typeof dict.apps_copied_ok === "function" && currentPage === "apps") {
+        st.textContent = dict.apps_copied_ok(st.dataset.copiedVal);
+      } else if (st.dataset.copiedType === "key" && st.dataset.copiedVal && typeof dict.works_copied_ok === "function" && currentPage === "works") {
+        st.textContent = dict.works_copied_ok(st.dataset.copiedVal);
+      } else if (st.id === "copy-status") {
+        st.textContent = dict.usdt_copied_status;
+      }
     }
 
     updateStatusText(lastVisibleCount);
@@ -1728,6 +1872,11 @@
           card.classList.add("is-swapping");
         }
       }
+    }
+
+    for (const sec of sectionedGroups) {
+      const cat = sec.dataset.sectionCat || "";
+      sec.hidden = activeCategory !== "all" && cat !== activeCategory;
     }
 
     lastVisibleCount = visibleCount;
@@ -1792,25 +1941,42 @@
   }
 
   document.addEventListener("click", async (event) => {
-    const btn = event.target.closest(".copy-btn");
+    const btn = event.target.closest("[data-copy-target], [data-copy-key]");
     if (!btn) return;
+    const copyKey = btn.dataset.copyKey;
     const targetId = btn.dataset.copyTarget;
-    const targetEl = targetId ? document.getElementById(targetId) : null;
-    if (!targetEl) return;
+    let text = "";
+    if (copyKey && Object.prototype.hasOwnProperty.call(COPY_TEXT_MAP, copyKey)) {
+      text = String(COPY_TEXT_MAP[copyKey]);
+    } else if (targetId) {
+      const targetEl = document.getElementById(targetId);
+      if (!targetEl) return;
+      text = (targetEl.textContent || "").trim();
+    } else {
+      return;
+    }
 
     const existingTimer = copyTimers.get(btn);
     if (existingTimer) {
       window.clearTimeout(existingTimer);
     }
 
-    const text = (targetEl.textContent || "").trim();
     const dict = I18N[currentLang];
+    const targetStatusEl = btn.dataset.statusId ? document.getElementById(btn.dataset.statusId) : copyStatusEl;
     try {
       await copyText(text);
       btn.textContent = dict.copy_copied;
-      if (copyStatusEl && targetId === "usdt-address") {
-        copyStatusEl.dataset.copied = "true";
-        copyStatusEl.textContent = dict.usdt_copied_status;
+      if (targetStatusEl) {
+        targetStatusEl.dataset.copied = "true";
+        if (copyKey) {
+          targetStatusEl.dataset.copiedType = "key";
+          targetStatusEl.dataset.copiedVal = text;
+          const fmt = currentPage === "apps" ? dict.apps_copied_ok : currentPage === "works" ? dict.works_copied_ok : null;
+          targetStatusEl.textContent = typeof fmt === "function" ? fmt(text) : text;
+        } else if (targetId === "usdt-address") {
+          targetStatusEl.dataset.copiedType = "usdt";
+          targetStatusEl.textContent = dict.usdt_copied_status;
+        }
       }
       const timer = window.setTimeout(() => {
         btn.textContent = getCopyButtonDefaultLabel(btn);
@@ -1818,6 +1984,13 @@
       copyTimers.set(btn, timer);
     } catch {
       btn.textContent = dict.copy_failed;
+      if (targetStatusEl) {
+        delete targetStatusEl.dataset.copiedType;
+        delete targetStatusEl.dataset.copiedVal;
+        if (copyKey) {
+          targetStatusEl.textContent = (currentPage === "apps" ? dict.apps_copy_fail : dict.works_copy_fail) || dict.copy_failed;
+        }
+      }
       const timer = window.setTimeout(() => {
         btn.textContent = getCopyButtonDefaultLabel(btn);
       }, 1800);

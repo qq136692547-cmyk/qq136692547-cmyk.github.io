@@ -1,12 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>L.D. Studio Engineering Blog</title>
+    <title>L.D. Studio Engineering Blog &amp; Directory</title>
     <link>https://dengli.cyou/blog/</link>
-    <description>Technical benchmarks, AI workflow engineering notes, Nano Banana 3 guides, and GeoScore 100/100 static web architecture case studies by L.D. Studio.</description>
+    <description>Technical benchmarks, AI workflow engineering notes, Nano Banana 3 guides, live cross-platform app directory, and GeoScore 100/100 case studies by L.D. Studio.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:00:00 +0000</lastBuildDate>
     <atom:link href="https://dengli.cyou/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Apps &amp; Cross-Platform Tools Directory (9 Web, 6 HarmonyOS, Desktop, 3 Chrome MV3, WeChat)</title>
+      <link>https://dengli.cyou/apps</link>
+      <guid isPermaLink="true">https://dengli.cyou/apps</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 +0000</pubDate>
+      <description>Deduplicated live directory covering 9 web tools (incl. fbatools.zh.kg &amp; sentinel.dengli.cyou), 6 HarmonyOS products (7 AGC releases), QuickNote v0.2.5 Windows desktop, 3 Chrome MV3 extensions (v1.9.1 / v2.2.1 / v1.0.1), WeChat mini-program, and 2 Gumroad kits.</description>
+    </item>
+    <item>
+      <title>Research, npm/MCP Packages, Zenodo DOIs &amp; Official YouTube Music Videos</title>
+      <link>https://dengli.cyou/works</link>
+      <guid isPermaLink="true">https://dengli.cyou/works</guid>
+      <pubDate>Wed, 30 Dec 2026 14:30:00 +0000</pubDate>
+      <description>Developer packages (geoscore &amp; geoscore-mcp-server v1.8.0), 2 findable CC BY 4.0 Zenodo DOIs, 3 open dataset/prompt MIT repos, and 5 official AI-generated YouTube MVs &amp; Shorts by TsubasaNeko Music.</description>
+    </item>
     <item>
       <title>AI Coding Workflows from Cloud to Local: 2026 Engineering Benchmarks</title>
       <link>https://dengli.cyou/blog/cloud-to-local-ai-coding-workflow-benchmarks</link>

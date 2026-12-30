@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>try{document.querySelector('meta[name="color-scheme"]').content=localStorage.getItem("color-scheme")??"light dark"}catch{}try{var p=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("site-lang"),n=(navigator.language||"").toLowerCase(),l=p==="zh"||p==="en"?p:s==="zh"||s==="en"?s:n.startsWith("zh")?"zh":"en";document.documentElement.lang=l==="zh"?"zh-CN":"en";document.documentElement.dataset.lang=l}catch{}</script>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-R361j0I7HgIYn5H5MlvS3bzQ+ypXg27M39gyW3tumgU='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>Research, Packages &amp; Music MVs | L.D. Studio</title>
+  <meta name="description" content="Open-source datasets, GeoScore npm and MCP packages, 2 Zenodo DataCite DOIs, and 5 official AI-generated music videos on YouTube by L.D. Studio.">
+  <meta name="author" content="L.D. Studio">
+  <meta name="last-modified" content="2026-12-30">
+  <link rel="canonical" href="https://dengli.cyou/works">
+  <link rel="alternate" type="application/rss+xml" title="L.D. Studio Engineering Blog RSS" href="feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="L.D. Studio">
+  <meta property="og:title" content="Research, Packages &amp; Music MVs | L.D. Studio">
+  <meta property="og:description" content="Open-source datasets, GeoScore npm and MCP packages, 2 Zenodo DataCite DOIs, and 5 official AI-generated music videos on YouTube by L.D. Studio.">
+  <meta property="og:url" content="https://dengli.cyou/works">
+  <meta property="og:image" content="https://dengli.cyou/assets/hero-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Research, Packages &amp; Music MVs | L.D. Studio">
+  <meta name="twitter:description" content="GeoScore npm &amp; MCP packages, 2 Zenodo CC BY 4.0 DOIs, 3 open dataset repos, and 5 public YouTube MVs &amp; Shorts by TsubasaNeko Music.">
+  <meta name="twitter:image" content="https://dengli.cyou/assets/hero-banner.png">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="512x512" href="assets/brand-icon-512.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Research, Packages & Music MVs | L.D. Studio",
+    "url": "https://dengli.cyou/works",
+    "description": "Published npm/MCP packages, 2 DataCite-indexed Zenodo DOIs, 3 open-data MIT repositories, and 5 official YouTube MVs & Shorts by TsubasaNeko Music.",
+    "inLanguage": ["en", "zh-CN"],
+    "dateModified": "2026-12-30",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "L.D. Studio Open-Source Hub",
+      "url": "https://dengli.cyou/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "L.D. Studio",
+    "alternateName": ["qq136692547-cmyk", "Li Deng"],
+    "url": "https://dengli.cyou/about",
+    "sameAs": [
+      "https://github.com/qq136692547-cmyk",
+      "https://www.youtube.com/channel/UCmkfmdO61qwfnIW_plYQP_g",
+      "https://geoscore.help/"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "L.D. Studio Hub", "item": "https://dengli.cyou/" },
+      { "@type": "ListItem", "position": 2, "name": "Research & MVs", "item": "https://dengli.cyou/works" }
+    ]
+  }
+  </script>
+</head>
+<body data-page="works">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#works-directory" data-i18n="works_skip">Skip to works directory</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" data-i18n-aria-label="brand_aria" aria-label="L.D. Studio Open-Source Hub home">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="assets/brand-icon-128.png" alt="" width="34" height="34" decoding="async" fetchpriority="high">
+        </span>
+        <span class="brand-text">
+          <strong>L.D. Studio</strong>
+          <span data-i18n="brand_subtitle">Open-Source Engineering Workbench</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" data-i18n-aria-label="nav_aria" aria-label="Primary navigation">
+        <a href="/" data-i18n="nav_home">Hub Home</a>
+        <a href="/apps" data-i18n="nav_apps">Apps</a>
+        <a href="/works" aria-current="page" data-i18n="nav_works">Works</a>
+        <a href="/nano-banana-3" data-i18n="nav_nb3">NB3</a>
+        <a href="/blog/" data-i18n="nav_blog">Blog</a>
+        <a href="https://github.com/qq136692547-cmyk" target="_blank" rel="noopener noreferrer" data-i18n="nav_github">GitHub</a>
+        <button type="button" id="lang-toggle" class="lang-toggle" aria-label="切换为中文">中文</button>
+        <button type="button" id="theme-toggle" class="theme-toggle">
+          <span class="theme-icon-to-dark">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+            </svg>
+            <span class="sr-only" data-i18n="theme_to_dark">Switch to dark theme</span>
+          </span>
+          <span class="theme-icon-to-light">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <span class="sr-only" data-i18n="theme_to_light">Switch to light theme</span>
+          </span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="works-directory" class="page-main">
+    <section class="page-masthead">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/" data-i18n="nav_home">Hub Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page" data-i18n="works_crumb">Research &amp; MVs</span>
+        </nav>
+
+        <div class="masthead-split">
+          <div class="masthead-copy">
+            <p class="hero-status-tag" data-i18n="works_eyebrow">PACKAGES · OPEN DATA · AI MUSIC VIDEOS</p>
+            <h1 data-i18n="works_h1">Developer Packages, Research DOIs &amp; Music MVs</h1>
+            <p class="hero-lead" data-i18n="works_lead">
+              Published npm tooling, Official MCP Registry listings, DataCite-indexed Zenodo datasets and technical papers, open prompt studios, and 5 official YouTube MVs by TsubasaNeko Music.
+            </p>
+            <p class="byline-row">
+              <span data-i18n-html="works_updated">Verified <time datetime="2026-12-30">December 30, 2026</time></span>
+              <span aria-hidden="true">&middot;</span>
+              <a href="/apps" data-i18n="works_jump_apps">Browse Live Apps →</a>
+            </p>
+          </div>
+
+          <dl class="hero-stats masthead-stats tabular-nums">
+            <div class="stat-item">
+              <dt data-i18n="works_stat_npm">npm / MCP Packages</dt>
+              <dd>2</dd>
+            </div>
+            <div class="stat-item">
+              <dt data-i18n="works_stat_doi">Findable DOIs</dt>
+              <dd>2</dd>
+            </div>
+            <div class="stat-item">
+              <dt data-i18n="works_stat_repos">Open Data Repos</dt>
+              <dd>3</dd>
+            </div>
+            <div class="stat-item">
+              <dt data-i18n="works_stat_mv">YouTube MVs / Shorts</dt>
+              <dd>5 + 5</dd>
+            </div>
+          </dl>
+        </div>
+        <p id="works-copy-status" class="copy-status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="packages" class="directory-section reveal-section" aria-labelledby="pkg-h2">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="pkg-h2" data-i18n="works_pkg_h2">Developer Packages &amp; MCP Registry (2)</h2>
+          <p class="section-lead" data-i18n="works_pkg_lead">
+            Companion command-line and Model Context Protocol packages powering the GeoScore audit workflow.
+          </p>
+        </div>
+
+        <div class="compact-cards-grid two-col">
+          <article class="app-card">
+            <header class="app-card-head">
+              <span class="sp-badge-box" aria-hidden="true">CLI</span>
+              <div class="app-head-meta">
+                <h3 data-i18n="works_pkg_cli_title">geoscore CLI</h3>
+              </div>
+            </header>
+            <p class="card-body" data-i18n="works_pkg_cli_body">
+              Zero-setup Node.js CLI scanner evaluating robots.txt, llms.txt, schema, and 85+ AI-search readiness checks directly from your terminal.
+            </p>
+            <p class="app-bundle"><code>npx geoscore</code></p>
+            <p class="app-meta tabular-nums" data-i18n="works_pkg_cli_meta">npm v1.8.0 · Published 2026-12-04</p>
+            <footer class="app-card-foot">
+              <button type="button" class="copy-inline-btn" data-copy-key="cmd_geoscore_cli" data-status-id="works-copy-status" data-i18n="works_copy_npx">Copy Command</button>
+              <a class="demo-link" href="https://www.npmjs.com/package/geoscore" target="_blank" rel="noopener noreferrer" data-i18n="works_open_npm">npm Package →</a>
+            </footer>
+          </article>
+
+          <article class="app-card">
+            <header class="app-card-head">
+              <span class="sp-badge-box" aria-hidden="true">MCP</span>
+              <div class="app-head-meta">
+                <h3 data-i18n="works_pkg_mcp_title">geoscore-mcp-server</h3>
+              </div>
+            </header>
+            <p class="card-body" data-i18n="works_pkg_mcp_body">
+              Model Context Protocol server exposing GeoScore auditing tools to AI coding agents via npm, Glama, and the Official MCP Registry.
+            </p>
+            <p class="app-bundle"><code>npx geoscore-mcp-server</code></p>
+            <p class="app-meta tabular-nums" data-i18n="works_pkg_mcp_meta">npm v1.8.0 · Published 2026-12-27</p>
+            <footer class="app-card-foot">
+              <button type="button" class="copy-inline-btn" data-copy-key="cmd_geoscore_mcp" data-status-id="works-copy-status" data-i18n="works_copy_npx">Copy Command</button>
+              <a class="demo-link" href="https://www.npmjs.com/package/geoscore-mcp-server" target="_blank" rel="noopener noreferrer" data-i18n="works_open_npm">npm Package →</a>
+              <a class="demo-link" href="https://glama.ai/mcp/servers/qq136692547-cmyk/geo-score" target="_blank" rel="noopener noreferrer" data-i18n="works_open_glama">Glama Listing</a>
+              <a class="demo-link" href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.qq136692547-cmyk%2Fgeo-score/versions/latest" target="_blank" rel="noopener noreferrer" data-i18n="works_open_mcpreg">MCP Registry</a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="research-dois" class="directory-section reveal-section" aria-labelledby="doi-h2">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="doi-h2" data-i18n="works_doi_h2">Zenodo Open Data &amp; Technical Papers (2 Findable DOIs)</h2>
+          <p class="section-lead" data-i18n="works_doi_lead">
+            Both records are verified findable in DataCite under CC BY 4.0 licensing. Direct Zenodo HTML pages may challenge automated scrapers while DataCite APIs return 200 OK.
+          </p>
+        </div>
+
+        <div class="compact-cards-grid two-col">
+          <article class="app-card">
+            <header class="app-card-head">
+              <span class="sp-badge-box" aria-hidden="true">DOI</span>
+              <div class="app-head-meta">
+                <h3 data-i18n="works_doi1_title">GeoScore Open AI-Search Technical Readiness Benchmark Dataset (2026)</h3>
+              </div>
+            </header>
+            <p class="card-body" data-i18n="works_doi1_body">
+              Structured benchmark dataset (v1.0.0, released December 27, 2026) documenting reproducible AI crawler and technical GEO readiness measurements.
+            </p>
+            <p class="app-meta tabular-nums" data-i18n="works_doi1_meta">DOI 10.5281/zenodo.25676779 · CC BY 4.0 · v1.0.0</p>
+            <footer class="app-card-foot">
+              <button type="button" class="copy-inline-btn" data-copy-key="doi_geoscore" data-status-id="works-copy-status" data-i18n="works_copy_doi">Copy DOI</button>
+              <a class="demo-link" href="https://doi.org/10.5281/zenodo.25676779" target="_blank" rel="noopener noreferrer" data-i18n="works_open_doi">Open DOI →</a>
+              <a class="demo-link" href="https://api.datacite.org/dois/10.5281/zenodo.25676779" target="_blank" rel="noopener noreferrer" data-i18n="works_open_datacite">DataCite JSON</a>
+            </footer>
+          </article>
+
+          <article class="app-card">
+            <header class="app-card-head">
+              <span class="sp-badge-box" aria-hidden="true">DOI</span>
+              <div class="app-head-meta">
+                <h3 data-i18n="works_doi2_title">Eliminating WAF 403/429 False Positives in Browser Bookmark Verification</h3>
+              </div>
+            </header>
+            <p class="card-body" data-i18n="works_doi2_body">
+              Technical paper (released December 13, 2026, accompanying Bookmark Health Master v2.2.0) evaluating dual-stage Range-GET and Cloudflare JSON DoH verification.
+            </p>
+            <p class="app-meta tabular-nums" data-i18n="works_doi2_meta">DOI 10.5281/zenodo.25151191 · CC BY 4.0 · v2.2.0</p>
+            <footer class="app-card-foot">
+              <button type="button" class="copy-inline-btn" data-copy-key="doi_bhm" data-status-id="works-copy-status" data-i18n="works_copy_doi">Copy DOI</button>
+              <a class="demo-link" href="https://doi.org/10.5281/zenodo.25151191" target="_blank" rel="noopener noreferrer" data-i18n="works_open_doi">Open DOI →</a>
+              <a class="demo-link" href="https://api.datacite.org/dois/10.5281/zenodo.25151191" target="_blank" rel="noopener noreferrer" data-i18n="works_open_datacite">DataCite JSON</a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="open-data" class="directory-section reveal-section" aria-labelledby="data-h2">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="data-h2" data-i18n="works_data_h2">Open Datasets &amp; Prompt Studios (3 MIT Repos)</h2>
+          <p class="section-lead" data-i18n="works_data_lead">
+            Also indexed inside the 15-repository catalog on the home page; grouped here with companion live tools.
+          </p>
+        </div>
+
+        <div class="compact-cards-grid three-col">
+          <article class="app-card">
+            <header class="app-card-head">
+              <h3><a class="card-link" href="https://github.com/qq136692547-cmyk/tiktok-shop-fee-data-2026" target="_blank" rel="noopener noreferrer">tiktok-shop-fee-data-2026</a></h3>
+            </header>
+            <p class="card-body" data-i18n="works_d1_body">
+              Verified 2026 TikTok Shop US fee tables (24 FBT fulfillment tiers, referral fees, daily storage, returns) and zero-dependency Node CLI by TTCalc.
+            </p>
+            <footer class="app-card-foot">
+              <a class="demo-link" href="https://ttcalc.shop/" target="_blank" rel="noopener noreferrer" data-i18n="action_live_site">Live Site</a>
+              <a class="demo-link" href="https://github.com/qq136692547-cmyk/tiktok-shop-fee-data-2026" target="_blank" rel="noopener noreferrer" data-i18n="works_open_gh">GitHub →</a>
+            </footer>
+          </article>
+
+          <article class="app-card">
+            <header class="app-card-head">
+              <h3><a class="card-link" href="https://github.com/qq136692547-cmyk/awesome-nano-banana-3-ecommerce-svg" target="_blank" rel="noopener noreferrer">awesome-nano-banana-3-ecommerce-svg</a></h3>
+            </header>
+            <p class="card-body" data-i18n="works_d2_body">
+              Verified gemini-nano-banana-3 e-commerce prompts, cost tables, and live-editable layered SVG (svg_layering) examples paired with /nano-banana-3.
+            </p>
+            <footer class="app-card-foot">
+              <a class="demo-link" href="/nano-banana-3" data-i18n="note1_cta">Open Workbench →</a>
+              <a class="demo-link" href="https://github.com/qq136692547-cmyk/awesome-nano-banana-3-ecommerce-svg" target="_blank" rel="noopener noreferrer" data-i18n="works_open_gh">GitHub →</a>
+            </footer>
+          </article>
+
+          <article class="app-card">
+            <header class="app-card-head">
+              <h3><a class="card-link" href="https://github.com/qq136692547-cmyk/sn-u15-image-prompt" target="_blank" rel="noopener noreferrer">sn-u15-image-prompt</a></h3>
+            </header>
+            <p class="card-body" data-i18n="works_d3_body">
+              Public Codex skill, prompt engineering methodology, and poster/infographic examples for SenseNova U1.5 Lite.
+            </p>
+            <footer class="app-card-foot">
+              <a class="demo-link" href="https://github.com/qq136692547-cmyk/sn-u15-image-prompt" target="_blank" rel="noopener noreferrer" data-i18n="works_open_gh">GitHub →</a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="music-mvs" class="directory-section reveal-section" aria-labelledby="mv-h2">
+      <div class="container">
+        <div class="skillpay-header">
+          <div class="skillpay-intro">
+            <h2 id="mv-h2" data-i18n="works_mv_h2">TsubasaNeko Music — Official YouTube MVs &amp; Shorts (5 + 5)</h2>
+            <p class="section-lead" data-i18n="works_mv_lead">
+              All 10 playback pages verified public via YouTube oEmbed on December 30, 2026. External links only (zero third-party iframe embeds to preserve strict CSP and zero cookies).
+            </p>
+          </div>
+          <div class="skillpay-header-cta">
+            <a class="btn btn-primary" href="https://www.youtube.com/channel/UCmkfmdO61qwfnIW_plYQP_g" target="_blank" rel="noopener noreferrer" data-i18n="works_mv_channel">Visit YouTube Channel →</a>
+          </div>
+        </div>
+
+        <div class="mv-grid">
+          <article class="mv-card">
+            <a class="mv-poster" href="https://youtu.be/ZRb1yqvOCyQ" target="_blank" rel="noopener noreferrer">
+              <img src="assets/works/mv-gou-ai.webp" data-i18n-alt="works_mv1_alt" alt="TsubasaNeko Music YouTube thumbnail for Gou Ai Japanese Wagakki Rock Cover" width="640" height="360" loading="lazy" decoding="async">
+            </a>
+            <div class="mv-body">
+              <span class="cat-pill cat-commerce" data-i18n="works_badge_cover">Cover · AI-Generated MV</span>
+              <h3 data-i18n="works_mv1_title">Gou Ai — Japanese Wagakki Rock Cover</h3>
+              <p class="app-meta tabular-nums" data-i18n="works_mv1_meta">Released 2026-12-07 · Shakuhachi &amp; Shamisen Livehouse</p>
+              <footer class="app-card-foot">
+                <a class="demo-link" href="https://youtu.be/ZRb1yqvOCyQ" target="_blank" rel="noopener noreferrer" data-i18n="works_watch_mv">Watch MV →</a>
+                <a class="demo-link" href="https://youtube.com/shorts/l6VJuhX4vnc" target="_blank" rel="noopener noreferrer" data-i18n="works_watch_short">Watch Short →</a>
+              </footer>
+            </div>
+          </article>
+
+          <article class="mv-card">
+            <a class="mv-poster" href="https://youtu.be/HOqKaZwqCpk" target="_blank" rel="noopener noreferrer">
+              <img src="assets/works/mv-let-her-go.webp" data-i18n-alt="works_mv2_alt" alt="TsubasaNeko Music YouTube thumbnail for Let Her Go Neo-Soul Cover" width="640" height="360" loading="lazy" decoding="async">
+            </a>
+            <div class="mv-body">
+              <span class="cat-pill cat-commerce" data-i18n="works_badge_cover">Cover · AI-Generated MV</span>
+              <h3 data-i18n="works_mv2_title">Let Her Go — Late-Night Living Room Session</h3>
+              <p class="app-meta tabular-nums" data-i18n="works_mv2_meta">Released 2026-12-09 · Neo-Soul Cover</p>
+              <footer class="app-card-foot">
+                <a class="demo-link" href="https://youtu.be/HOqKaZwqCpk" target="_blank" rel="noopener noreferrer" data-i18n="works_watch_mv">Watch MV →</a>
+                <a class="demo-link" href="https://youtube.com/shorts/CLttbFcqbbo" target="_blank" rel="noopener noreferrer" data-i18n="works_watch_short">Watch Short →</a>
+              </footer>
+            </div>
+          </article>
+
+          <article class="mv-card">
+            <a class="mv-poster" href="https://youtu.be/uNWPwbm9-xE" target="_blank" rel="noopener noreferrer">
+              <img src="assets/works/mv-starwish.webp" data-i18n-alt="works_mv3_alt" alt="TsubasaNeko Music YouTube thumbnail for Starwish Japanese Rock Cover" width="640" height="360" loading="lazy" decoding="async">
+            </a>
+            <div class="mv-body">
+              <span class="cat-pill cat-commerce" data-i18n="works_badge_cover">Cover · AI-Generated MV</span>
+              <h3 data-i18n="works_mv3_title">Starwish — Japanese Rock Ballad Cover</h3>
+              <p class="app-meta tabular-nums" data-i18n="works_mv3_meta">Released 2026-12-14 · Shamisen &amp; Shakuhachi</p>
+              <footer class="app-card-foot">
+                <a class="demo-link" href="https://youtu.be/uNWPwbm9-xE" target="_blank" rel="noopener noreferrer" data-i18n="works_watch_mv">Watch MV →</a>
+                <a class="demo-link" href="https://youtube.com/shorts/1QzbhOPeaCM" target="_blank" rel="noopener noreferrer" data-i18n="works_watch_short">Watch Short →</a>
+              </footer>
+            </div>
+          </article>
+
+          <article class="mv-card">
+            <a class="mv-poster" href="https://youtu.be/OMyCkWA67Y8" target="_blank" rel="noopener noreferrer">
+              <img src="assets/works/mv-evening-breeze.webp" data-i18n-alt="works_mv4_alt" alt="TsubasaNeko Music YouTube thumbnail for Evening Breeze Across the Coastline" width="640" height="360" loading="lazy" decoding="async">
+            </a>
+            <div class="mv-body">
+              <span class="cat-pill cat-dev" data-i18n="works_badge_original">Original · AI-Generated MV</span>
+              <h3 data-i18n="works_mv4_title">Evening Breeze Across the Coastline</h3>
+              <p class="app-meta tabular-nums" data-i18n="works_mv4_meta">Released 2026-12-18 · Sunny Coastline Session</p>
+              <footer class="app-card-foot">
+                <a class="demo-link" href="https://youtu.be/OMyCkWA67Y8" target="_blank" rel="noopener noreferrer" data-i18n="works_watch_mv">Watch MV →</a>
+                <a class="demo-link" href="https://youtube.com/shorts/h8vqYFdnKbQ" target="_blank" rel="noopener noreferrer" data-i18n="works_watch_short">Watch Short →</a>
+              </footer>
+            </div>
+          </article>
+
+          <article class="mv-card">
+            <a class="mv-poster" href="https://youtu.be/wp4UIWvCQ8I" target="_blank" rel="noopener noreferrer">
+              <img src="assets/works/mv-snow-falls.webp" data-i18n-alt="works_mv5_alt" alt="Concert stage frame from Snow Falls Half a Beat Late official music video" width="640" height="360" loading="lazy" decoding="async">
+            </a>
+            <div class="mv-body">
+              <span class="cat-pill cat-dev" data-i18n="works_badge_original">Original · AI-Generated MV</span>
+              <h3 data-i18n="works_mv5_title">Snow Falls Half a Beat Late</h3>
+              <p class="app-meta tabular-nums" data-i18n="works_mv5_meta">Released 2026-12-27 · AI-Generated Virtual Concert</p>
+              <footer class="app-card-foot">
+                <a class="demo-link" href="https://youtu.be/wp4UIWvCQ8I" target="_blank" rel="noopener noreferrer" data-i18n="works_watch_mv">Watch MV →</a>
+                <a class="demo-link" href="https://youtube.com/shorts/gfuuHg0_vME" target="_blank" rel="noopener noreferrer" data-i18n="works_watch_short">Watch Short →</a>
+              </footer>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="hub-crosslinks-band" aria-label="Hub directory">
+      <div class="container">
+        <div class="hub-crosslinks">
+          <span class="hub-crosslinks-label" data-i18n="hub_xlinks_label">Explore Hub &amp; Policies:</span>
+          <a href="/" data-i18n="nav_home">Hub Home</a>
+          <a href="/apps" data-i18n="apps_crumb">Apps &amp; Platforms</a>
+          <a href="/nano-banana-3" data-i18n="nb3_crumb">Nano Banana 3 Workbench</a>
+          <a href="/blog/" data-i18n="nav_blog">Blog</a>
+          <a href="/about" data-i18n="footer_about_link">About &amp; Contact</a>
+          <a href="/privacy" data-i18n="footer_privacy_link">Privacy Policy</a>
+          <a href="/terms" data-i18n="footer_terms_link">Terms of Use</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <div class="footer-links">
+        <a href="/" data-i18n="nav_home">Hub Home</a>
+        <a href="/apps" data-i18n="nav_apps">Apps</a>
+        <a href="/works" data-i18n="nav_works">Works</a>
+        <a href="/nano-banana-3" data-i18n="nav_nb3">NB3</a>
+        <a href="/blog/" data-i18n="nav_blog">Blog</a>
+        <a href="feed.xml">RSS</a>
+        <a href="/about" data-i18n="footer_about_link">About &amp; Contact</a>
+        <a href="/privacy" data-i18n="footer_privacy_link">Privacy Policy</a>
+        <a href="/terms" data-i18n="footer_terms_link">Terms of Use</a>
+      </div>
+      <p data-i18n-html="footer_bottom">&copy; 2026 L.D. Studio. Built with zero dependencies, native CSS <code>light-dark()</code>, subgrid, and container queries.</p>
+    </div>
+  </footer>
+
+  <script src="works-i18n.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

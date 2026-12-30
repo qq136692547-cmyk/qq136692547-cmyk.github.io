@@ -2,12 +2,12 @@
   "$schema": "https://geoscore.help/ai/schema/faq.v1.json",
   "site": "L.D. Studio Open-Source Hub",
   "url": "https://dengli.cyou/",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-30",
   "faqs": [
     {
       "id": "what-is-hub",
       "question": "What is L.D. Studio Open-Source Hub?",
-      "answer": "L.D. Studio Open-Source Hub is the canonical static portfolio and technical documentation index for 12 source-available projects maintained by L.D. Studio (GitHub: qq136692547-cmyk) across four domains, alongside 6 commercial SkillPay Agent Skills. The hub itself runs with zero runtime dependencies and zero tracking telemetry.",
+      "answer": "L.D. Studio Open-Source Hub is the canonical static portfolio and technical documentation index for 15 source-available repositories maintained by L.D. Studio (GitHub: qq136692547-cmyk), 14 commercial SkillPay Agent Skills, plus dedicated /apps (9 live web tools, 6 HarmonyOS products, 3 Chrome MV3 extensions, QuickNote v0.2.5 desktop, WeChat mini-program) and /works (2 npm/MCP packages, 2 Zenodo DOIs, 5 YouTube MVs) directories. The hub itself runs with zero runtime dependencies and zero tracking telemetry.",
       "category": "overview"
     },
     {
@@ -25,13 +25,13 @@
     {
       "id": "difference-between-flagships",
       "question": "What is the difference between antigravity-aistudio, antigravity-flow, and geo-score?",
-      "answer": "antigravity-aistudio focuses on cloud text, code, and multimodal reasoning offload in Google AI Studio; antigravity-flow orchestrates storyboards, visual Ingredients, and Veo 3.1 / Omni 1.2 video generation in Google Flow; and geo-score is a standalone Generative Engine Optimization audit suite (web app, Chrome MV3 extension v1.9, CLI, and MCP server) that evaluates 85+ checks across 11 AI search visibility dimensions.",
+      "answer": "antigravity-aistudio focuses on cloud text, code, and multimodal reasoning offload in Google AI Studio; antigravity-flow orchestrates storyboards, visual Ingredients, and Veo 3.1 / Omni 1.2 video generation in Google Flow; and geo-score is a standalone Generative Engine Optimization audit suite (web app, Chrome MV3 extension v1.9.1, CLI and MCP server v1.8.0) that evaluates 85+ checks across 11 AI search visibility dimensions.",
       "category": "comparison"
     },
     {
       "id": "privacy-and-licensing",
       "question": "Are these projects free, open source, and safe from telemetry tracking?",
-      "answer": "Yes. All 12 repositories listed in the catalog are source-available on GitHub—primarily under the MIT License (with antigravity-aistudio under Apache 2.0)—and are engineered without hidden tracking pixels or invasive telemetry. Local-first utilities such as QuickNote (SQLite), bookmark-health-master (Chrome MV3 v2.2.0), and anan-devtools process user data on-device, and this hub only makes an optional read-only GET call to the public GitHub API for star counts. Separately, L.D. Studio distributes 6 commercial Agent Skills via Alipay SkillPay under closed-source commercial licensing.",
+      "answer": "Yes. All 15 repositories listed in the catalog are source-available on GitHub—primarily under the MIT License (with antigravity-aistudio under Apache 2.0)—and are engineered without hidden tracking pixels or invasive telemetry. Local-first utilities such as QuickNote (v0.2.5 SQLite), bookmark-health-master (Chrome MV3 v2.2.1), and anan-devtools process user data on-device, and this hub only makes an optional read-only GET call to the public GitHub API for star counts. Separately, L.D. Studio distributes 14 commercial Agent Skills via Alipay SkillPay under closed-source commercial licensing.",
       "category": "trust"
     }
   ]
