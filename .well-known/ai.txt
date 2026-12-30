@@ -33,7 +33,7 @@ You may NOT:
 # ============================================================
 Human & AI-readable routes:
   - /                  — Open-Source Hub (15 repos, 14 SkillPay skills)
-  - /apps              — Live apps directory (9 web, 6 HarmonyOS, desktop, 3 Chrome MV3, WeChat)
+  - /apps              — Live apps directory (9 web, 6 HarmonyOS, desktop, 3 Chrome MV3, WeChat, 5 Xiaohongshu, 15 WorkBuddy)
   - /works             — npm/MCP packages, 2 Zenodo DOIs, dataset repos & 5 YouTube MVs
   - /nano-banana-3     — Zero-backend Nano Banana 3 SVG & token workbench
   - /blog/             — Engineering blog & benchmarks

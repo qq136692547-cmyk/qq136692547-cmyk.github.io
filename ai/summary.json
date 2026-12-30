@@ -5,7 +5,7 @@
     "name": "L.D. Studio Open-Source Hub",
     "url": "https://dengli.cyou/",
     "tagline": "Pragmatic AI plugins, local-first tools, cross-platform apps, AI Search (GEO) auditing, and open creative works.",
-    "description": "Official hub by L.D. Studio (GitHub: qq136692547-cmyk) featuring 15 open-source repositories, 14 commercial SkillPay skills, 9 live web tools, 6 HarmonyOS products (7 releases), QuickNote v0.2.5 desktop, 3 Chrome MV3 extensions, 1 WeChat mini-program, 2 npm/MCP packages, 2 Zenodo DOIs, and 5 official YouTube MVs & Shorts.",
+    "description": "Official hub by L.D. Studio (GitHub: qq136692547-cmyk) featuring 15 open-source repositories, 14 commercial SkillPay skills, 9 live web tools, 6 HarmonyOS products (7 releases), QuickNote v0.2.5 desktop, 3 Chrome MV3 extensions, 1 WeChat mini-program, 5 Xiaohongshu mini-tools (6 releases), 15 WorkBuddy assets (9 skills + 6 experts), 2 npm/MCP packages, 2 Zenodo DOIs, and 5 official YouTube MVs & Shorts.",
     "category": "Open-Source Developer Hub / Cross-Platform Software Studio",
     "audience": "Software engineers, AI workflow architects, technical founders, GEO/SEO practitioners, and online commerce operators",
     "language": "en",
@@ -85,8 +85,40 @@
     { "name": "CiYan Flashcards", "bundle": "com.flashcard.recall", "version": "1.0.7", "form": "app" }
   ],
   "wechat_miniprograms": [
-    { "name": "Watermark ID Photo Compressor", "appid": "wx2278de68e22ae670", "version": "1.0.3", "entry": "pages/home/home" }
+    { "name": "Watermark ID Photo Compressor", "appid": "wx2278de68e22ae670", "version": "1.0.3", "pending_approved_version": "1.0.6", "entry": "pages/home/home" }
   ],
+  "xiaohongshu_minitools": [
+    { "name": "Send You a Bouquet (Free)", "appid": "6b1b68f78eb43600157dc70c", "version": "1.0.0", "price_cny": 0 },
+    { "name": "Send You a Bouquet (Birthday Gift Box Pro)", "appid": "6b1b65ec0eddc3001502c1e2", "version": "1.0.0", "price_cny": 5.9 },
+    { "name": "Secret Coffee Recipe Lab", "appid": "6b099c87fae1a5001524233d", "version": "1.0.0" },
+    { "name": "Vintage Thermal Receipt Printer", "appid": "6b095ffa261c1b0015ec4b34", "version": "1.0.0" },
+    { "name": "AI Search Citation Checkup", "appid": "6b08ebe0fae1a50015241c92", "version": "1.0.0" },
+    { "name": "6998 Crystal Stall Personality Quiz", "appid": "6b08cf92fae1a50015241bb2", "version": "1.0.0" }
+  ],
+  "workbuddy_open_platform": {
+    "console": "https://open.workbuddy.cn/",
+    "skills_count": 9,
+    "experts_count": 6,
+    "skills": [
+      { "id": "os_03a210ef79c4a7af", "name": "穿搭衣影", "version": "1.0.0", "price_cny": 3, "cross_listed_skillpay": true },
+      { "id": "os_fa2b0c134ef72919", "name": "墨扉字影", "version": "2.0.0", "price_cny": 9, "cross_listed_skillpay": true },
+      { "id": "os_807afc5539d76cfd", "name": "竞品情报室", "version": "1.0.0", "price_cny": 19 },
+      { "id": "os_c86a1acecd8e3c35", "name": "港股南向透视", "version": "1.1.2", "price_cny": 0 },
+      { "id": "os_ba81435f58e635d1", "name": "简历ATS体检与岗位匹配", "version": "1.0.0", "price_cny": 19 },
+      { "id": "os_8e5716ff46da8b45", "name": "一页汇报可视化", "version": "1.0.0", "price_cny": 19 },
+      { "id": "os_d6b83c71e2c7a79d", "name": "A股涨停透视", "version": "2.2.0", "price_cny": 0 },
+      { "id": "os_352311e3abf8d6ec", "name": "美股盘前盘后", "version": "1.2.1", "price_cny": 0 },
+      { "id": "os_06d81e8b63f928eb", "name": "A股涨停揭秘与主力动向透视基础版", "version": "1.0.0", "price_cny": 0 }
+    ],
+    "experts": [
+      { "id": "oe_4816d0091d6a8e8b", "name": "国内企业官网GEO引文优化专家团", "version": "1.0.1", "price_cny": 29 },
+      { "id": "oe_31d5c8deffd19b1d", "name": "鸿蒙开发、排障与发布专家团", "version": "1.0.2", "price_cny": 19 },
+      { "id": "oe_d54be4b07cba5df1", "name": "美股盘前盘后与机构持仓研报专家", "version": "1.1.0", "price_cny": 9 },
+      { "id": "oe_4507e46251c6d326", "name": "港股复盘与南向持仓研报专家", "version": "1.1.0", "price_cny": 9 },
+      { "id": "oe_7daa497a22ba6910", "name": "A股每日复盘与主力研报专家", "version": "1.0.3", "price_cny": 9 },
+      { "id": "oe_d13f905891738e53", "name": "移动端灰度发布与回滚顾问", "version": "1.0.0", "price_cny": 9 }
+    ]
+  },
   "npm_packages": [
     { "name": "geoscore", "version": "1.8.0", "url": "https://www.npmjs.com/package/geoscore" },
     { "name": "geoscore-mcp-server", "version": "1.8.0", "url": "https://www.npmjs.com/package/geoscore-mcp-server", "glama": "https://glama.ai/mcp/servers/qq136692547-cmyk/geo-score" }

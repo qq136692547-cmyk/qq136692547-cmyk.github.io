@@ -79,7 +79,7 @@
       hero_cta_secondary: "GitHub Profile →",
       gw_apps_kicker: "Live Software Directory",
       gw_apps_title: "Apps & Cross-Platform Releases →",
-      gw_apps_meta: "9 Web · 6 HarmonyOS (7 releases) · 1 WeChat · 1 Desktop · 3 Chrome MV3",
+      gw_apps_meta: "9 Web · 6 HarmonyOS · 1 WeChat · 5 XHS · 15 WorkBuddy · 1 Desktop · 3 Chrome MV3",
       gw_works_kicker: "Open Data & Media",
       gw_works_title: "Packages, DOIs & Music MVs →",
       gw_works_meta: "2 npm / MCP · 2 Zenodo DOIs · 3 Dataset Repos · 5 YouTube MVs + Shorts",
@@ -289,7 +289,7 @@
       faq_toggle: "View technical answer",
       faq_q1: "What is L.D. Studio Open-Source Hub?",
       faq_a1:
-        "L.D. Studio Open-Source Hub is the canonical static portfolio and technical documentation index for 15 source-available repositories maintained by L.D. Studio (GitHub: qq136692547-cmyk), 14 commercial SkillPay Agent Skills, plus dedicated /apps (9 live web tools, 6 HarmonyOS products, 3 Chrome MV3 extensions, QuickNote v0.2.5 desktop, WeChat mini-program) and /works (2 npm/MCP packages, 2 Zenodo DOIs, 5 YouTube MVs) directories. The hub itself runs with zero runtime dependencies and zero tracking telemetry.",
+        "L.D. Studio Open-Source Hub is the canonical static portfolio and technical documentation index for 15 source-available repositories maintained by L.D. Studio (GitHub: qq136692547-cmyk), 14 commercial SkillPay Agent Skills, plus dedicated /apps (9 live web tools, 6 HarmonyOS products, 3 Chrome MV3 extensions, QuickNote v0.2.5 desktop, WeChat mini-program, 5 Xiaohongshu mini-tools, 15 WorkBuddy assets) and /works (2 npm/MCP packages, 2 Zenodo DOIs, 5 YouTube MVs) directories. The hub itself runs with zero runtime dependencies and zero tracking telemetry.",
       faq_q2: "How does antigravity-aistudio preserve local IDE quota?",
       faq_a2:
         "antigravity-aistudio v0.2.3 routes heavy long-context reasoning (4,000 to 1,000,000 tokens), prompt tuning, and independent diff audits to Google AI Studio via Antigravity's built-in browser subagent using Pure Gemini 4 models (Hydrogen, Argon, Neon, Carbon) with Thinking level set to High or above, pre-fill draft/session isolation (check-session), local diff/log compaction (compact), and opt-in gemini.google.com prepare-only fallback (check-fallback). Local file edits, git commands, and test execution stay on the local workstation.",
@@ -888,7 +888,7 @@
       hero_cta_secondary: "GitHub 主页 →",
       gw_apps_kicker: "全平台在线软件目录",
       gw_apps_title: "全平台应用与发行版 →",
-      gw_apps_meta: "9 Web · 6 鸿蒙（7 形态）· 1 微信 · 1 桌面 · 3 Chrome MV3",
+      gw_apps_meta: "9 Web · 6 鸿蒙 · 1 微信 · 5 小红书 · 15 WorkBuddy · 1 桌面 · 3 Chrome",
       gw_works_kicker: "开源数据与音视频",
       gw_works_title: "开发包、DOI 与音乐 MV →",
       gw_works_meta: "2 npm / MCP · 2 Zenodo DOI · 3 数据仓库 · 5 YouTube MV + Shorts",
@@ -1098,7 +1098,7 @@
       faq_toggle: "展开查看技术解答",
       faq_q1: "什么是 L.D. Studio 开源导航官网？",
       faq_a1:
-        "L.D. Studio 开源导航官网是团队维护的 15 个原创开源仓库（GitHub: qq136692547-cmyk）、14 款支付宝 SkillPay 商业技能的权威静态索引，并设独立 /apps（9 个在线工具站、6 款鸿蒙产品、3 款 Chrome 扩展、QuickNote v0.2.5 桌面端与微信小程序）与 /works（2 个 npm/MCP 包、2 项 Zenodo DOI、5 首 YouTube MV）目录。站点本身零运行时依赖、零追踪埋点。",
+        "L.D. Studio 开源导航官网是团队维护的 15 个原创开源仓库（GitHub: qq136692547-cmyk）、14 款支付宝 SkillPay 商业技能的权威静态索引，并设独立 /apps（9 个在线工具站、6 款鸿蒙产品、3 款 Chrome 扩展、QuickNote v0.2.5 桌面端、微信小程序、5 款小红书小工具与 15 项 WorkBuddy 资产）与 /works（2 个 npm/MCP 包、2 项 Zenodo DOI、5 首 YouTube MV）目录。站点本身零运行时依赖、零追踪埋点。",
       faq_q2: "antigravity-aistudio 如何实现零消耗本地 IDE 配额？",
       faq_a2:
         "antigravity-aistudio v0.2.3 通过 Antigravity 内置浏览器子智能体，将 4,000 至 1,000,000 Token 的长上下文推理、Prompt 调优与独立 Diff 终审卸载至 Google AI Studio 纯 Gemini 4（Hydrogen、Argon、Neon、Carbon，强制 Thinking High+），同时内置草稿保护与跨会话隔离（check-session）、上传前本地 Diff/日志压缩（compact）与可选 gemini.google.com 仅备稿兜底通道（check-fallback），而本地文件改写、Git 操作与单元测试留在本地执行。",

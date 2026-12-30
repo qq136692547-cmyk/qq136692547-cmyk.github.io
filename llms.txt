@@ -5,7 +5,7 @@
 ## Core Hub Routes
 
 - [Open-Source Hub Home](https://dengli.cyou/): 15 GitHub repos, 14 SkillPay skills, comparison matrix, GEO case study, quickstart, FAQ
-- [Apps & Cross-Platform Tools](https://dengli.cyou/apps): 9 live web tools, 6 HarmonyOS products (7 releases), QuickNote v0.2.5 desktop, 3 Chrome MV3 extensions, 1 WeChat mini-program, 2 standalone Gumroad kits
+- [Apps & Cross-Platform Tools](https://dengli.cyou/apps): 9 live web tools, 6 HarmonyOS products (7 releases), QuickNote v0.2.5 desktop, 3 Chrome MV3 extensions, 1 WeChat mini-program, 5 Xiaohongshu mini-tools (6 releases), 15 WorkBuddy live assets (9 skills + 6 experts), 2 standalone Gumroad kits
 - [Research, Packages & Music MVs](https://dengli.cyou/works): 2 npm/MCP packages, 2 Zenodo DOIs, 3 dataset/prompt repos, 5 official YouTube MVs + 5 Shorts
 - [Nano Banana 3 Workbench](https://dengli.cyou/nano-banana-3): Zero-backend SVG layering & 1K-8K token calculator
 - [Engineering Blog](https://dengli.cyou/blog/): Empirical benchmarks and technical guides with RSS 2.0 at /feed.xml
@@ -16,12 +16,14 @@
 
 - [dengli.cyou](https://dengli.cyou/) · [geoscore.help](https://geoscore.help/) · [ttcalc.shop](https://ttcalc.shop/) · [anan.lat](https://anan.lat/) (QuickNote) · [bhm.geoscore.help](https://bhm.geoscore.help/) · [aikanpan.top](https://aikanpan.top/) · [anan.zh.kg](https://anan.zh.kg/) · [fbatools.zh.kg](https://fbatools.zh.kg/) · [sentinel.dengli.cyou](https://sentinel.dengli.cyou/) (Footage Retention Sentinel, free [generator](https://sentinel.dengli.cyou/generator/), [$19 clause pack](https://dengli.gumroad.com/l/awlbzb))
 
-## Desktop, Chrome Extensions, HarmonyOS & WeChat
+## Desktop, Chrome Extensions, HarmonyOS, WeChat, Xiaohongshu & WorkBuddy
 
 - QuickNote Desktop v0.2.5 (Windows x64): [GH Release](https://github.com/qq136692547-cmyk/QuickNote/releases/tag/v0.2.5) (note: anan.lat still displays v0.2.4)
 - Chrome MV3 Extensions: [GeoScore v1.9.1](https://chromewebstore.google.com/detail/geoscore-free-geo-aeo-llm/cboppgehhkhaamcgfcikhekkdaelichn) · [Bookmark Health Master v2.2.1](https://chromewebstore.google.com/detail/nomieaphhhhhikklfhmhhjcdgicaikgn) · [TTCalc v1.0.1](https://chromewebstore.google.com/detail/kgjmleonecndbgdebgdfkjjdeacjncip)
 - HarmonyOS On-Shelf (6 products / 7 releases, AGC releaseState=0): AiFuPan (`com.aikanpan.app` v1.0.17), Pure2FA (`com.auth.pure2fa` v1.3.0, 13 markets), DongTaYa (Atomic Service v1.6.1 + App v1.0.0), ShouNaEr Inventory (`com.shounaer.inventory` v1.1.0), Daka Self-Discipline (`com.daka.selfdiscipline` v1.2.8), CiYan Flashcards (`com.flashcard.recall` v1.0.7). Search by exact name in Huawei AppGallery.
-- WeChat Mini-Program: Watermark ID Photo Compressor (`wx2278de68e22ae670`, v1.0.3 live)
+- WeChat Mini-Program: Watermark ID Photo Compressor (`wx2278de68e22ae670`, v1.0.3 live; v1.0.6 approved awaiting manual publish)
+- Xiaohongshu Mini-Tools (5 products / 6 live V1.0.0 releases): Send You a Bouquet (`6b1b68f78eb43600157dc70c` free + `6b1b65ec0eddc3001502c1e2` ¥5.90 Pro), Secret Coffee Recipe Lab (`6b099c87fae1a5001524233d`), Vintage Thermal Receipt Printer (`6b095ffa261c1b0015ec4b34`), AI Search Citation Checkup (`6b08ebe0fae1a50015241c92`), 6998 Crystal Stall Personality Quiz (`6b08cf92fae1a50015241bb2`)
+- WorkBuddy Open Platform (15 live on open.workbuddy.cn: 9 skills + 6 experts; Outfit Flatlay & MoFei Type cross-listed with Alipay SkillPay): Skills (`os_03a210ef79c4a7af` ¥3, `os_fa2b0c134ef72919` ¥9, `os_807afc5539d76cfd` ¥19, `os_c86a1acecd8e3c35` free, `os_ba81435f58e635d1` ¥19, `os_8e5716ff46da8b45` ¥19, `os_d6b83c71e2c7a79d` free, `os_352311e3abf8d6ec` free, `os_06d81e8b63f928eb` free) · Experts (`oe_4816d0091d6a8e8b` ¥29, `oe_31d5c8deffd19b1d` ¥19, `oe_d54be4b07cba5df1` ¥9, `oe_4507e46251c6d326` ¥9, `oe_7daa497a22ba6910` ¥9, `oe_d13f905891738e53` ¥9)
 
 ## Commercial Agent Skills (14 Live on Alipay SkillPay — L.D. Studio)
 

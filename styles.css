@@ -1358,6 +1358,7 @@ code {
 .comparison-table th,
 .comparison-table td {
   padding: 0.8rem 1rem;
+  text-align: start;
   border-block-end: 1px solid var(--border-subtle);
   vertical-align: top;
 }
@@ -1399,12 +1400,18 @@ code {
 
 @container (width < 600px) {
   .comparison-table,
+  .comparison-table caption,
   .comparison-table thead,
   .comparison-table tbody,
   .comparison-table tr,
   .comparison-table th,
   .comparison-table td {
     display: block;
+  }
+
+  .comparison-table caption {
+    width: 100%;
+    box-sizing: border-box;
   }
 
   .comparison-table thead {
@@ -3274,4 +3281,30 @@ section[id] {
   .copy-inline-btn {
     transition: none;
   }
+}
+
+.comparison-table.apps-web-table {
+  --label-2: "Purpose";
+  --label-3: "Pricing";
+  --label-4: "Links";
+}
+
+:root[data-lang="zh"] .comparison-table.apps-web-table {
+  --label-2: "核心用途";
+  --label-3: "收费模式";
+  --label-4: "直达入口";
+}
+
+.comparison-table.apps-wb-table {
+  --label-2: "Type & Ver.";
+  --label-3: "Price";
+  --label-4: "Asset ID";
+  --label-5: "Search";
+}
+
+:root[data-lang="zh"] .comparison-table.apps-wb-table {
+  --label-2: "类型与版本";
+  --label-3: "定价";
+  --label-4: "资产 ID";
+  --label-5: "搜索";
 }

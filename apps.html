@@ -7,7 +7,7 @@
   <script>try{document.querySelector('meta[name="color-scheme"]').content=localStorage.getItem("color-scheme")??"light dark"}catch{}try{var p=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("site-lang"),n=(navigator.language||"").toLowerCase(),l=p==="zh"||p==="en"?p:s==="zh"||s==="en"?s:n.startsWith("zh")?"zh":"en";document.documentElement.lang=l==="zh"?"zh-CN":"en";document.documentElement.dataset.lang=l}catch{}</script>
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-R361j0I7HgIYn5H5MlvS3bzQ+ypXg27M39gyW3tumgU='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <title>Apps &amp; Cross-Platform Tools | L.D. Studio</title>
-  <meta name="description" content="Explore L.D. Studio's 9 live web tools, 6 HarmonyOS apps (7 releases), QuickNote v0.2.5 desktop, 3 Chrome MV3 extensions, WeChat tool, and Gumroad kits.">
+  <meta name="description" content="9 live web tools, 6 HarmonyOS apps, QuickNote v0.2.5, 3 Chrome MV3 extensions, 1 WeChat app, 5 XHS mini-tools, 15 WorkBuddy assets, and 2 Gumroad kits.">
   <meta name="author" content="L.D. Studio">
   <meta name="last-modified" content="2026-12-30">
   <link rel="canonical" href="https://dengli.cyou/apps">
@@ -15,12 +15,12 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="L.D. Studio">
   <meta property="og:title" content="Apps &amp; Cross-Platform Tools | L.D. Studio">
-  <meta property="og:description" content="Explore L.D. Studio's 9 live web tools, 6 HarmonyOS apps (7 releases), QuickNote v0.2.5 desktop, 3 Chrome MV3 extensions, WeChat tool, and Gumroad kits.">
+  <meta property="og:description" content="9 live web tools, 6 HarmonyOS apps, QuickNote v0.2.5, 3 Chrome MV3 extensions, 1 WeChat app, 5 XHS mini-tools, 15 WorkBuddy assets, and 2 Gumroad kits.">
   <meta property="og:url" content="https://dengli.cyou/apps">
   <meta property="og:image" content="https://dengli.cyou/assets/hero-banner.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Apps &amp; Cross-Platform Tools | L.D. Studio">
-  <meta name="twitter:description" content="9 live web tools, 6 HarmonyOS apps, QuickNote v0.2.5 desktop, 3 Chrome MV3 extensions, WeChat mini-program, and verified Gumroad kits.">
+  <meta name="twitter:description" content="9 live web tools, 6 HarmonyOS apps, QuickNote v0.2.5, 3 Chrome MV3 extensions, 1 WeChat app, 5 XHS mini-tools, 15 WorkBuddy assets, and 2 Gumroad kits.">
   <meta name="twitter:image" content="https://dengli.cyou/assets/hero-banner.png">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -32,7 +32,7 @@
     "@type": "CollectionPage",
     "name": "Apps & Cross-Platform Tools | L.D. Studio",
     "url": "https://dengli.cyou/apps",
-    "description": "Verified directory of 9 live web tools, 6 HarmonyOS products (7 releases), QuickNote v0.2.5 Windows desktop, 3 Chrome MV3 extensions, 1 WeChat mini-program, and 2 standalone Gumroad kits.",
+    "description": "Verified directory of 9 live web tools, 6 HarmonyOS products (7 releases), QuickNote v0.2.5 Windows desktop, 3 Chrome MV3 extensions, 1 WeChat mini-program, 5 Xiaohongshu mini-tools (6 releases), 15 WorkBuddy live assets (9 skills + 6 experts), and 2 standalone Gumroad kits.",
     "inLanguage": ["en", "zh-CN"],
     "dateModified": "2026-12-30",
     "isPartOf": {
@@ -124,7 +124,7 @@
             <p class="hero-status-tag" data-i18n="apps_eyebrow">CROSS-PLATFORM SOFTWARE DIRECTORY · VERIFIED LIVE</p>
             <h1 data-i18n="apps_h1">Live Apps, Extensions, Desktop &amp; Web Tools</h1>
             <p class="hero-lead" data-i18n="apps_lead">
-              Every actively running release maintained by L.D. Studio across the web, HarmonyOS AppGallery, Chrome Web Store, Windows desktop, and WeChat — deduplicated by parent product with verified privacy links.
+              Every actively running release maintained by L.D. Studio across the web, HarmonyOS AppGallery, Chrome Web Store, Windows desktop, WeChat, Xiaohongshu Builder Hub, and WorkBuddy Open Platform — deduplicated by parent product with verified IDs and privacy links.
             </p>
             <p class="byline-row">
               <span data-i18n-html="apps_updated">Verified <time datetime="2026-12-30">December 30, 2026</time></span>
@@ -143,12 +143,12 @@
               <dd>6</dd>
             </div>
             <div class="stat-item">
-              <dt data-i18n="apps_stat_ext">Desktop &amp; Chrome Ext</dt>
-              <dd>4</dd>
+              <dt data-i18n="apps_stat_ext">WorkBuddy Live Assets</dt>
+              <dd>15</dd>
             </div>
             <div class="stat-item">
-              <dt data-i18n="apps_stat_desktop">WeChat &amp; Gumroad Kits</dt>
-              <dd>3</dd>
+              <dt data-i18n="apps_stat_desktop">Ext, Mini &amp; Kits</dt>
+              <dd>12</dd>
             </div>
           </dl>
         </div>
@@ -156,14 +156,16 @@
         <div class="catalog-controls directory-controls">
           <div class="filter-bar" role="group" data-filter-scope="apps" data-target-selector=".app-item" data-status-id="apps-status" data-status-key="apps_results_status" data-empty-id="apps-empty" data-i18n-aria-label="apps_filter_aria" aria-label="Filter live apps by platform">
             <span class="filter-indicator" aria-hidden="true"></span>
-            <button type="button" class="filter-btn" data-category="all" aria-pressed="true" data-i18n="apps_filter_all">All (22)</button>
+            <button type="button" class="filter-btn" data-category="all" aria-pressed="true" data-i18n="apps_filter_all">All (42)</button>
             <button type="button" class="filter-btn" data-category="web" aria-pressed="false" data-i18n="apps_filter_web">Web (9)</button>
             <button type="button" class="filter-btn" data-category="harmony" aria-pressed="false" data-i18n="apps_filter_harmony">HarmonyOS (6)</button>
             <button type="button" class="filter-btn" data-category="desktop" aria-pressed="false" data-i18n="apps_filter_desktop">Desktop &amp; Ext (4)</button>
             <button type="button" class="filter-btn" data-category="mini" aria-pressed="false" data-i18n="apps_filter_mini">WeChat (1)</button>
+            <button type="button" class="filter-btn" data-category="xhs" aria-pressed="false" data-i18n="apps_filter_xhs">Xiaohongshu (5)</button>
+            <button type="button" class="filter-btn" data-category="workbuddy" aria-pressed="false" data-i18n="apps_filter_wb">WorkBuddy (15)</button>
             <button type="button" class="filter-btn" data-category="kits" aria-pressed="false" data-i18n="apps_filter_kits">Gumroad Kits (2)</button>
           </div>
-          <p id="apps-status" class="results-status tabular-nums" aria-live="polite">Showing 22 of 22 live platform entries.</p>
+          <p id="apps-status" class="results-status tabular-nums" aria-live="polite">Showing 42 of 42 live platform entries.</p>
           <p id="apps-copy-status" class="copy-status" aria-live="polite"></p>
         </div>
       </div>
@@ -179,7 +181,7 @@
         </div>
 
         <div tabindex="0" role="region" aria-labelledby="apps-web-caption" class="table-wrapper tabular-nums">
-          <table class="comparison-table">
+          <table class="comparison-table apps-web-table">
             <caption id="apps-web-caption" data-i18n="apps_tbl_caption">Verified live web tools operated by L.D. Studio</caption>
             <thead>
               <tr>
@@ -513,14 +515,260 @@
             </div>
           </header>
           <p class="card-body" data-i18n="apps_wm_body">
-            ID photo cropping (1-inch/2-inch presets), file compression, anti-theft text watermarks, and A4 print tiling. Original images stay on-device; preview checks and entitlements sync with backend. Last verified live release v1.0.3 (v1.0.6 review pending).
+            ID photo cropping (1-inch/2-inch presets), file compression, anti-theft text watermarks, and A4 print tiling. Original images stay on-device; preview checks and entitlements sync with backend. Live production release v1.0.3 (v1.0.6 approved and awaiting manual publish).
           </p>
-          <p class="app-meta tabular-nums" data-i18n="apps_wm_meta">v1.0.3 live · AppID wx2278de68e22ae670 · Ads / ¥1.90 / ¥6.90</p>
+          <p class="app-meta tabular-nums" data-i18n="apps_wm_meta">v1.0.3 live · v1.0.6 approved · AppID wx2278de68e22ae670</p>
           <p class="app-bundle"><code>pages/home/home</code></p>
           <footer class="app-card-foot">
             <button type="button" class="copy-inline-btn" data-copy-key="wx_watermark" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button>
           </footer>
         </article>
+      </div>
+    </section>
+
+    <section id="xiaohongshu" class="directory-section reveal-section" data-section-cat="xhs" aria-labelledby="xhs-h2">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="xhs-h2" data-i18n="apps_xhs_h2">Xiaohongshu Mini-Tools (5 Products / 6 Live Releases)</h2>
+          <p class="section-lead" data-i18n="apps_xhs_lead">
+            Verified published (V1.0.0) in the Xiaohongshu Builder Hub on December 31, 2026 (CST). Copy the exact name to search inside Xiaohongshu.
+          </p>
+        </div>
+
+        <div class="compact-cards-grid three-col">
+          <article class="app-card app-item" data-category="xhs">
+            <header class="app-card-head">
+              <img class="app-icon" src="assets/apps/xhs-bouquet-icon.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+              <div class="app-head-meta">
+                <div class="skillpay-pills">
+                  <span class="cat-pill cat-ai" data-i18n="apps_xhs_badge_dual">Free + Pro Dual Pack</span>
+                </div>
+                <h3 data-i18n="apps_xhs_bouquet_title">Send You a Bouquet (Watercolor Flower Builder)</h3>
+              </div>
+            </header>
+            <p class="card-body" data-i18n="apps_xhs_bouquet_body">
+              One merged product card covering two published editions: Free Hand-Drawn Bouquet Edition (6b1b68f78eb43600157dc70c) and ¥5.90 Birthday Gift Box Pro Edition (6b1b65ec0eddc3001502c1e2).
+            </p>
+            <p class="app-meta tabular-nums" data-i18n="apps_xhs_bouquet_meta">V1.0.0 · Free + ¥5.90 Pro · CN</p>
+            <p class="app-bundle"><code>6b1b68f78eb43600157dc70c</code> <code>6b1b65ec0eddc3001502c1e2</code></p>
+            <footer class="app-card-foot">
+              <button type="button" class="copy-inline-btn" data-copy-key="xhs_bouquet" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button>
+            </footer>
+          </article>
+
+          <article class="app-card app-item" data-category="xhs">
+            <header class="app-card-head">
+              <img class="app-icon" src="assets/apps/xhs-coffee-icon.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+              <div class="app-head-meta">
+                <div class="skillpay-pills">
+                  <span class="cat-pill cat-dev" data-i18n="apps_xhs_badge_live">Published V1.0.0</span>
+                </div>
+                <h3 data-i18n="apps_xhs_coffee_title">Secret Coffee Recipe Lab</h3>
+              </div>
+            </header>
+            <p class="card-body" data-i18n="apps_xhs_coffee_body">
+              Interactive custom drink mixer that unlocks hidden cafe recipes and tasting cards inside Xiaohongshu.
+            </p>
+            <p class="app-meta tabular-nums" data-i18n="apps_xhs_coffee_meta">V1.0.0 · Published · CN</p>
+            <p class="app-bundle"><code>6b099c87fae1a5001524233d</code></p>
+            <footer class="app-card-foot">
+              <button type="button" class="copy-inline-btn" data-copy-key="xhs_coffee" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button>
+            </footer>
+          </article>
+
+          <article class="app-card app-item" data-category="xhs">
+            <header class="app-card-head">
+              <img class="app-icon" src="assets/apps/xhs-receipt-icon.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+              <div class="app-head-meta">
+                <div class="skillpay-pills">
+                  <span class="cat-pill cat-dev" data-i18n="apps_xhs_badge_live">Published V1.0.0</span>
+                </div>
+                <h3 data-i18n="apps_xhs_receipt_title">Vintage Thermal Receipt Printer</h3>
+              </div>
+            </header>
+            <p class="card-body" data-i18n="apps_xhs_receipt_body">
+              Turns Polaroid-style photos into monochrome retro thermal receipt prints with custom framing.
+            </p>
+            <p class="app-meta tabular-nums" data-i18n="apps_xhs_receipt_meta">V1.0.0 · Published · CN</p>
+            <p class="app-bundle"><code>6b095ffa261c1b0015ec4b34</code></p>
+            <footer class="app-card-foot">
+              <button type="button" class="copy-inline-btn" data-copy-key="xhs_receipt" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button>
+            </footer>
+          </article>
+
+          <article class="app-card app-item" data-category="xhs">
+            <header class="app-card-head">
+              <img class="app-icon" src="assets/apps/xhs-geo-icon.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+              <div class="app-head-meta">
+                <div class="skillpay-pills">
+                  <span class="cat-pill cat-geo" data-i18n="apps_xhs_badge_live">Published V1.0.0</span>
+                </div>
+                <h3 data-i18n="apps_xhs_geo_title">AI Search Citation Checkup</h3>
+              </div>
+            </header>
+            <p class="card-body" data-i18n="apps_xhs_geo_body">
+              Offline self-diagnosis scoring how readily article drafts can be cited by AI answer engines.
+            </p>
+            <p class="app-meta tabular-nums" data-i18n="apps_xhs_geo_meta">V1.0.0 · Published · CN</p>
+            <p class="app-bundle"><code>6b08ebe0fae1a50015241c92</code></p>
+            <footer class="app-card-foot">
+              <button type="button" class="copy-inline-btn" data-copy-key="xhs_geo" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button>
+            </footer>
+          </article>
+
+          <article class="app-card app-item" data-category="xhs">
+            <header class="app-card-head">
+              <img class="app-icon" src="assets/apps/xhs-crystal-icon.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+              <div class="app-head-meta">
+                <div class="skillpay-pills">
+                  <span class="cat-pill cat-commerce" data-i18n="apps_xhs_badge_live">Published V1.0.0</span>
+                </div>
+                <h3 data-i18n="apps_xhs_crystal_title">6998 Crystal Stall Personality Quiz</h3>
+              </div>
+            </header>
+            <p class="card-body" data-i18n="apps_xhs_crystal_body">
+              Casual personality quiz pairing users with playful crystal-stall archetypes and shareable cards.
+            </p>
+            <p class="app-meta tabular-nums" data-i18n="apps_xhs_crystal_meta">V1.0.0 · Published · CN</p>
+            <p class="app-bundle"><code>6b08cf92fae1a50015241bb2</code></p>
+            <footer class="app-card-foot">
+              <button type="button" class="copy-inline-btn" data-copy-key="xhs_crystal" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="workbuddy" class="directory-section reveal-section" data-section-cat="workbuddy" aria-labelledby="wb-h2">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="wb-h2" data-i18n="apps_wb_h2">WorkBuddy Open Platform (15 Live: 9 Skills + 6 Experts)</h2>
+          <p class="section-lead" data-i18n="apps_wb_lead">
+            Verified published on open.workbuddy.cn on December 31, 2026 (CST). No guessed store URLs are published; copy each exact listing name to search inside WorkBuddy. Outfit Flatlay and MoFei Type are cross-listed with Alipay SkillPay (counted as cross-channel distribution, not duplicate software).
+          </p>
+        </div>
+
+        <div tabindex="0" role="region" aria-labelledby="apps-wb-caption" class="table-wrapper tabular-nums">
+          <table class="comparison-table apps-wb-table">
+            <caption id="apps-wb-caption" data-i18n="apps_wb_caption">Verified live skills and experts on WorkBuddy Open Platform</caption>
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="apps_wb_th_name">Listing</th>
+                <th scope="col" data-i18n="apps_wb_th_type">Type &amp; Ver.</th>
+                <th scope="col" data-i18n="apps_wb_th_price">Price</th>
+                <th scope="col" data-i18n="apps_wb_th_id">Asset ID</th>
+                <th scope="col" data-i18n="apps_wb_th_action">Search</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="app-item" data-category="workbuddy">
+                <th scope="row" data-i18n="apps_wb_s1_name">Outfit Flatlay (SkillPay cross-list)</th>
+                <td><span data-i18n="apps_wb_type_skill">Skill</span> &middot; <code>v1.0.0</code></td>
+                <td>¥3</td>
+                <td><code>os_03a210ef79c4a7af</code></td>
+                <td><button type="button" class="copy-inline-btn" data-copy-key="wb_s1" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button></td>
+              </tr>
+              <tr class="app-item" data-category="workbuddy">
+                <th scope="row" data-i18n="apps_wb_s2_name">MoFei Type Cover Studio (SkillPay cross-list)</th>
+                <td><span data-i18n="apps_wb_type_skill">Skill</span> &middot; <code>v2.0.0</code></td>
+                <td>¥9</td>
+                <td><code>os_fa2b0c134ef72919</code></td>
+                <td><button type="button" class="copy-inline-btn" data-copy-key="wb_s2" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button></td>
+              </tr>
+              <tr class="app-item" data-category="workbuddy">
+                <th scope="row" data-i18n="apps_wb_s3_name">Competitive Intel Room</th>
+                <td><span data-i18n="apps_wb_type_skill">Skill</span> &middot; <code>v1.0.0</code></td>
+                <td>¥19</td>
+                <td><code>os_807afc5539d76cfd</code></td>
+                <td><button type="button" class="copy-inline-btn" data-copy-key="wb_s3" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button></td>
+              </tr>
+              <tr class="app-item" data-category="workbuddy">
+                <th scope="row" data-i18n="apps_wb_s4_name">HK Stock Southbound Flow Lens</th>
+                <td><span data-i18n="apps_wb_type_skill">Skill</span> &middot; <code>v1.1.2</code></td>
+                <td data-i18n="apps_wb_free">Free</td>
+                <td><code>os_c86a1acecd8e3c35</code></td>
+                <td><button type="button" class="copy-inline-btn" data-copy-key="wb_s4" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button></td>
+              </tr>
+              <tr class="app-item" data-category="workbuddy">
+                <th scope="row" data-i18n="apps_wb_s5_name">Resume ATS Check &amp; Role Match</th>
+                <td><span data-i18n="apps_wb_type_skill">Skill</span> &middot; <code>v1.0.0</code></td>
+                <td>¥19</td>
+                <td><code>os_ba81435f58e635d1</code></td>
+                <td><button type="button" class="copy-inline-btn" data-copy-key="wb_s5" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button></td>
+              </tr>
+              <tr class="app-item" data-category="workbuddy">
+                <th scope="row" data-i18n="apps_wb_s6_name">One-Page Executive Report Visuals</th>
+                <td><span data-i18n="apps_wb_type_skill">Skill</span> &middot; <code>v1.0.0</code></td>
+                <td>¥19</td>
+                <td><code>os_8e5716ff46da8b45</code></td>
+                <td><button type="button" class="copy-inline-btn" data-copy-key="wb_s6" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button></td>
+              </tr>
+              <tr class="app-item" data-category="workbuddy">
+                <th scope="row" data-i18n="apps_wb_s7_name">A-Share Limit-Up Radar</th>
+                <td><span data-i18n="apps_wb_type_skill">Skill</span> &middot; <code>v2.2.0</code></td>
+                <td data-i18n="apps_wb_free">Free</td>
+                <td><code>os_d6b83c71e2c7a79d</code></td>
+                <td><button type="button" class="copy-inline-btn" data-copy-key="wb_s7" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button></td>
+              </tr>
+              <tr class="app-item" data-category="workbuddy">
+                <th scope="row" data-i18n="apps_wb_s8_name">US Stock Pre/Post-Market Tracker</th>
+                <td><span data-i18n="apps_wb_type_skill">Skill</span> &middot; <code>v1.2.1</code></td>
+                <td data-i18n="apps_wb_free">Free</td>
+                <td><code>os_352311e3abf8d6ec</code></td>
+                <td><button type="button" class="copy-inline-btn" data-copy-key="wb_s8" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button></td>
+              </tr>
+              <tr class="app-item" data-category="workbuddy">
+                <th scope="row" data-i18n="apps_wb_s9_name">A-Share Limit-Up &amp; Flow Basics</th>
+                <td><span data-i18n="apps_wb_type_skill">Skill</span> &middot; <code>v1.0.0</code></td>
+                <td data-i18n="apps_wb_free">Free</td>
+                <td><code>os_06d81e8b63f928eb</code></td>
+                <td><button type="button" class="copy-inline-btn" data-copy-key="wb_s9" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button></td>
+              </tr>
+              <tr class="app-item" data-category="workbuddy">
+                <th scope="row" data-i18n="apps_wb_e1_name">CN Website GEO Citation Expert Team</th>
+                <td><span data-i18n="apps_wb_type_expert">Expert</span> &middot; <code>v1.0.1</code></td>
+                <td>¥29</td>
+                <td><code>oe_4816d0091d6a8e8b</code></td>
+                <td><button type="button" class="copy-inline-btn" data-copy-key="wb_e1" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button></td>
+              </tr>
+              <tr class="app-item" data-category="workbuddy">
+                <th scope="row" data-i18n="apps_wb_e2_name">HarmonyOS Dev, Debug &amp; Release Team</th>
+                <td><span data-i18n="apps_wb_type_expert">Expert</span> &middot; <code>v1.0.2</code></td>
+                <td>¥19</td>
+                <td><code>oe_31d5c8deffd19b1d</code></td>
+                <td><button type="button" class="copy-inline-btn" data-copy-key="wb_e2" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button></td>
+              </tr>
+              <tr class="app-item" data-category="workbuddy">
+                <th scope="row" data-i18n="apps_wb_e3_name">US Pre/Post-Market &amp; Institutional Analyst</th>
+                <td><span data-i18n="apps_wb_type_expert">Expert</span> &middot; <code>v1.1.0</code></td>
+                <td>¥9</td>
+                <td><code>oe_d54be4b07cba5df1</code></td>
+                <td><button type="button" class="copy-inline-btn" data-copy-key="wb_e3" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button></td>
+              </tr>
+              <tr class="app-item" data-category="workbuddy">
+                <th scope="row" data-i18n="apps_wb_e4_name">HK Review &amp; Southbound Flow Analyst</th>
+                <td><span data-i18n="apps_wb_type_expert">Expert</span> &middot; <code>v1.1.0</code></td>
+                <td>¥9</td>
+                <td><code>oe_4507e46251c6d326</code></td>
+                <td><button type="button" class="copy-inline-btn" data-copy-key="wb_e4" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button></td>
+              </tr>
+              <tr class="app-item" data-category="workbuddy">
+                <th scope="row" data-i18n="apps_wb_e5_name">A-Share Daily Review &amp; Capital Analyst</th>
+                <td><span data-i18n="apps_wb_type_expert">Expert</span> &middot; <code>v1.0.3</code></td>
+                <td>¥9</td>
+                <td><code>oe_7daa497a22ba6910</code></td>
+                <td><button type="button" class="copy-inline-btn" data-copy-key="wb_e5" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button></td>
+              </tr>
+              <tr class="app-item" data-category="workbuddy">
+                <th scope="row" data-i18n="apps_wb_e6_name">Mobile Gray-Release &amp; Rollback Advisor</th>
+                <td><span data-i18n="apps_wb_type_expert">Expert</span> &middot; <code>v1.0.0</code></td>
+                <td>¥9</td>
+                <td><code>oe_d13f905891738e53</code></td>
+                <td><button type="button" class="copy-inline-btn" data-copy-key="wb_e6" data-status-id="apps-copy-status" data-i18n="apps_copy_btn">Copy Search Name</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
